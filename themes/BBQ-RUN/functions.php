@@ -22,6 +22,21 @@ function bbq_run_enqueue_styles() {
 		wp_get_theme()->get( 'Version' )
 	);
 
+	wp_enqueue_style(
+		'bbq-run-header-style',
+		get_stylesheet_directory_uri() . '/assets/css/header.css',
+		array( 'bbq-run-global-style' ),
+		wp_get_theme()->get( 'Version' )
+	);
+
+	wp_enqueue_script(
+		'bbq-run-header',
+		get_stylesheet_directory_uri() . '/assets/js/bbqrun-header.js',
+		array(),
+		wp_get_theme()->get( 'Version' ),
+		true
+	);
+
 	$font_titres = bbq_run_get_font_setting( 'headings-font-family', 'Montserrat' );
 	$font_texte  = bbq_run_get_font_setting( 'body-font-family', 'Roboto' );
 
@@ -31,6 +46,62 @@ function bbq_run_enqueue_styles() {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'bbq_run_enqueue_styles', 20 );
+
+/**
+ * Enregistre l'emplacement du menu principal du thème.
+ *
+ * @return void
+ */
+function bbq_run_register_menus() {
+	register_nav_menus(
+		array(
+			'primary' => __( 'Menu principal', 'bbq-run' ),
+		)
+	);
+}
+add_action( 'after_setup_theme', 'bbq_run_register_menus' );
+
+/**
+ * Dirige le lien Astuces & Recettes vers la page des articles du blog.
+ *
+ * @param array    $atts Attributs du lien du menu.
+ * @param WP_Post  $item Élément du menu.
+ * @param stdClass $args Arguments du menu.
+ * @return array Attributs du lien modifiés.
+ */
+function bbq_run_blog_menu_link( $atts, $item, $args ) {
+	$menu_slug = sanitize_title( $item->title );
+	$is_blog_link = false !== strpos( $menu_slug, 'astuce' ) && false !== strpos( $menu_slug, 'recette' );
+
+	if ( 'primary' !== $args->theme_location || ! $is_blog_link ) {
+		return $atts;
+	}
+
+	$blog_page_id = get_option( 'page_for_posts' );
+
+	if ( ! $blog_page_id && 'page' === $item->object && ! empty( $item->object_id ) ) {
+		$blog_page_id = (int) $item->object_id;
+	}
+
+	if ( ! $blog_page_id ) {
+		$blog_page = get_page_by_path( 'astuces-recettes' );
+
+		if ( ! $blog_page ) {
+			$blog_page = get_page_by_path( 'astuce-recettes' );
+		}
+
+		$blog_page_id = $blog_page ? $blog_page->ID : 0;
+	}
+
+	$blog_url     = $blog_page_id ? get_permalink( $blog_page_id ) : get_post_type_archive_link( 'post' );
+
+	if ( $blog_url ) {
+		$atts['href'] = $blog_url;
+	}
+
+	return $atts;
+}
+add_filter( 'nav_menu_link_attributes', 'bbq_run_blog_menu_link', 10, 3 );
 
 /**
  * Rend les polices locales disponibles dans la typographie globale d'Astra.

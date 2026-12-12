@@ -1,0 +1,240 @@
+/* Styles de l'en-tête personnalisé BBQ RUN. */
+
+.bbq-header {
+	position: relative;
+	z-index: 20;
+	background-color: var(--color-noir);
+}
+
+.bbq-header__inner {
+	display: flex;
+	width: min(108rem, 100%);
+	box-sizing: border-box;
+	padding: 1.875rem var(--Global-layaout-global-margin, 3.5rem);
+	align-items: center;
+	justify-content: space-between;
+	align-content: center;
+	row-gap: 7rem;
+	flex-wrap: wrap;
+	max-width: none;
+	min-height: 5rem;
+	gap: var(--space-24);
+	margin: 0 auto;
+}
+
+.bbq-header__logo {
+	display: inline-flex;
+	height: 4.3125rem;
+	box-sizing: border-box;
+	padding: 0.625rem 0;
+	flex-direction: column;
+	flex-shrink: 0;
+	justify-content: center;
+	align-items: flex-start;
+	gap: 0.625rem;
+}
+
+.bbq-header__logo img {
+	display: block;
+	width: min(12rem, 55vw);
+	height: auto;
+}
+
+.bbq-header__navigation {
+	display: flex;
+	width: 49.75rem;
+	height: 2rem;
+	justify-content: space-between;
+	align-items: center;
+	flex-shrink: 0;
+}
+
+.bbq-header__navigation .menu {
+	display: flex;
+	width: 100%;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-24);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.bbq-header__navigation a {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 0.625rem;
+	color: var(--color-blanc);
+	font-family: var(--font-family-titres);
+	font-size: 1rem;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.bbq-header__navigation a:hover,
+.bbq-header__navigation a:focus-visible {
+	color: var(--color-or-500);
+}
+
+.bbq-header__icons {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 1.5rem;
+}
+
+.bbq-header__icons a {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 1.5rem;
+	height: 1.5rem;
+}
+
+.bbq-header__icons a:hover,
+.bbq-header__icons a:focus-visible {
+	color: var(--color-or-500);
+}
+
+.bbq-header__icons img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	filter: brightness(0) invert(1);
+}
+
+.bbq-header__icons a:hover img,
+.bbq-header__icons a:focus-visible img,
+.bbq-header__search-toggle:hover img,
+.bbq-header__search-toggle:focus-visible img {
+	filter: brightness(0) saturate(100%) invert(72%) sepia(37%) saturate(879%) hue-rotate(7deg) brightness(91%) contrast(88%);
+}
+
+.bbq-header__search {
+	position: relative;
+	display: flex;
+	width: 1.5rem;
+	height: 1.5rem;
+}
+
+.bbq-header__search-toggle {
+	display: flex;
+	width: 1.5rem;
+	height: 1.5rem;
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	cursor: pointer;
+}
+
+.bbq-header__search-toggle img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	filter: brightness(0) invert(1);
+}
+
+.bbq-header__search-field {
+	display: none;
+	position: absolute;
+	top: calc(100% + 0.75rem);
+	right: 0;
+	width: min(18rem, 80vw);
+	height: 2.25rem;
+	padding: 0 0.75rem;
+	border-bottom: 0.0625rem solid var(--color-or-500);
+	background-color: var(--color-noir);
+	z-index: 30;
+}
+
+.bbq-header__search.is-open .bbq-header__search-field {
+	display: flex;
+	align-items: center;
+}
+
+.bbq-header__search-field input {
+	width: 100%;
+	min-width: 0;
+	padding: 0;
+	border: 0;
+	outline: 0;
+	background: transparent;
+	color: var(--color-blanc);
+	font-family: var(--font-family-texte);
+}
+
+.bbq-header__search-field input::placeholder {
+	color: rgb(255 255 255 / 75%);
+}
+
+.bbq-header__toggle {
+	display: none;
+	width: 2.75rem;
+	height: 2.75rem;
+	padding: 0.5rem;
+	border: 0;
+	background: transparent;
+	color: var(--color-blanc);
+	cursor: pointer;
+}
+
+.bbq-header__toggle span:not(.screen-reader-text) {
+	display: block;
+	height: 0.125rem;
+	margin: 0.3rem 0;
+	background: currentColor;
+}
+
+@media (max-width: 48rem) {
+	.bbq-header__inner {
+		display: grid;
+		grid-template-areas: "logo toggle icons";
+		grid-template-columns: auto 1fr auto;
+		column-gap: 0.75rem;
+		padding: 1.25rem var(--space-24);
+	}
+
+	.bbq-header__logo {
+		grid-area: logo;
+		height: 3rem;
+	}
+
+	.bbq-header__logo img {
+		width: clamp(6rem, 27vw, 8rem);
+	}
+
+	.bbq-header__toggle {
+		grid-area: toggle;
+		justify-self: end;
+		display: block;
+	}
+
+	.bbq-header__icons {
+		grid-area: icons;
+		gap: 1rem;
+	}
+
+	.bbq-header__navigation {
+		display: none;
+		width: auto;
+		height: auto;
+		position: absolute;
+		top: 100%;
+		right: 0;
+		left: 0;
+		padding: var(--space-24);
+		background-color: var(--color-noir);
+	}
+
+	.bbq-header__navigation.is-open {
+		display: block;
+	}
+
+	.bbq-header__navigation .menu {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}
