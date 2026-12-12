@@ -29,9 +29,24 @@ function bbq_run_enqueue_styles() {
 		wp_get_theme()->get( 'Version' )
 	);
 
+	wp_enqueue_style(
+		'bbq-run-hero-style',
+		get_stylesheet_directory_uri() . '/assets/css/hero.css',
+		array( 'bbq-run-global-style' ),
+		wp_get_theme()->get( 'Version' )
+	);
+
 	wp_enqueue_script(
 		'bbq-run-header',
 		get_stylesheet_directory_uri() . '/assets/js/bbqrun-header.js',
+		array(),
+		wp_get_theme()->get( 'Version' ),
+		true
+	);
+
+	wp_enqueue_script(
+		'bbq-run-hero',
+		get_stylesheet_directory_uri() . '/assets/js/hero.js',
 		array(),
 		wp_get_theme()->get( 'Version' ),
 		true
