@@ -1,0 +1,97 @@
+@font-face {
+	font-family: 'Montserrat';
+	src: url('../fonts/montserrat-variable.ttf') format('truetype');
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Roboto';
+	src: url('../fonts/roboto-variable.ttf') format('truetype');
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+}
+
+:root {
+	font-size: 100%;
+
+	/* Couleurs principales de la charte. */
+	--color-blanc: #ffffff;
+	--color-noir: #0e0e0f;
+	--color-or-500: #efad5c;
+	--color-principale: var(--color-or-500);
+	--color-texte: var(--color-noir);
+	--color-fond: var(--color-blanc);
+
+	/* Familles et tailles typographiques. */
+	--font-family-titres: 'Montserrat', sans-serif;
+	--font-family-texte: 'Roboto', sans-serif;
+	--font-size-h1: clamp(2rem, 1.27rem + 2.99vw, 4.5rem);
+	--font-size-h2: clamp(1.5rem, 0.99rem + 2.09vw, 3.25rem);
+	--font-size-h3: clamp(1.25rem, 1.18rem + 0.3vw, 1.5rem);
+	--font-size-texte: 1.125rem;
+	--font-size-legende: 0.875rem;
+	--line-height-h1: clamp(2.375rem, 2.08rem + 1.2vw, 3.375rem);
+	--line-height-h2: clamp(1.875rem, 1.73rem + 0.6vw, 2.375rem);
+	--line-height-h3: clamp(1.625rem, 1.55rem + 0.3vw, 1.875rem);
+	--line-height-texte: 1.75rem;
+	--line-height-legende: 1.25rem;
+
+	/* Espacements convertis depuis les tokens Figma. */
+	--space-4: 0.25rem;
+	--space-8: 0.5rem;
+	--space-16: 1rem;
+	--space-24: 1.5rem;
+	--space-32: 2rem;
+	--space-40: 2.5rem;
+	--space-56: 3.5rem;
+	--space-80: 5rem;
+}
+
+body {
+	margin: 0;
+	font-family: var(--font-family-texte);
+	font-size: var(--font-size-texte);
+	line-height: var(--line-height-texte);
+	color: var(--color-texte);
+	background-color: var(--color-fond);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.entry-title,
+.widget-title {
+	margin-top: 0;
+	font-family: var(--font-family-titres);
+	font-weight: 700;
+	line-height: 1.15;
+}
+
+h1,
+.entry-title {
+	font-size: var(--font-size-h1);
+	line-height: var(--line-height-h1);
+}
+
+h2,
+.widget-title {
+	font-size: var(--font-size-h2);
+	line-height: var(--line-height-h2);
+}
+
+h3 {
+	font-size: var(--font-size-h3);
+	line-height: var(--line-height-h3);
+}
+
+small,
+.caption {
+	font-size: var(--font-size-legende);
+	line-height: var(--line-height-legende);
+}

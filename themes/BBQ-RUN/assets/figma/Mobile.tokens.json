@@ -1,0 +1,1638 @@
+{
+  "responsive": {
+    "screen-width": {
+      "$type": "number",
+      "$value": 390,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:556",
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ]
+      }
+    },
+    "carte-produit": {
+      "$type": "number",
+      "$value": 260,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:557",
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ]
+      }
+    },
+    "container-produit-home": {
+      "$type": "number",
+      "$value": 344,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:626",
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ]
+      }
+    },
+    "card-galerie": {
+      "$type": "number",
+      "$value": 300,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:627",
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ]
+      }
+    },
+    "layout": {
+      "global": {
+        "columns": {
+          "$type": "number",
+          "$value": 4,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:553",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "global-margin": {
+          "$type": "number",
+          "$value": "{space.24}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:554",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "gutter": {
+          "$type": "number",
+          "$value": "{space.16}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:555",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        }
+      },
+      "section": {
+        "spacing": {
+          "$type": "number",
+          "$value": "{space.40}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:577",
+            "com.figma.scopes": [
+              "GAP"
+            ]
+          }
+        }
+      },
+      "content": {
+        "gap": {
+          "$type": "number",
+          "$value": "{space.24}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:578",
+            "com.figma.scopes": [
+              "GAP"
+            ]
+          }
+        }
+      },
+      "carte-categorie": {
+        "largeur": {
+          "$type": "number",
+          "$value": 342,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:625",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        }
+      }
+    },
+    "button": {
+      "primary": {
+        "padding-horizontal": {
+          "$type": "number",
+          "$value": "{space.16}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:579",
+            "com.figma.scopes": [
+              "GAP"
+            ]
+          }
+        },
+        "padding-vertical": {
+          "$type": "number",
+          "$value": "{space.8}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:580",
+            "com.figma.scopes": [
+              "GAP"
+            ]
+          }
+        },
+        "gap": {
+          "$type": "number",
+          "$value": "{space.8}",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:581",
+            "com.figma.scopes": [
+              "GAP"
+            ]
+          }
+        }
+      }
+    },
+    "typography": {
+      "h1": {
+        "font-size": {
+          "$type": "number",
+          "$value": 32,
+          "$description": "Desktop : charte validée. Mobile : échelle compacte proposée.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:582",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ]
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 38,
+          "$description": "Valeurs des maquettes responsives, distinctes de l’échelle de référence de la charte. Valeur en px.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:583",
+            "com.figma.scopes": [
+              "LINE_HEIGHT"
+            ]
+          }
+        }
+      },
+      "h2": {
+        "font-size": {
+          "$type": "number",
+          "$value": 24,
+          "$description": "Desktop : charte validée. Mobile : échelle compacte proposée.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:584",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ]
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 30,
+          "$description": "Valeurs des maquettes responsives, distinctes de l’échelle de référence de la charte. Valeur en px.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:585",
+            "com.figma.scopes": [
+              "LINE_HEIGHT"
+            ]
+          }
+        }
+      },
+      "h3": {
+        "font-size": {
+          "$type": "number",
+          "$value": 20,
+          "$description": "Desktop : charte validée. Mobile : échelle compacte proposée.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:586",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ]
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 26,
+          "$description": "Valeurs des maquettes responsives, distinctes de l’échelle de référence de la charte. Valeur en px.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:587",
+            "com.figma.scopes": [
+              "LINE_HEIGHT"
+            ]
+          }
+        }
+      },
+      "body": {
+        "font-size": {
+          "$type": "number",
+          "$value": 18,
+          "$description": "Desktop : charte validée. Mobile : échelle compacte proposée.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:588",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ]
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 28,
+          "$description": "Valeurs des maquettes responsives, distinctes de l’échelle de référence de la charte. Valeur en px.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:589",
+            "com.figma.scopes": [
+              "LINE_HEIGHT"
+            ]
+          }
+        }
+      },
+      "caption": {
+        "font-size": {
+          "$type": "number",
+          "$value": 14,
+          "$description": "Desktop : charte validée. Mobile : échelle compacte proposée.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:590",
+            "com.figma.scopes": [
+              "FONT_SIZE"
+            ]
+          }
+        },
+        "line-height": {
+          "$type": "number",
+          "$value": 20,
+          "$description": "Valeurs des maquettes responsives, distinctes de l’échelle de référence de la charte. Valeur en px.",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:834:591",
+            "com.figma.scopes": [
+              "LINE_HEIGHT"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "color": {
+    "blanc": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "alpha": 1,
+        "hex": "#FFFFFF"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:558",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "noir": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.054901961237192154,
+          0.054901961237192154,
+          0.05882352963089943
+        ],
+        "alpha": 1,
+        "hex": "#0E0E0F"
+      },
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:559",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "or": {
+      "50": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9960784316062927,
+            0.9803921580314636,
+            0.9607843160629272
+          ],
+          "alpha": 1,
+          "hex": "#FEFAF5"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:592",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9843137264251709,
+            0.9215686321258545,
+            0.8392156958580017
+          ],
+          "alpha": 1,
+          "hex": "#FBEBD6"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:593",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9686274528503418,
+            0.8392156958580017,
+            0.6784313917160034
+          ],
+          "alpha": 1,
+          "hex": "#F7D6AD"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:594",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9529411792755127,
+            0.7607843279838562,
+            0.5215686559677124
+          ],
+          "alpha": 1,
+          "hex": "#F3C285"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:595",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9372549057006836,
+            0.6784313917160034,
+            0.3607843220233917
+          ],
+          "alpha": 1,
+          "hex": "#EFAD5C"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:596",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": "{color.or.$root}",
+        "$description": "Couleur de référence BBQ RUN : alias vers la variable existante.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:597",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7372549176216125,
+            0.47843137383461,
+            0.1568627506494522
+          ],
+          "alpha": 1,
+          "hex": "#BC7A28"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:598",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5529412031173706,
+            0.3607843220233917,
+            0.11764705926179886
+          ],
+          "alpha": 1,
+          "hex": "#8D5C1E"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:599",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3686274588108063,
+            0.239215686917305,
+            0.0784313753247261
+          ],
+          "alpha": 1,
+          "hex": "#5E3D14"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:600",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.18431372940540314,
+            0.12156862765550613,
+            0.03921568766236305
+          ],
+          "alpha": 1,
+          "hex": "#2F1F0A"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:601",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "950": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0941176488995552,
+            0.062745101749897,
+            0.019607843831181526
+          ],
+          "alpha": 1,
+          "hex": "#181005"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:602",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "$root": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9215686321258545,
+            0.6000000238418579,
+            0.19607843458652496
+          ],
+          "alpha": 1,
+          "hex": "#EB9932"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:560",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      }
+    },
+    "bronze": {
+      "50": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9764705896377563,
+            0.9686274528503418,
+            0.9607843160629272
+          ],
+          "alpha": 1,
+          "hex": "#F9F7F5"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:603",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9098039269447327,
+            0.8823529481887817,
+            0.8392156958580017
+          ],
+          "alpha": 1,
+          "hex": "#E8E1D6"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:604",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8196078538894653,
+            0.7607843279838562,
+            0.6784313917160034
+          ],
+          "alpha": 1,
+          "hex": "#D1C2AD"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:605",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.729411780834198,
+            0.6431372761726379,
+            0.5215686559677124
+          ],
+          "alpha": 1,
+          "hex": "#BAA485"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:606",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6392157077789307,
+            0.5215686559677124,
+            0.3607843220233917
+          ],
+          "alpha": 1,
+          "hex": "#A3855C"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:607",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": "{color.bronze.$root}",
+        "$description": "Couleur de référence BBQ RUN : alias vers la variable existante.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:608",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.43921568989753723,
+            0.32156863808631897,
+            0.1568627506494522
+          ],
+          "alpha": 1,
+          "hex": "#705228"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:609",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3294117748737335,
+            0.24313725531101227,
+            0.11764705926179886
+          ],
+          "alpha": 1,
+          "hex": "#543E1E"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:610",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.21960784494876862,
+            0.16078431904315948,
+            0.0784313753247261
+          ],
+          "alpha": 1,
+          "hex": "#382914"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:611",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.10980392247438431,
+            0.08235294371843338,
+            0.03921568766236305
+          ],
+          "alpha": 1,
+          "hex": "#1C150A"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:612",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "950": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.054901961237192154,
+            0.03921568766236305,
+            0.019607843831181526
+          ],
+          "alpha": 1,
+          "hex": "#0E0A05"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:613",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "$root": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5490196347236633,
+            0.40392157435417175,
+            0.19607843458652496
+          ],
+          "alpha": 1,
+          "hex": "#8C6732"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:561",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      }
+    },
+    "neutre": {
+      "50": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9803921580314636,
+            0.9803921580314636,
+            0.9803921580314636
+          ],
+          "alpha": 1,
+          "hex": "#FAFAFA"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:614",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.95686274766922,
+            0.95686274766922,
+            0.95686274766922
+          ],
+          "alpha": 1,
+          "hex": "#F4F4F4"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:615",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "200": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8980392217636108,
+            0.8980392217636108,
+            0.8980392217636108
+          ],
+          "alpha": 1,
+          "hex": "#E5E5E5"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:616",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "300": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8313725590705872,
+            0.8313725590705872,
+            0.8313725590705872
+          ],
+          "alpha": 1,
+          "hex": "#D4D4D4"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:617",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "400": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6392157077789307,
+            0.6392157077789307,
+            0.6392157077789307
+          ],
+          "alpha": 1,
+          "hex": "#A3A3A3"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:618",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.45098039507865906,
+            0.45098039507865906,
+            0.45098039507865906
+          ],
+          "alpha": 1,
+          "hex": "#737373"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:619",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "600": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.32156863808631897,
+            0.32156863808631897,
+            0.32156863808631897
+          ],
+          "alpha": 1,
+          "hex": "#525252"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:620",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "700": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.250980406999588,
+            0.250980406999588,
+            0.250980406999588
+          ],
+          "alpha": 1,
+          "hex": "#404040"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:621",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "800": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.14901961386203766,
+            0.14901961386203766,
+            0.14901961386203766
+          ],
+          "alpha": 1,
+          "hex": "#262626"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:622",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.12156862765550613,
+            0.12156862765550613,
+            0.125490203499794
+          ],
+          "alpha": 1,
+          "hex": "#1F1F20"
+        },
+        "$description": "Nuance dérivée de la palette BBQ RUN. Vérifier le contraste selon le texte et le fond utilisés.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:623",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "950": {
+        "$type": "color",
+        "$value": "{color.noir}",
+        "$description": "Couleur de référence BBQ RUN : alias vers la variable existante.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:624",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      }
+    }
+  },
+  "space": {
+    "0": {
+      "$type": "number",
+      "$value": 0,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:562",
+        "com.figma.scopes": [
+          "GAP"
+        ]
+      }
+    },
+    "8": {
+      "$type": "number",
+      "$value": 8,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:563",
+        "com.figma.scopes": [
+          "GAP"
+        ]
+      }
+    },
+    "16": {
+      "$type": "number",
+      "$value": 16,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:564",
+        "com.figma.scopes": [
+          "GAP"
+        ]
+      }
+    },
+    "24": {
+      "$type": "number",
+      "$value": 24,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:565",
+        "com.figma.scopes": [
+          "GAP"
+        ]
+      }
+    },
+    "32": {
+      "$type": "number",
+      "$value": 32,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:566",
+        "com.figma.scopes": [
+          "GAP"
+        ]
+      }
+    },
+    "40": {
+      "$type": "number",
+      "$value": 40,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:567",
+        "com.figma.scopes": [
+          "GAP"
+        ]
+      }
+    },
+    "56": {
+      "$type": "number",
+      "$value": 56,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:568",
+        "com.figma.scopes": [
+          "GAP"
+        ]
+      }
+    },
+    "80": {
+      "$type": "number",
+      "$value": 80,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:569",
+        "com.figma.scopes": [
+          "GAP"
+        ]
+      }
+    }
+  },
+  "radius": {
+    "0": {
+      "$type": "number",
+      "$value": 0,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:570",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ]
+      }
+    },
+    "4": {
+      "$type": "number",
+      "$value": 4,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:571",
+        "com.figma.scopes": [
+          "CORNER_RADIUS"
+        ]
+      }
+    }
+  },
+  "text": {
+    "primary": {
+      "$type": "color",
+      "$value": "{color.noir}",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:572",
+        "com.figma.scopes": [
+          "TEXT_FILL"
+        ]
+      }
+    },
+    "on-dark": {
+      "$type": "color",
+      "$value": "{color.blanc}",
+      "$description": "Texte blanc sur fond noir.",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:655",
+        "com.figma.scopes": [
+          "TEXT_FILL"
+        ]
+      }
+    },
+    "on-bronze": {
+      "$type": "color",
+      "$value": "{color.blanc}",
+      "$description": "Texte blanc sur fond bronze.",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:656",
+        "com.figma.scopes": [
+          "TEXT_FILL"
+        ]
+      }
+    },
+    "on-gold": {
+      "$type": "color",
+      "$value": "{color.noir}",
+      "$description": "Texte noir sur fond or.",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:657",
+        "com.figma.scopes": [
+          "TEXT_FILL"
+        ]
+      }
+    },
+    "accent-on-light": {
+      "$type": "color",
+      "$value": "{color.bronze.$root}",
+      "$description": "Repères bronze sur fond blanc.",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:658",
+        "com.figma.scopes": [
+          "TEXT_FILL"
+        ]
+      }
+    },
+    "accent-on-dark": {
+      "$type": "color",
+      "$value": "{color.or.$root}",
+      "$description": "Repères or sur fond noir ; éviter l’or en texte sur blanc.",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:659",
+        "com.figma.scopes": [
+          "TEXT_FILL"
+        ]
+      }
+    }
+  },
+  "background": {
+    "page": {
+      "$type": "color",
+      "$value": "{color.blanc}",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:834:573",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ]
+      }
+    }
+  },
+  "button": {
+    "primary": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.or.$root}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:574",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.noir}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:575",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ]
+        }
+      },
+      "radius": {
+        "$type": "number",
+        "$value": "{radius.4}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:576",
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      }
+    }
+  },
+  "typography": {
+    "font-family": {
+      "headings": {
+        "$type": "string",
+        "$value": "Montserrat",
+        "$description": "Police de référence des titres.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:628",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "body": {
+        "$type": "string",
+        "$value": "Roboto",
+        "$description": "Police de référence du corps et des légendes.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:629",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      }
+    },
+    "h1": {
+      "font-family": {
+        "$type": "string",
+        "$value": "{typography.font-family.headings}",
+        "$description": "Famille de la charte.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:630",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 700,
+        "$description": "Graisse numérique.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:631",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ]
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 48,
+        "$description": "Taille de référence de la charte, en px.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:632",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 54,
+        "$description": "Interligne de référence de la charte, en px.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:633",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": "{text.primary}",
+        "$description": "Noir de la charte par défaut, sur fond blanc ou clair.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:634",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ]
+        }
+      }
+    },
+    "h2": {
+      "font-family": {
+        "$type": "string",
+        "$value": "{typography.font-family.headings}",
+        "$description": "Famille de la charte.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:635",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 600,
+        "$description": "Graisse numérique.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:636",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ]
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 32,
+        "$description": "Taille de référence de la charte, en px.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:637",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 38,
+        "$description": "Interligne de référence de la charte, en px.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:638",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": "{text.primary}",
+        "$description": "Noir de la charte par défaut, sur fond blanc ou clair.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:639",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ]
+        }
+      }
+    },
+    "h3": {
+      "font-family": {
+        "$type": "string",
+        "$value": "{typography.font-family.headings}",
+        "$description": "Famille de la charte.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:640",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 600,
+        "$description": "Graisse numérique.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:641",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ]
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 24,
+        "$description": "Taille de référence de la charte, en px.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:642",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 30,
+        "$description": "Interligne de référence de la charte, en px.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:643",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": "{text.primary}",
+        "$description": "Noir de la charte par défaut, sur fond blanc ou clair.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:644",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ]
+        }
+      }
+    },
+    "body": {
+      "font-family": {
+        "$type": "string",
+        "$value": "{typography.font-family.body}",
+        "$description": "Famille de la charte.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:645",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$description": "Graisse numérique.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:646",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ]
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 18,
+        "$description": "Taille de référence de la charte, en px.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:647",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 28,
+        "$description": "Interligne de référence de la charte, en px.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:648",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": "{text.primary}",
+        "$description": "Noir de la charte par défaut, sur fond blanc ou clair.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:649",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ]
+        }
+      }
+    },
+    "caption": {
+      "font-family": {
+        "$type": "string",
+        "$value": "{typography.font-family.body}",
+        "$description": "Famille de la charte.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:650",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "font-weight": {
+        "$type": "number",
+        "$value": 400,
+        "$description": "Graisse numérique.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:651",
+          "com.figma.scopes": [
+            "FONT_STYLE"
+          ]
+        }
+      },
+      "font-size": {
+        "$type": "number",
+        "$value": 14,
+        "$description": "Taille de référence de la charte, en px.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:652",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "line-height": {
+        "$type": "number",
+        "$value": 20,
+        "$description": "Interligne de référence de la charte, en px.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:653",
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": "{text.primary}",
+        "$description": "Noir de la charte par défaut, sur fond blanc ou clair.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:834:654",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ]
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Mobile"
+  }
+}
