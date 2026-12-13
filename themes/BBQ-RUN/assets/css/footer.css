@@ -13,15 +13,15 @@
 }
 
 .bbq-footer__inner {
-	width: min(100% - 112px, 1616px);
+	width: min(100% - 108px, 1616px);
 	margin-inline: auto;
-	padding-block: 72px 28px;
+	padding-block: 0 28px;
 }
 
 .bbq-footer__main {
 	display: grid;
-	grid-template-columns: minmax(280px, 1.55fr) repeat(3, minmax(150px, 1fr));
-	gap: clamp(32px, 4vw, 72px);
+	grid-template-columns: minmax(240px, 1.4fr) repeat(4, minmax(0, 1fr));
+	gap: clamp(24px, 2.5vw, 48px);
 	padding-bottom: 56px;
 }
 
@@ -120,6 +120,12 @@
 	font-size: 20px;
 }
 
+.bbq-footer__faq {
+	display: flex;
+	min-height: 44px;
+	align-items: center;
+}
+
 .bbq-footer__bottom {
 	display: flex;
 	min-height: 56px;
@@ -136,20 +142,16 @@
 	font-size: 14px;
 }
 
-.bbq-footer__legal {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 8px 24px;
+.bbq-footer__legal li > span {
+	color: var(--bbq-footer-muted);
+	font-size: 16px;
+	line-height: 1.5;
 }
 
-.bbq-footer__legal a {
-	font-size: 14px;
-}
-
-@media (max-width: 1050px) {
+@media (max-width: 1200px) {
 	.bbq-footer__inner {
 		width: min(100% - 80px, 900px);
-		padding-top: 60px;
+		padding-top: 0;
 	}
 
 	.bbq-footer__main {
@@ -162,7 +164,7 @@
 	.bbq-footer__inner {
 		width: auto;
 		margin-inline: 24px;
-		padding-block: 48px 24px;
+		padding-block: 0 24px;
 	}
 
 	.bbq-footer__main {
@@ -192,7 +194,8 @@
 	}
 
 	.bbq-footer__group li a,
-	.bbq-footer__legal a {
+	.bbq-footer__legal a,
+	.bbq-footer__legal li > span {
 		display: inline-flex;
 		min-height: 44px;
 		align-items: center;
@@ -204,13 +207,154 @@
 		gap: 8px;
 	}
 
-	.bbq-footer__legal {
-		gap: 4px 20px;
-	}
 }
 
 @media (prefers-reduced-motion: reduce) {
 	.bbq-footer a {
 		transition: none;
 	}
+}
+
+.bbq-footer__socials {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 24px 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.bbq-footer__socials li { margin: 0; }
+
+.bbq-footer__social-icon {
+	display: flex;
+	width: 44px;
+	height: 44px;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid rgb(255 255 255 / 25%);
+	border-radius: 50%;
+}
+
+.bbq-footer__social-icon img {
+	display: block;
+	width: 20px;
+	height: 20px;
+	object-fit: contain;
+	filter: brightness(0) invert(1);
+}
+
+.bbq-footer__socials a:hover,
+.bbq-footer__socials a:focus-visible { border-color: var(--bbq-footer-gold); }
+
+.bbq-footer__newsletter {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	align-items: center;
+	gap: 32px 64px;
+	margin-bottom: 48px;
+	border-bottom: 1px solid rgb(255 255 255 / 15%);
+	padding-block: 54px;
+}
+
+.bbq-footer__newsletter .titre-h2-section {
+	margin-bottom: 32px;
+}
+
+.bbq-footer__newsletter-copy p {
+	max-width: 560px;
+	margin: 0;
+	color: var(--bbq-footer-muted);
+	font-size: 16px;
+	line-height: 1.6;
+}
+
+.bbq-footer__newsletter-form { min-width: 0; }
+
+.bbq-footer__newsletter-fields {
+	display: flex;
+	gap: 12px;
+}
+
+.bbq-footer__newsletter input[type="email"] {
+	width: 100%;
+	min-width: 0;
+	min-height: 54px;
+	margin: 0;
+	border: 1px solid rgb(255 255 255 / 40%);
+	border-radius: 4px;
+	padding: 14px 18px;
+	background: transparent;
+	color: #fff;
+	font: inherit;
+	opacity: 1;
+}
+
+.bbq-footer__newsletter input::placeholder { color: var(--bbq-footer-muted); opacity: 1; }
+
+.bbq-footer__newsletter button,
+.bbq-footer__newsletter input[type="submit"] {
+	flex-shrink: 0;
+	min-height: 54px;
+	border: 1px solid var(--bbq-footer-gold);
+	border-radius: 4px;
+	padding: 14px 22px;
+	background: var(--bbq-footer-gold);
+	color: var(--bbq-footer-bg);
+	font: inherit;
+	font-weight: 600;
+	line-height: 1.5;
+	white-space: nowrap;
+	opacity: 1;
+}
+
+.bbq-footer__newsletter button span { margin-left: 12px; }
+.bbq-footer__newsletter :disabled { cursor: default; }
+
+.bbq-footer__newsletter :is(input, button):focus-visible {
+	outline: 2px solid var(--bbq-footer-gold);
+	outline-offset: 4px;
+}
+
+.bbq-footer__newsletter .bbq-footer__newsletter-note {
+	margin: 12px 0 0;
+	color: var(--bbq-footer-muted);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+	.bbq-footer__newsletter { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
+
+@media (max-width: 600px) {
+	.bbq-footer__newsletter { margin-bottom: 36px; padding-block: 54px; }
+	.bbq-footer__newsletter-fields { flex-direction: column; }
+	.bbq-footer__newsletter button { width: 100%; }
+}
+
+/* Consentement explicite à la newsletter, décoché par défaut. */
+.bbq-footer__newsletter-consent {
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+	margin-top: 16px;
+	color: var(--bbq-footer-muted);
+	font-size: 14px;
+	line-height: 1.5;
+	cursor: pointer;
+}
+
+.bbq-footer__newsletter-consent input[type="checkbox"] {
+	flex: 0 0 18px;
+	width: 18px;
+	height: 18px;
+	margin: 2px 0 0;
+	accent-color: var(--bbq-footer-gold);
+}
+
+.bbq-footer__newsletter .bbq-footer__newsletter-note a {
+	font-size: inherit;
+	text-decoration: underline;
+	text-underline-offset: 3px;
 }

@@ -9,6 +9,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+require_once get_stylesheet_directory() . '/inc/shop.php';
+
 /**
  * Charge la feuille de style globale du site après Astra.
  *
@@ -19,7 +21,7 @@ function bbq_run_enqueue_styles() {
 		'bbq-run-global-style',
 		get_stylesheet_directory_uri() . '/assets/css/bbqrun.css',
 		array( 'astra-theme-css' ),
-		wp_get_theme()->get( 'Version' )
+		filemtime( get_stylesheet_directory() . '/assets/css/bbqrun.css' )
 	);
 
 	wp_enqueue_style(
@@ -33,7 +35,7 @@ function bbq_run_enqueue_styles() {
 		'bbq-run-footer-style',
 		get_stylesheet_directory_uri() . '/assets/css/footer.css',
 		array( 'bbq-run-global-style' ),
-		wp_get_theme()->get( 'Version' )
+		filemtime( get_stylesheet_directory() . '/assets/css/footer.css' )
 	);
 
 	wp_enqueue_style(
@@ -64,7 +66,7 @@ function bbq_run_enqueue_styles() {
 
 	wp_add_inline_style(
 		'bbq-run-global-style',
-		':root { --font-family-titres: "' . esc_attr( $font_titres ) . '", sans-serif; --font-family-texte: "' . esc_attr( $font_texte ) . '", sans-serif; --color-or-500: var(--ast-global-color-0, #efad5c); --color-principale: var(--ast-global-color-0, #efad5c); --color-noir: var(--ast-global-color-2, #0e0e0f); --color-texte: var(--ast-global-color-2, #0e0e0f); --color-blanc: var(--ast-global-color-4, #ffffff); --color-fond: var(--ast-global-color-4, #ffffff); }'
+		':root { --font-family-titres: "' . esc_attr( $font_titres ) . '", sans-serif; --font-family-texte: "' . esc_attr( $font_texte ) . '", sans-serif; --color-or-500: var(--ast-global-color-0, #efad5c); --color-principale: var(--ast-global-color-0, #efad5c); --color-noir: var(--ast-global-color-2, #0e0e0f); --color-texte: var(--ast-global-color-2, #0e0e0f); --color-blanc: var(--ast-global-color-4, #ffffff); --color-fond: #fefaf5; }'
 	);
 }
 add_action( 'wp_enqueue_scripts', 'bbq_run_enqueue_styles', 20 );
