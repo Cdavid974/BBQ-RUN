@@ -40,7 +40,7 @@ Le périmètre ci-dessous reste à confirmer à partir de la version effectiveme
 
 | Technologie | Rôle |
 | --- | --- |
-| React | Construction de l’interface et organisation en composants |
+| WordPress | Construction de l’interface et organisation en composants |
 | JavaScript | Logique et interactions |
 | HTML / JSX | Structure des contenus et des composants |
 | CSS | Mise en forme et adaptation aux écrans |

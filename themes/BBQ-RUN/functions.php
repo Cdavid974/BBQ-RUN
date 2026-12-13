@@ -30,6 +30,13 @@ function bbq_run_enqueue_styles() {
 	);
 
 	wp_enqueue_style(
+		'bbq-run-footer-style',
+		get_stylesheet_directory_uri() . '/assets/css/footer.css',
+		array( 'bbq-run-global-style' ),
+		wp_get_theme()->get( 'Version' )
+	);
+
+	wp_enqueue_style(
 		'bbq-run-hero-style',
 		get_stylesheet_directory_uri() . '/assets/css/hero.css',
 		array( 'bbq-run-global-style' ),

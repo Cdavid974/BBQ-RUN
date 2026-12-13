@@ -26,7 +26,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<header class="bbq-header" data-bbq-header>
 		<div class="bbq-header__inner ast-container">
 			<a class="bbq-header__logo" href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
-				<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/logos/Logo.svg' ) ); ?>" alt="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?>">
+				<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/logos/Logo.svg' ) ); ?>" alt="<?php echo esc_attr( sprintf( __( '%s — Accueil', 'bbq-run' ), get_bloginfo( 'name' ) ) ); ?>">
 			</a>
 
 			<button class="bbq-header__toggle" type="button" aria-controls="bbq-primary-menu" aria-expanded="false" data-bbq-menu-toggle>

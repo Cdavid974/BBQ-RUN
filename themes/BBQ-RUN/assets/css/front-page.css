@@ -1,0 +1,1528 @@
+/* Présentation du braai sur la page d’accueil. */
+
+.titre-h2-section {
+	position: relative;
+	max-width: min(100%, 11.81em);
+	margin: 0;
+	color: var(--color-noir, #0e0e0f);
+	font-family: var(--font-family-titres, Montserrat, sans-serif);
+	font-size: 3.25rem;
+	font-weight: 600;
+	line-height: 1.2;
+	text-align: left;
+	white-space: normal;
+}
+
+.titre-h2-section--clair {
+	color: var(--color-blanc, #fff);
+}
+
+.titre-h2-section__trait {
+	position: absolute;
+	top: calc(1.2em - 0.375rem);
+	left: -0.1875rem;
+}
+
+.presentation-braai {
+	width: 100vw;
+	margin-left: calc(50% - 50vw);
+	box-sizing: border-box;
+	min-height: 62.5rem;
+	padding: 5rem 0;
+	background-color: #fefaf5;
+	color: var(--color-texte, #181005);
+}
+
+.presentation-braai__inner {
+	display: flex;
+	width: min(100% - 6.75rem, 101rem);
+	min-height: calc(62.5rem - 10rem);
+	margin-inline: auto;
+	flex-direction: column;
+}
+
+.presentation-braai__intro {
+	display: flex;
+	min-height: 6.25rem;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 2rem;
+}
+
+.presentation-braai__eyebrow {
+	margin: 0;
+	color: #eb9932;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.125rem;
+	font-weight: 400;
+	line-height: 1.55;
+}
+
+.presentation-braai__title {
+	position: relative;
+	flex: 0 0 2.375rem;
+}
+
+.presentation-braai__grid {
+	display: grid;
+	height: 41.75rem;
+	min-height: 41.75rem;
+	flex: 0 0 41.75rem;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	align-items: stretch;
+	gap: 1.3125rem;
+	margin-top: 4.5rem;
+}
+
+.presentation-braai__column--left {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.presentation-braai__copy {
+	width: min(100%, 44.75rem);
+	margin-bottom: 5.625rem;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.125rem;
+	font-weight: 400;
+	line-height: 1.55;
+}
+
+.presentation-braai__copy p {
+	margin: 0;
+}
+
+.presentation-braai__copy p + p {
+	margin-top: 1.75rem;
+}
+
+.presentation-braai__image {
+	position: relative;
+	min-width: 0;
+	margin: 0;
+	overflow: hidden;
+}
+
+.presentation-braai__image img {
+	display: block;
+	max-width: none;
+}
+
+.presentation-braai__image--encastrable {
+	width: 100%;
+	margin-top: auto;
+	min-height: 0;
+	flex: 1 1 0;
+}
+
+.presentation-braai__image--encastrable img {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.presentation-braai__image--exterieur {
+	height: 100%;
+	min-height: 0;
+	align-self: stretch;
+	aspect-ratio: auto;
+}
+
+.presentation-braai__image--exterieur img {
+	position: absolute;
+	top: -4.84%;
+	left: -16.65%;
+	width: 116.5%;
+	height: 109.5%;
+	object-fit: cover;
+}
+
+@media (max-width: 767px) {
+	.titre-h2-section {
+		font-size: 1.5rem;
+		line-height: 1.3;
+	}
+
+	.titre-h2-section__trait {
+		top: calc(1.3em - 0.25rem);
+		transform: scale(0.461538);
+		transform-origin: left top;
+	}
+
+	.presentation-braai {
+		min-height: 103.3125rem;
+		padding: 2.5rem 0 2.625rem;
+		background-color: #fff;
+	}
+
+	.presentation-braai__inner {
+		width: calc(100% - 3rem);
+		min-height: calc(103.3125rem - 5.125rem);
+	}
+
+	.presentation-braai__intro {
+		min-height: 4.125rem;
+		gap: 0;
+	}
+
+	.presentation-braai__grid {
+		display: flex;
+		height: auto;
+		min-height: 0;
+		flex: 1 0 auto;
+		flex-direction: column;
+		gap: 1.5rem;
+		margin-top: 1.5rem;
+	}
+
+	.presentation-braai__copy {
+		width: 100%;
+		margin-bottom: 1.5rem;
+	}
+
+	.presentation-braai__image--encastrable {
+		margin-top: 0;
+		flex: 0 0 auto;
+		aspect-ratio: 992 / 960;
+	}
+
+	.presentation-braai__image--encastrable img {
+		position: static;
+	}
+
+	.presentation-braai__image--exterieur {
+		width: 100%;
+		height: auto;
+		min-height: 49.0625rem;
+		flex: 1 0 49.0625rem;
+		aspect-ratio: 342 / 785;
+	}
+
+	.presentation-braai__image--exterieur img {
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		object-position: right center;
+	}
+}
+
+/* Section « Autour du feu ». */
+.autour-du-feu {
+	width: 100vw;
+	min-height: 37.421875rem;
+	margin-left: calc(50% - 50vw);
+	box-sizing: border-box;
+	padding: 5rem 3.5rem;
+	background-color: #0e0e0f;
+	color: #fff;
+}
+
+.autour-du-feu__inner {
+	display: grid;
+	width: min(100%, 101rem);
+	min-height: 27.421875rem;
+	margin-inline: auto;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	align-items: center;
+	gap: 3.5rem;
+}
+
+.autour-du-feu__content {
+	min-width: 0;
+}
+
+.autour-du-feu__description {
+	margin: 2rem 0 0;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.125rem;
+	font-weight: 400;
+	line-height: 1.75rem;
+}
+
+.autour-du-feu__video-placeholder {
+	position: relative;
+	display: flex;
+	width: 100%;
+	box-sizing: border-box;
+	padding: 1.5rem;
+	aspect-ratio: 16 / 9;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	background-color: #262626;
+	text-align: center;
+}
+
+.autour-du-feu__video-trigger {
+	position: absolute;
+	inset: 0;
+	z-index: 2;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	box-shadow: none;
+	color: inherit;
+	cursor: pointer;
+	appearance: none;
+}
+
+.autour-du-feu__video-trigger:hover,
+.autour-du-feu__video-trigger:active,
+.autour-du-feu__video-trigger:focus {
+	border: 0;
+	background: transparent;
+	box-shadow: none;
+	color: inherit;
+}
+
+.autour-du-feu__video-trigger::before,
+.autour-du-feu__video-trigger::after {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	content: '';
+}
+
+.autour-du-feu__video-trigger::before {
+	width: 5rem;
+	height: 5rem;
+	transform: translate(-50%, -50%);
+	border: 2px solid #fff;
+	border-radius: 50%;
+	background-color: rgb(0 0 0 / 55%);
+	transition: background-color 0.2s ease;
+}
+
+.autour-du-feu__video-trigger::after {
+	transform: translate(-35%, -50%);
+	border-top: 0.75rem solid transparent;
+	border-bottom: 0.75rem solid transparent;
+	border-left: 1.125rem solid #fff;
+}
+
+.autour-du-feu__video-trigger:hover::before,
+.autour-du-feu__video-trigger:active::before {
+	background-color: rgb(0 0 0 / 75%);
+}
+
+.autour-du-feu__video-trigger:focus-visible {
+	outline: 3px solid #fff;
+	outline-offset: -5px;
+}
+
+.autour-du-feu__video-preview {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.bbq-video-dialog {
+	width: min(90vw, 64rem, 150vh);
+	max-width: none;
+	max-height: 90vh;
+	margin: auto;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: #fff;
+	overflow: visible;
+}
+
+.bbq-video-dialog::backdrop {
+	background: rgb(0 0 0 / 82%);
+}
+
+.bbq-video-dialog__content {
+	position: relative;
+	width: 100%;
+}
+
+.bbq-video-dialog__close {
+	position: absolute;
+	top: 0.75rem;
+	right: 0.75rem;
+	z-index: 2;
+	width: 2.5rem;
+	height: 2.5rem;
+	margin: 0;
+	padding: 0;
+	border: 1px solid rgb(255 255 255 / 70%);
+	border-radius: 50%;
+	background: #0e0e0f;
+	color: #fff;
+	font: 400 1.75rem/1 sans-serif;
+	cursor: pointer;
+}
+
+.bbq-video-dialog__close:focus-visible {
+	outline: 3px solid #fff;
+	outline-offset: 3px;
+}
+
+.bbq-video-dialog__player {
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	background: #0e0e0f;
+}
+
+.bbq-video-dialog__player iframe {
+	display: block;
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
+
+.bbq-video-dialog__message {
+	display: grid;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	padding: 1.5rem;
+	box-sizing: border-box;
+	place-items: center;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.125rem;
+	text-align: center;
+}
+
+.bbq-video-dialog__message[hidden] {
+	display: none;
+}
+
+@media (max-width: 767px) {
+	.autour-du-feu {
+		min-height: 47.125rem;
+		padding: 2.5rem 0 5.4375rem;
+	}
+
+	.autour-du-feu__inner {
+		display: flex;
+		width: min(calc(100% - 3rem), 20.9375rem);
+		min-height: 39.1875rem;
+		flex-direction: column;
+		align-items: stretch;
+		gap: 2rem;
+	}
+
+	.autour-du-feu__description {
+		margin-top: 1.5rem;
+	}
+
+	.autour-du-feu__video-placeholder {
+		min-height: 27.4375rem;
+		flex: 0 0 27.4375rem;
+		aspect-ratio: auto;
+	}
+}
+
+/* Section « Deux façons de vivre le braai ». */
+.gammes-braai {
+	width: 100vw;
+	min-height: 89rem;
+	margin-left: calc(50% - 50vw);
+	box-sizing: border-box;
+	padding: 5rem 3.375rem;
+	background: #fefaf5;
+	color: #0e0e0f;
+}
+
+.gammes-braai__inner {
+	width: min(100%, 101rem);
+	margin-inline: auto;
+}
+
+.gammes-braai__intro {
+	min-height: 7.0625rem;
+}
+
+.gammes-braai__title {
+	position: relative;
+	width: fit-content;
+}
+
+.gammes-braai__subtitle {
+	margin: 1rem 0 0;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.125rem;
+	font-weight: 400;
+	line-height: 1.45;
+}
+
+.gammes-braai__row {
+	display: grid;
+	min-height: 33.9375rem;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	align-items: stretch;
+	gap: 1.25rem;
+	margin-top: 3.875rem;
+}
+
+.gammes-braai__row + .gammes-braai__row {
+	margin-top: 0;
+	min-height: 34.125rem;
+}
+
+.gammes-braai__row--reverse .gammes-braai__image {
+	grid-column: 2;
+	grid-row: 1;
+}
+
+.gammes-braai__row--reverse .gammes-braai__content {
+	grid-column: 1;
+	grid-row: 1;
+}
+
+.gammes-braai__image {
+	position: relative;
+	min-width: 0;
+	min-height: 0;
+	margin: 0;
+	overflow: hidden;
+}
+
+.gammes-braai__image img {
+	position: absolute;
+	inset: 0;
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.gammes-braai__row--reverse .gammes-braai__image img {
+	width: 128.64%;
+	height: 125.46%;
+	max-width: none;
+}
+
+.gammes-braai__content {
+	display: flex;
+	min-width: 0;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+}
+
+.gammes-braai__heading {
+	max-width: 29.5rem;
+	margin: 0;
+	font-family: var(--font-family-titres, Montserrat, sans-serif);
+	font-size: 3.25rem;
+	font-weight: 600;
+	line-height: 1.2;
+}
+
+.gammes-braai__description {
+	max-width: 24.75rem;
+	margin: 2rem 0;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.25rem;
+	font-weight: 400;
+	line-height: 1.2;
+}
+
+.gammes-braai__cta {
+	display: inline-flex;
+	min-width: min(13.0625rem, 100%);
+	max-width: 100%;
+	min-height: 3.375rem;
+	box-sizing: border-box;
+	padding: 0.75rem;
+	align-items: center;
+	justify-content: center;
+	border: 0;
+	border-radius: 0.25rem;
+	background: #0e0e0f;
+	color: #eb9932;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.375rem;
+	font-weight: 400;
+	line-height: 1.2;
+	text-align: center;
+	text-decoration: none;
+	white-space: nowrap;
+	transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.gammes-braai__cta:hover {
+	background: #8c6732;
+	color: #fff;
+	font-weight: 500;
+}
+
+.gammes-braai__cta:focus-visible {
+	outline: 3px solid #8c6732;
+	outline-offset: 3px;
+}
+
+@media (max-width: 767px) {
+	.gammes-braai {
+		min-height: 73.125rem;
+		padding: 2.5rem 1.5rem;
+		background: #fff;
+	}
+
+	.gammes-braai__inner {
+		width: 100%;
+	}
+
+	.gammes-braai__intro {
+		min-height: 10.125rem;
+	}
+
+	.gammes-braai__subtitle {
+		max-width: 15.8125rem;
+		margin-top: 0.75rem;
+		font-size: 1.125rem;
+	}
+
+	.gammes-braai__row,
+	.gammes-braai__row--reverse {
+		display: flex;
+		min-height: 30.1875rem;
+		flex-direction: column;
+		gap: 0.625rem;
+		margin-top: 1.5rem;
+	}
+
+	.gammes-braai__row + .gammes-braai__row {
+		min-height: 26.3125rem;
+		margin-top: 0;
+	}
+
+	.gammes-braai__image {
+		width: 100%;
+		min-height: 14.375rem;
+		flex: 0 0 14.375rem;
+	}
+
+	.gammes-braai__image img {
+		object-fit: contain;
+	}
+
+	.gammes-braai__row--reverse .gammes-braai__image img {
+		top: 0.19%;
+		left: -0.04%;
+		width: 100%;
+		height: 112.15%;
+		object-fit: cover;
+	}
+
+	.gammes-braai__content {
+		align-items: flex-start;
+		text-align: left;
+	}
+
+	.gammes-braai__heading {
+		max-width: 100%;
+		min-height: 2.6875rem;
+		font-size: 1.5rem;
+		line-height: 1.3;
+	}
+
+	.gammes-braai__description {
+		max-width: 100%;
+		margin: 1.5rem 0 1.5rem;
+		font-size: 1.125rem;
+		line-height: 1.3;
+	}
+
+	.gammes-braai__cta {
+		min-width: min(13.1875rem, 100%);
+		min-height: 2.75rem;
+		font-size: 1.125rem;
+	}
+}
+
+/* Section « Le goût du feu et le plaisir d'être ensemble ». */
+.gout-du-feu {
+	width: 100vw;
+	min-height: 61.6875rem;
+	margin-left: calc(50% - 50vw);
+	box-sizing: border-box;
+	padding: 5rem 3.375rem;
+	background: #fefaf5;
+	color: #0e0e0f;
+}
+
+.gout-du-feu__inner {
+	width: min(100%, 101rem);
+	margin-inline: auto;
+}
+
+.gout-du-feu__intro {
+	min-height: 3.9rem;
+	margin-bottom: 0.975rem;
+}
+
+.gout-du-feu__title {
+	position: relative;
+	width: fit-content;
+}
+
+.gout-du-feu__feature {
+	display: grid;
+	min-height: 36.25rem;
+	grid-template-columns: minmax(0, 0.795fr) minmax(0, 1fr);
+	background: #0e0e0f;
+	color: #fff;
+}
+
+.gout-du-feu__statement {
+	display: flex;
+	min-width: 0;
+	padding: 3.5rem;
+	align-items: stretch;
+}
+
+.gout-du-feu__statement p {
+	max-width: 37.75rem;
+	margin: 0;
+	font-family: var(--font-family-titres, Montserrat, sans-serif);
+	font-size: 3rem;
+	font-weight: 700;
+	line-height: 1.125;
+}
+
+.gout-du-feu__image {
+	position: relative;
+	min-width: 0;
+	min-height: 0;
+	margin: 0;
+	overflow: hidden;
+}
+
+.gout-du-feu__image img {
+	position: absolute;
+	inset: 0;
+	display: block;
+	width: 100%;
+	height: 100%;
+	max-width: 100%;
+	object-fit: cover;
+	object-position: center 60%;
+}
+
+.gout-du-feu__moments {
+	display: grid;
+	min-height: 8.5625rem;
+	margin: 2rem 0 0;
+	padding: 1.125rem 0;
+	box-sizing: border-box;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	align-items: center;
+	border: 1px solid #8c6732;
+	background: #fff;
+	box-shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 2px 6px 2px rgb(0 0 0 / 15%);
+	list-style: none;
+}
+
+.gout-du-feu__moment {
+	display: flex;
+	min-width: 0;
+	padding: 0.5rem 1rem;
+	flex-direction: column;
+	align-items: center;
+	gap: 1rem;
+	text-align: left;
+}
+
+.gout-du-feu__number {
+	color: #8c6732;
+	font-family: var(--font-family-titres, Montserrat, sans-serif);
+	font-size: 1.5rem;
+	font-weight: 600;
+	line-height: 1.25;
+}
+
+.gout-du-feu__label {
+	font-family: var(--font-family-titres, Montserrat, sans-serif);
+	font-size: 1.5rem;
+	font-weight: 600;
+	line-height: 1.25;
+}
+
+/* Section « Trouver votre prochain braai ». */
+.selection-produits {
+	width: 100vw;
+	min-height: 0;
+	margin-left: calc(50% - 50vw);
+	box-sizing: border-box;
+	padding: 5rem 3.375rem;
+	background: #fefaf5;
+	color: #0e0e0f;
+}
+
+.selection-produits__inner {
+	display: flex;
+	width: min(100%, 101rem);
+	min-height: 0;
+	margin-inline: auto;
+	flex-direction: column;
+	align-items: stretch;
+}
+
+.selection-produits__intro {
+	width: 100%;
+	min-height: 7.25rem;
+	text-align: left;
+}
+
+.selection-produits__title {
+	position: relative;
+	display: inline-block;
+}
+
+.selection-produits__subtitle {
+	margin: 1rem 0 0;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.125rem;
+	font-weight: 400;
+	line-height: 1.45;
+}
+
+.selection-produits__grid {
+	display: grid;
+	width: 100%;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 1.5rem;
+	margin-top: 2rem;
+}
+
+.selection-produits__card {
+	display: flex;
+	min-width: 0;
+	min-height: 29.375rem;
+	box-sizing: border-box;
+	padding: 1rem;
+	flex-direction: column;
+	align-items: flex-start;
+	border: 1px solid #8c6732;
+	background: #fff;
+	box-shadow: 0 4px 2px rgb(0 0 0 / 25%);
+}
+
+.selection-produits__image {
+	display: flex;
+	width: 100%;
+	height: 16.25rem;
+	margin: 0;
+	align-items: center;
+	justify-content: center;
+}
+
+.selection-produits__image img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	max-width: 100%;
+	object-fit: contain;
+}
+
+.selection-produits__image picture {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+.selection-produits__details {
+	display: flex;
+	margin-top: 1rem;
+	flex-direction: column;
+	align-items: flex-start;
+	text-align: left;
+}
+
+.selection-produits__name {
+	margin: 0;
+	font-family: var(--font-family-titres, Montserrat, sans-serif);
+	font-size: 1.25rem;
+	font-weight: 600;
+	line-height: 1.2;
+}
+
+.selection-produits__availability {
+	margin: 0.625rem 0 0;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1rem;
+	font-weight: 400;
+	line-height: 1.45;
+}
+
+.selection-produits__card-cta {
+	display: flex;
+	width: fit-content;
+	max-width: 100%;
+	min-height: 2.875rem;
+	margin-top: auto;
+	box-sizing: border-box;
+	padding: 0.5rem 0.75rem;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid transparent;
+	border-radius: 0.25rem;
+	background: #0e0e0f;
+	color: #eb9932;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.125rem;
+	font-weight: 400;
+	line-height: 1.3;
+	text-align: center;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.selection-produits__all-cta {
+	display: inline-flex;
+	align-self: flex-start;
+	min-height: 3.375rem;
+	margin-top: 2rem;
+	box-sizing: border-box;
+	padding: 0.5rem 1.5rem;
+	align-items: center;
+	justify-content: center;
+	gap: 0.625rem;
+	border: 1px solid transparent;
+	border-radius: 0.25rem;
+	background: #0e0e0f;
+	color: #eb9932;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.375rem;
+	font-weight: 400;
+	line-height: 1.3;
+	text-align: center;
+	text-decoration: none;
+}
+
+.selection-produits__card-cta:hover,
+.selection-produits__card-cta:focus-visible,
+.selection-produits__all-cta:hover,
+.selection-produits__all-cta:focus-visible {
+	border-color: #8c6732;
+	background: #8c6732;
+	color: #fff;
+	font-weight: 500;
+}
+
+.selection-produits__card-cta:focus-visible,
+.selection-produits__all-cta:focus-visible {
+	outline: 3px solid #8c6732;
+	outline-offset: 3px;
+}
+
+.selection-produits__all-cta img {
+	display: block;
+	width: 1rem;
+	height: 1rem;
+	flex: 0 0 1rem;
+}
+
+.selection-produits__all-cta:hover img,
+.selection-produits__all-cta:focus-visible img {
+	filter: brightness(0) invert(1);
+}
+
+@media (min-width: 48rem) and (max-width: 74.999rem) {
+	.selection-produits__grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 767px) {
+	.selection-produits {
+		min-height: 0;
+		padding: 2.5rem 0;
+		background: #fff;
+	}
+
+	.selection-produits__inner {
+		width: calc(100% - 3rem);
+		min-height: 0;
+	}
+
+	.selection-produits__intro {
+		min-height: 11.5625rem;
+		text-align: left;
+	}
+
+	.selection-produits__subtitle {
+		margin-top: 1rem;
+		font-size: 1.125rem;
+	}
+
+	.selection-produits__grid {
+		width: 100%;
+		grid-template-columns: minmax(0, 1fr);
+		gap: 2.5rem;
+		margin-top: 1.5rem;
+	}
+
+	.selection-produits__card {
+		min-height: 26.25rem;
+		padding: 1rem;
+		align-items: center;
+		border-radius: 0.25rem;
+	}
+
+	.selection-produits__card--hexagon-800 {
+		order: 1;
+	}
+
+	.selection-produits__card--super-de-luxe {
+		order: 2;
+	}
+
+	.selection-produits__card--hexagon-1000 {
+		order: 3;
+	}
+
+	.selection-produits__card--800-super-deluxe {
+		order: 4;
+	}
+
+	.selection-produits__image {
+		height: 15rem;
+	}
+
+	.selection-produits__details {
+		margin-top: 1rem;
+		align-items: center;
+		text-align: center;
+	}
+
+	.selection-produits__name {
+		font-size: 1.25rem;
+	}
+
+	.selection-produits__card-cta {
+		width: min(16.1875rem, 100%);
+		min-height: 2.9375rem;
+		margin-top: 1rem;
+		font-size: 1.125rem;
+	}
+
+	.selection-produits__all-cta {
+		align-self: center;
+		max-width: 100%;
+		min-height: 3.375rem;
+		margin-top: 1.5rem;
+		padding-inline: 0.75rem;
+		gap: 0.5rem;
+		font-size: clamp(1rem, 4.1vw, 1.125rem);
+		white-space: nowrap;
+	}
+}
+
+@media (max-width: 767px) {
+	.gout-du-feu {
+		min-height: 103.3125rem;
+		padding: 2.5rem 0 4.4375rem;
+		background: #fff;
+	}
+
+	.gout-du-feu__inner {
+		width: calc(100% - 3rem);
+	}
+
+	.gout-du-feu__intro {
+		min-height: 4.75rem;
+		margin-bottom: 1.5rem;
+	}
+
+	.gout-du-feu__feature {
+		width: 100vw;
+		min-height: 57.625rem;
+		margin-left: calc(50% - 50vw);
+		grid-template-columns: minmax(0, 1fr);
+		grid-template-rows: 21.375rem 36.25rem;
+	}
+
+	.gout-du-feu__statement {
+		padding: 1.5rem;
+		align-items: center;
+	}
+
+	.gout-du-feu__statement p {
+		max-width: 21.8125rem;
+		font-size: 2.25rem;
+		line-height: 1.5;
+	}
+
+	.gout-du-feu__image img {
+		object-position: center center;
+	}
+
+	.gout-du-feu__moments {
+		min-height: 29.8125rem;
+		margin-top: 2.6875rem;
+		padding: 1.4375rem 1.5rem;
+		grid-template-columns: minmax(0, 1fr);
+		align-items: stretch;
+	}
+
+	.gout-du-feu__moment {
+		position: relative;
+		min-height: 8.0625rem;
+		box-sizing: border-box;
+		padding: 2.3125rem 0 1rem;
+		gap: 1rem;
+	}
+
+	.gout-du-feu__moment:last-child {
+		min-height: 10.6875rem;
+	}
+
+	.gout-du-feu__moment::before {
+		position: absolute;
+		top: 1.25rem;
+		left: 50%;
+		width: min(15.375rem, 100%);
+		height: 1px;
+		transform: translateX(-50%);
+		background: #8c6732;
+		content: '';
+	}
+
+	.gout-du-feu__label {
+		font-size: 1.5rem;
+	}
+}
+
+/* Section « Un accompagnement pour votre commande ». */
+.accompagnement-braai {
+	position: relative;
+	display: flex;
+	width: 100vw;
+	min-height: 37.5rem;
+	margin-left: calc(50% - 50vw);
+	box-sizing: border-box;
+	padding: 5rem 3.375rem;
+	flex-direction: column;
+	justify-content: center;
+	background: #0e0e0f;
+	color: #fff;
+	overflow: hidden;
+}
+
+.accompagnement-braai::before {
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	background: rgb(14 14 15 / 68%);
+	content: '';
+}
+
+.accompagnement-braai__background {
+	position: absolute;
+	inset: 0;
+	z-index: 0;
+	width: 100%;
+	height: 100%;
+	max-width: none;
+	object-fit: cover;
+	object-position: center 65%;
+}
+
+.accompagnement-braai__inner {
+	position: relative;
+	z-index: 2;
+	display: flex;
+	width: min(100%, 101rem);
+	min-height: 27.5rem;
+	margin-inline: auto;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.accompagnement-braai__title {
+	position: relative;
+}
+
+.accompagnement-braai__steps {
+	display: grid;
+	min-height: 17.3125rem;
+	margin-top: 1.5rem;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	align-items: stretch;
+	gap: 1.4375rem;
+}
+
+.accompagnement-braai__step {
+	display: flex;
+	min-width: 0;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+}
+
+.accompagnement-braai__icon {
+	display: flex;
+	width: 4rem;
+	height: 4rem;
+	align-items: center;
+	justify-content: center;
+}
+
+.accompagnement-braai__icon img {
+	display: block;
+	width: auto;
+	height: auto;
+	max-width: none;
+	object-fit: contain;
+}
+
+.accompagnement-braai__step-title {
+	margin: 1.75rem 0 0;
+	color: var(--color-blanc, #fff);
+	font-family: var(--font-family-titres, Montserrat, sans-serif);
+	font-size: 1.5rem;
+	font-weight: 600;
+	line-height: 1.25;
+}
+
+.accompagnement-braai__step-description {
+	max-width: 24rem;
+	margin: 2rem 0 0;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.125rem;
+	font-weight: 400;
+	line-height: 1.55;
+}
+
+.accompagnement-braai__step--choisir .accompagnement-braai__step-description {
+	text-align: left;
+}
+
+.contact-braai__cta:focus-visible {
+	outline: 2px solid #eb9932;
+	outline-offset: 3px;
+}
+
+/* Section « Parlons de votre projet ». */
+.contact-braai {
+	width: 100vw;
+	min-height: 22.375rem;
+	margin-left: calc(50% - 50vw);
+	box-sizing: border-box;
+	padding: 4.5rem 3.5rem;
+	background: #fff;
+	color: #0e0e0f;
+}
+
+.contact-braai__inner {
+	display: flex;
+	width: min(100%, 101rem);
+	min-height: 13.375rem;
+	margin-inline: auto;
+	flex-direction: column;
+	align-items: flex-start;
+}
+
+.contact-braai__title {
+	position: relative;
+}
+
+.contact-braai__description {
+	max-width: 56.25rem;
+	margin: 2rem 0 0;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.125rem;
+	font-weight: 400;
+	line-height: 1.45;
+}
+
+.contact-braai__cta {
+	display: flex;
+	width: min(16.875rem, 100%);
+	min-height: 3.375rem;
+	margin-top: 2rem;
+	box-sizing: border-box;
+	padding: 0.5rem 1.25rem;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid transparent;
+	border-radius: 0.25rem;
+	background: #0e0e0f;
+	color: #eb9932;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.375rem;
+	font-weight: 400;
+	line-height: 1.3;
+	text-align: center;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.contact-braai__cta:hover,
+.contact-braai__cta:focus-visible {
+	border-color: #8c6732;
+	background: #8c6732;
+	color: #fff;
+	font-weight: 500;
+}
+
+@media (max-width: 767px) {
+	.accompagnement-braai {
+		min-height: 75.75rem;
+		padding: 2.5rem 1.5rem;
+	}
+
+	.accompagnement-braai__background {
+		object-position: 38% center;
+	}
+
+	.accompagnement-braai::before {
+		background: rgb(14 14 15 / 55%);
+	}
+
+	.accompagnement-braai__inner {
+		width: 100%;
+		min-height: 70.75rem;
+	}
+
+	.accompagnement-braai__steps {
+		min-height: 0;
+		flex: 1 1 auto;
+		margin-top: 0;
+		grid-template-columns: minmax(0, 1fr);
+		grid-template-rows: repeat(3, minmax(14.5rem, 1fr));
+		gap: 1.5rem;
+	}
+
+	.accompagnement-braai__step {
+		align-items: stretch;
+		text-align: left;
+	}
+
+	.accompagnement-braai__icon {
+		align-self: center;
+	}
+
+	.accompagnement-braai__step-title {
+		margin-top: 1.25rem;
+		font-size: 1.5rem;
+		line-height: 1.25;
+	}
+
+	.accompagnement-braai__step-description,
+	.accompagnement-braai__step--choisir .accompagnement-braai__step-description {
+		max-width: none;
+		margin-top: 1.25rem;
+		text-align: left;
+	}
+
+	.contact-braai {
+		min-height: 21.375rem;
+		padding: 2.5rem 1.5rem;
+	}
+
+	.contact-braai__inner {
+		width: 100%;
+		min-height: 16.375rem;
+	}
+
+	.contact-braai__description {
+		margin-top: 2rem;
+		font-size: 1.125rem;
+	}
+
+	.contact-braai__cta {
+		width: min(16.875rem, 100%);
+		margin-top: 2rem;
+		font-size: 1.125rem;
+	}
+}
+
+/* Ordre des dernières sections selon le format de la maquette. */
+.bbq-home-suite {
+	display: flex;
+	flex-direction: column;
+}
+
+@media (max-width: 767px) {
+	.bbq-home-suite > .galerie-braai {
+		order: -1;
+	}
+}
+
+/* Section « Le braai en images ». */
+.galerie-braai {
+	width: 100vw;
+	min-height: 57.25rem;
+	margin-left: calc(50% - 50vw);
+	box-sizing: border-box;
+	padding: 5rem 3.5rem;
+	background: #fefaf5;
+	color: #0e0e0f;
+}
+
+.galerie-braai__inner {
+	width: min(100%, 101rem);
+	margin-inline: auto;
+}
+
+.galerie-braai__intro {
+	min-height: 9.75rem;
+}
+
+.galerie-braai__title {
+	position: relative;
+	width: fit-content;
+}
+
+.galerie-braai__title-mobile,
+.galerie-braai__subtitle--mobile {
+	display: none;
+}
+
+.galerie-braai__subtitle {
+	margin: 1.625rem 0 0;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.125rem;
+	font-weight: 400;
+	line-height: 1.45;
+}
+
+.galerie-braai__grid {
+	display: grid;
+	width: 100%;
+	height: 37.5rem;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	grid-template-rows: repeat(2, minmax(0, 1fr));
+	gap: 0;
+	overflow: hidden;
+}
+
+.galerie-braai__photo {
+	position: relative;
+	min-width: 0;
+	min-height: 0;
+	margin: 0;
+	overflow: hidden;
+}
+
+.galerie-braai__photo img {
+	position: absolute;
+	inset: 0;
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.galerie-braai__photo--jardin {
+	grid-column: 1;
+	grid-row: 1 / span 2;
+}
+
+.galerie-braai__photo--terrasse {
+	grid-column: 2;
+	grid-row: 1;
+}
+
+.galerie-braai__photo--potjie {
+	grid-column: 3;
+	grid-row: 1;
+}
+
+.galerie-braai__photo--potjie img {
+	top: 0.1%;
+	left: 0.02%;
+	width: 100%;
+	height: 106.35%;
+	max-width: none;
+}
+
+.galerie-braai__photo--interieur {
+	grid-column: 4;
+	grid-row: 1 / span 2;
+}
+
+.galerie-braai__photo--cuisine {
+	grid-column: 2;
+	grid-row: 2;
+}
+
+.galerie-braai__photo--piscine {
+	grid-column: 3;
+	grid-row: 2;
+}
+
+.galerie-braai__grid--mobile {
+	display: none;
+}
+
+@media (max-width: 767px) {
+	.galerie-braai {
+		min-height: 74.0625rem;
+		padding: 2.5rem 1.5rem;
+		background: #0e0e0f;
+		color: #fff;
+	}
+
+	.galerie-braai__inner {
+		width: 100%;
+	}
+
+	.galerie-braai .titre-h2-section {
+		color: var(--color-blanc, #fff);
+	}
+
+	.galerie-braai__intro {
+		min-height: 9.0625rem;
+	}
+
+	.galerie-braai__title {
+		width: 100%;
+		min-height: 4.25rem;
+	}
+
+	.galerie-braai__title-desktop,
+	.galerie-braai__subtitle--desktop {
+		display: none;
+	}
+
+	.galerie-braai__title-mobile,
+	.galerie-braai__subtitle--mobile {
+		display: block;
+	}
+
+	.galerie-braai__subtitle {
+		margin-top: 1.25rem;
+		font-size: 1rem;
+		line-height: 1.2;
+	}
+
+	.galerie-braai__subtitle--mobile {
+		min-height: 3.5625rem;
+	}
+
+	.galerie-braai__grid--desktop {
+		display: none;
+	}
+
+	.galerie-braai__grid--mobile {
+		display: grid;
+		height: auto;
+		grid-template-columns: minmax(0, 1fr);
+		grid-template-rows: repeat(4, 13.75rem);
+		gap: 1.25rem;
+		margin-top: 1.25rem;
+		overflow: visible;
+	}
+
+	.galerie-braai__grid--mobile .galerie-braai__photo {
+		min-height: 13.75rem;
+	}
+}

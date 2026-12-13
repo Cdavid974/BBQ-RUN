@@ -1,7 +1,7 @@
 /* Styles de l'en-tête personnalisé BBQ RUN. */
 
 .bbq-header {
-	position: fixed;
+	position: sticky;
 	width: 100%;
 	z-index: 20;
 	background-color: var(--color-noir);
