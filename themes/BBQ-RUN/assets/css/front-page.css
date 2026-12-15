@@ -394,9 +394,10 @@
 /* Section « Deux façons de vivre le braai ». */
 .gammes-braai {
 	width: 100vw;
+	min-height: 89rem;
 	margin-left: calc(50% - 50vw);
 	box-sizing: border-box;
-	padding: 4.5rem clamp(1.5rem, 5vw, 5rem);
+	padding: 5rem 3.375rem;
 	background: #fefaf5;
 	color: #0e0e0f;
 }
@@ -407,24 +408,16 @@
 }
 
 .gammes-braai__intro {
-	display: grid;
-	width: 100%;
-	max-width: 76rem;
-	grid-template-columns: minmax(0, 1.25fr) minmax(16rem, 0.75fr);
-	align-items: end;
-	gap: 2rem;
+	min-height: 7.0625rem;
 }
 
 .gammes-braai__title {
 	position: relative;
 	width: fit-content;
-	max-width: 13em;
 }
 
 .gammes-braai__subtitle {
-	max-width: 25rem;
-	margin: 0;
-	justify-self: end;
+	margin: 1rem 0 0;
 	font-family: var(--font-family-texte, Roboto, sans-serif);
 	font-size: 1.125rem;
 	font-weight: 400;
@@ -433,24 +426,21 @@
 
 .gammes-braai__row {
 	display: grid;
-	grid-template-columns: minmax(0, 1.2fr) minmax(17rem, 0.8fr);
-	align-items: center;
-	gap: clamp(2rem, 5vw, 5rem);
-	margin-top: 2.5rem;
+	min-height: 33.9375rem;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	align-items: stretch;
+	gap: 1.25rem;
+	margin-top: 3.875rem;
 }
 
 .gammes-braai__row + .gammes-braai__row {
-	grid-template-columns: minmax(17rem, 0.8fr) minmax(0, 1.2fr);
-	margin-top: 2.75rem;
+	margin-top: 0;
+	min-height: 34.125rem;
 }
 
 .gammes-braai__row--reverse .gammes-braai__image {
 	grid-column: 2;
 	grid-row: 1;
-	width: 100%;
-	max-width: 40rem;
-	justify-self: end;
-	margin-top: -1rem;
 }
 
 .gammes-braai__row--reverse .gammes-braai__content {
@@ -461,8 +451,8 @@
 .gammes-braai__image {
 	position: relative;
 	min-width: 0;
+	min-height: 0;
 	margin: 0;
-	aspect-ratio: 1.72;
 	overflow: hidden;
 }
 
@@ -475,21 +465,19 @@
 	object-fit: cover;
 }
 
-.gammes-braai__row--reverse .gammes-braai__image {
-	aspect-ratio: 0.98;
-}
-
 .gammes-braai__row--reverse .gammes-braai__image img {
-	object-position: 40% center;
+	width: 128.64%;
+	height: 125.46%;
+	max-width: none;
 }
 
 .gammes-braai__content {
 	display: flex;
 	min-width: 0;
 	flex-direction: column;
-	align-items: flex-start;
+	align-items: center;
 	justify-content: center;
-	text-align: left;
+	text-align: center;
 }
 
 .gammes-braai__heading {
@@ -503,7 +491,7 @@
 
 .gammes-braai__description {
 	max-width: 24.75rem;
-	margin: 1.25rem 0 1.5rem;
+	margin: 2rem 0;
 	font-family: var(--font-family-texte, Roboto, sans-serif);
 	font-size: 1.25rem;
 	font-weight: 400;
@@ -546,7 +534,8 @@
 
 @media (max-width: 767px) {
 	.gammes-braai {
-		padding: 3rem 1.25rem;
+		min-height: 73.125rem;
+		padding: 2.5rem 1.5rem;
 		background: #fff;
 	}
 
@@ -555,7 +544,7 @@
 	}
 
 	.gammes-braai__intro {
-		display: block;
+		min-height: 10.125rem;
 	}
 
 	.gammes-braai__subtitle {
@@ -567,29 +556,32 @@
 	.gammes-braai__row,
 	.gammes-braai__row--reverse {
 		display: flex;
+		min-height: 30.1875rem;
 		flex-direction: column;
-		gap: 1rem;
-		margin-top: 2rem;
+		gap: 0.625rem;
+		margin-top: 1.5rem;
 	}
 
 	.gammes-braai__row + .gammes-braai__row {
-		margin-top: 2rem;
+		min-height: 26.3125rem;
+		margin-top: 0;
 	}
 
 	.gammes-braai__image {
 		width: 100%;
-		max-width: none;
-		aspect-ratio: 1.45;
-		flex: none;
-		margin: 0;
-	}
-
-	.gammes-braai__row--reverse .gammes-braai__image {
-		aspect-ratio: 1.45;
-		margin: 0;
+		min-height: 14.375rem;
+		flex: 0 0 14.375rem;
 	}
 
 	.gammes-braai__image img {
+		object-fit: contain;
+	}
+
+	.gammes-braai__row--reverse .gammes-braai__image img {
+		top: 0.19%;
+		left: -0.04%;
+		width: 100%;
+		height: 112.15%;
 		object-fit: cover;
 	}
 
@@ -600,13 +592,14 @@
 
 	.gammes-braai__heading {
 		max-width: 100%;
+		min-height: 2.6875rem;
 		font-size: 1.5rem;
 		line-height: 1.3;
 	}
 
 	.gammes-braai__description {
 		max-width: 100%;
-		margin: 0.75rem 0 1.25rem;
+		margin: 1.5rem 0 1.5rem;
 		font-size: 1.125rem;
 		line-height: 1.3;
 	}
@@ -618,112 +611,158 @@
 	}
 }
 
-/* Section « Le goût du feu et le plaisir d'être ensemble ». */
-.gout-du-feu {
+/* Section « Notre histoire ». */
+.histoire-bbq-run {
 	width: 100vw;
-	min-height: 61.6875rem;
 	margin-left: calc(50% - 50vw);
 	box-sizing: border-box;
-	padding: 5rem 3.375rem;
-	background: #fefaf5;
+	padding: 80px 54px;
+	background: #fff;
 	color: #0e0e0f;
 }
 
-.gout-du-feu__inner {
-	width: min(100%, 101rem);
+.histoire-bbq-run__inner {
+	width: 100%;
 	margin-inline: auto;
 }
 
-.gout-du-feu__intro {
-	min-height: 3.9rem;
-	margin-bottom: 0.975rem;
-}
-
-.gout-du-feu__title {
-	position: relative;
-	width: fit-content;
-}
-
-.gout-du-feu__feature {
+.histoire-bbq-run__intro {
 	display: grid;
-	min-height: 36.25rem;
-	grid-template-columns: minmax(0, 0.795fr) minmax(0, 1fr);
+	width: 100%;
+	min-height: 18.4375rem;
+	margin-left: 0;
+	grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+	align-items: center;
+	column-gap: 4.125rem;
+}
+
+.histoire-bbq-run__invitation {
+	max-width: 43.3125rem;
+	padding-top: 0.25rem;
+	justify-self: end;
+}
+
+.histoire-bbq-run__copy {
+	margin: 0;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.125rem;
+	font-weight: 400;
+	line-height: 1.55;
+}
+
+.histoire-bbq-run__cta {
+	display: inline-flex;
+	min-width: 14.75rem;
+	max-width: 100%;
+	min-height: 3.625rem;
+	margin-top: 2rem;
+	padding: 0.5rem 1.5rem;
+	box-sizing: border-box;
+	align-items: center;
+	justify-content: center;
+	gap: 0.625rem;
+	border: 0;
+	border-radius: 0.625rem;
 	background: #0e0e0f;
 	color: #fff;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.375rem;
+	font-weight: 400;
+	line-height: 1.2727;
+	text-align: center;
+	text-decoration: none;
 }
 
-.gout-du-feu__statement {
-	display: flex;
-	min-width: 0;
-	padding: 3.5rem;
-	align-items: stretch;
+.histoire-bbq-run__cta-icon {
+	position: relative;
+	display: block;
+	width: 1rem;
+	height: 1rem;
+	flex: 0 0 1rem;
 }
 
-.gout-du-feu__statement p {
-	max-width: 37.75rem;
-	margin: 0;
-	font-family: var(--font-family-titres, Montserrat, sans-serif);
-	font-size: 3rem;
-	font-weight: 700;
-	line-height: 1.125;
+.histoire-bbq-run__cta-icon img {
+	position: absolute;
+	top: 0;
+	left: 0;
+	display: block;
 }
 
-.gout-du-feu__image {
+.histoire-bbq-run__cta-icon-hover {
+	opacity: 0;
+}
+
+.histoire-bbq-run__cta:hover,
+.histoire-bbq-run__cta:focus-visible {
+	background: #8c6732;
+	color: #fff;
+	font-weight: 500;
+}
+
+.histoire-bbq-run__cta:hover .histoire-bbq-run__cta-icon-default,
+.histoire-bbq-run__cta:focus-visible .histoire-bbq-run__cta-icon-default {
+	opacity: 0;
+}
+
+.histoire-bbq-run__cta:hover .histoire-bbq-run__cta-icon-hover,
+.histoire-bbq-run__cta:focus-visible .histoire-bbq-run__cta-icon-hover {
+	opacity: 1;
+}
+
+.histoire-bbq-run__cta:focus-visible {
+	outline: 3px solid #eb9932;
+	outline-offset: 3px;
+}
+
+.histoire-bbq-run__gallery {
+	display: grid;
+	width: 100%;
+	grid-template-columns: minmax(0, 1.23fr) minmax(0, 1fr);
+	gap: 3.375rem;
+	margin-top: 2rem;
+}
+
+.histoire-bbq-run__photo {
 	position: relative;
 	min-width: 0;
-	min-height: 0;
 	margin: 0;
+	aspect-ratio: 717 / 458;
+	border-radius: 1.5rem;
 	overflow: hidden;
 }
 
-.gout-du-feu__image img {
+.histoire-bbq-run__photo img {
 	position: absolute;
 	inset: 0;
 	display: block;
 	width: 100%;
 	height: 100%;
-	max-width: 100%;
 	object-fit: cover;
-	object-position: center 60%;
 }
 
-.gout-du-feu__moments {
+.histoire-bbq-run__photo--main {
+	aspect-ratio: 880 / 926;
+}
+
+.histoire-bbq-run__photo--main img {
+	object-position: 40% center;
+}
+
+.histoire-bbq-run__gallery-side {
 	display: grid;
-	min-height: 8.5625rem;
-	margin: 2rem 0 0;
-	padding: 1.125rem 0;
-	box-sizing: border-box;
-	grid-template-columns: repeat(3, minmax(0, 1fr));
-	align-items: center;
-	border: 1px solid #8c6732;
-	background: #fff;
-	box-shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 2px 6px 2px rgb(0 0 0 / 15%);
-	list-style: none;
-}
-
-.gout-du-feu__moment {
-	display: flex;
 	min-width: 0;
-	padding: 0.5rem 1rem;
-	flex-direction: column;
-	align-items: center;
-	gap: 1rem;
-	text-align: left;
+	grid-template-rows: repeat(2, minmax(0, 1fr));
+	gap: 0.625rem;
 }
 
-.gout-du-feu__number {
-	color: #8c6732;
-	font-family: var(--font-family-titres, Montserrat, sans-serif);
-	font-size: 1.5rem;
-	font-weight: 600;
-	line-height: 1.25;
-}
+@media (min-width: 768px) and (max-width: 1100px) {
+	.histoire-bbq-run__intro {
+		column-gap: 2rem;
+	}
 
-.gout-du-feu__label {
-	font-family: var(--font-family-titres, Montserrat, sans-serif);
-	font-size: 1.5rem;
-	font-weight: 600;
-	line-height: 1.25;
+	.histoire-bbq-run__gallery {
+		gap: clamp(1.5rem, 3vw, 3rem);
+	}
 }
 
 /* Section « Trouver votre prochain braai ». */
@@ -998,77 +1037,43 @@
 }
 
 @media (max-width: 767px) {
-	.gout-du-feu {
-		min-height: 103.3125rem;
-		padding: 2.5rem 0 4.4375rem;
-		background: #fff;
+	.histoire-bbq-run__inner {
+		width: 100%;
 	}
 
-	.gout-du-feu__inner {
-		width: calc(100% - 3rem);
-	}
-
-	.gout-du-feu__intro {
-		min-height: 4.75rem;
-		margin-bottom: 1.5rem;
-	}
-
-	.gout-du-feu__feature {
-		width: 100vw;
-		min-height: 57.625rem;
-		margin-left: calc(50% - 50vw);
+	.histoire-bbq-run__intro {
+		width: 100%;
+		min-height: 0;
+		margin: 0;
 		grid-template-columns: minmax(0, 1fr);
-		grid-template-rows: 21.375rem 36.25rem;
+		align-items: start;
+		row-gap: 1.5rem;
 	}
 
-	.gout-du-feu__statement {
-		padding: 1.5rem;
-		align-items: center;
+	.histoire-bbq-run__invitation {
+		max-width: 100%;
+		padding-top: 0;
+		justify-self: start;
 	}
 
-	.gout-du-feu__statement p {
-		max-width: 21.8125rem;
-		font-size: 2.25rem;
-		line-height: 1.5;
-	}
-
-	.gout-du-feu__image img {
-		object-position: center center;
-	}
-
-	.gout-du-feu__moments {
-		min-height: 29.8125rem;
-		margin-top: 2.6875rem;
-		padding: 1.4375rem 1.5rem;
+	.histoire-bbq-run__gallery {
+		width: 100%;
 		grid-template-columns: minmax(0, 1fr);
-		align-items: stretch;
+		gap: 0.625rem;
+		margin-top: 2rem;
 	}
 
-	.gout-du-feu__moment {
-		position: relative;
-		min-height: 8.0625rem;
-		box-sizing: border-box;
-		padding: 2.3125rem 0 1rem;
-		gap: 1rem;
+	.histoire-bbq-run__gallery-side {
+		grid-template-rows: none;
+		gap: 0.625rem;
 	}
 
-	.gout-du-feu__moment:last-child {
-		min-height: 10.6875rem;
+	.histoire-bbq-run__photo--main {
+		aspect-ratio: 4 / 5;
 	}
 
-	.gout-du-feu__moment::before {
-		position: absolute;
-		top: 1.25rem;
-		left: 50%;
-		width: min(15.375rem, 100%);
-		height: 1px;
-		transform: translateX(-50%);
-		background: #8c6732;
-		content: '';
-	}
-
-	.gout-du-feu__label {
-		font-size: 1.5rem;
+	.histoire-bbq-run__cta {
+		margin-top: 2rem;
 	}
 }
 

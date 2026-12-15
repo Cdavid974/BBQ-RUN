@@ -136,16 +136,16 @@ get_header();
 				array(
 					'slug'        => 'autoportant',
 					'title'       => __( 'Braais autoportants', 'bbq-run' ),
-					'description' => __( 'Un espace de cuisson indépendant pour votre jardin ou votre terrasse.', 'bbq-run' ),
+					'description' => __( 'Installé sur une terrasse ou dans un jardin, le braai autoportant crée un espace de cuisson dédié. Il trouve sa place dans un coin repas pensé pour profiter du plein air. On prépare les braises, on cuisine sur la grille et on partage le repas dehors, autour du feu.', 'bbq-run' ),
 					'image'       => 'braai-autoportant.jpg',
 					'alt'         => __( 'Braai autoportant allumé sur une terrasse, avec une réserve de bois', 'bbq-run' ),
 				),
 				array(
 					'slug'        => 'encastrable',
 					'title'       => __( 'Braais encastrables', 'bbq-run' ),
-					'description' => __( 'Le braai au cœur de votre cuisine extérieure.', 'bbq-run' ),
+					'description' => __( 'Intégré à une cuisine extérieure, le braai encastrable s’inscrit au cœur de votre aménagement. Il devient le point de cuisson autour duquel organiser le plan de travail et l’espace repas. Préparez le feu, cuisinez sur la grille et prolongez le moment avec vos proches.', 'bbq-run' ),
 					'image'       => 'braai-encastrable.jpg',
-					'alt'         => __( 'Braai encastrable dans une cuisine extérieure en pierre, près d’un évier', 'bbq-run' ),
+					'alt'         => __( 'Braai encastrable intégré à une cuisine extérieure en pierre, près d’un évier', 'bbq-run' ),
 				),
 			);
 
@@ -174,29 +174,37 @@ get_header();
 		</div>
 	</section>
 
-	<section id="section-gout-du-feu" class="gout-du-feu" aria-labelledby="gout-du-feu-title">
-		<div class="gout-du-feu__inner">
-			<header class="gout-du-feu__intro">
-				<h2 id="gout-du-feu-title" class="titre-h2-section gout-du-feu__title">
-					<?php esc_html_e( "Le goût du feu et le plaisir d'être ensemble", 'bbq-run' ); ?>
+	<section id="section-notre-histoire" class="histoire-bbq-run" aria-labelledby="histoire-bbq-run-title">
+		<div class="histoire-bbq-run__inner">
+			<div class="histoire-bbq-run__intro">
+				<h2 id="histoire-bbq-run-title" class="titre-h2-section histoire-bbq-run__title">
+					<?php esc_html_e( 'En savoir plus sur BBQ RUN', 'bbq-run' ); ?>
 					<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true">
 				</h2>
-			</header>
-
-			<div class="gout-du-feu__feature">
-				<div class="gout-du-feu__statement">
-					<p><?php esc_html_e( 'Le goût du feu. Le plaisir d’être ensemble.', 'bbq-run' ); ?></p>
+				<div class="histoire-bbq-run__invitation">
+					<p class="histoire-bbq-run__copy"><?php esc_html_e( 'Découvrez la culture du braai, inspirée de la tradition sud-africaine de cuisson au feu de bois, et les valeurs de partage que nous souhaitons faire vivre à La Réunion.', 'bbq-run' ); ?></p>
+					<a class="histoire-bbq-run__cta" href="<?php echo esc_url( home_url( '/notre-histoire/' ) ); ?>">
+						<span><?php esc_html_e( 'Notre histoire', 'bbq-run' ); ?></span>
+						<span class="histoire-bbq-run__cta-icon" aria-hidden="true">
+							<img class="histoire-bbq-run__cta-icon-default" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/notre-histoire/cta-arrow.svg' ) ); ?>" alt="">
+							<img class="histoire-bbq-run__cta-icon-hover" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/notre-histoire/cta-arrow-hover.svg' ) ); ?>" alt="">
+						</span>
+					</a>
 				</div>
-				<figure class="gout-du-feu__image">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/image-section-decouverte.webp' ) ); ?>" alt="<?php esc_attr_e( 'Braai autoportant au feu de bois dans un jardin, avec deux marmites sur la grille', 'bbq-run' ); ?>" width="1360" height="2048" loading="lazy">
-				</figure>
 			</div>
-
-			<ol class="gout-du-feu__moments">
-				<li class="gout-du-feu__moment"><span class="gout-du-feu__number">01</span><span class="gout-du-feu__label"><?php esc_html_e( 'Cuisiner au feu de bois', 'bbq-run' ); ?></span></li>
-				<li class="gout-du-feu__moment"><span class="gout-du-feu__number">02</span><span class="gout-du-feu__label"><?php esc_html_e( 'Se retrouver dehors', 'bbq-run' ); ?></span></li>
-				<li class="gout-du-feu__moment"><span class="gout-du-feu__number">03</span><span class="gout-du-feu__label"><?php esc_html_e( 'Prendre le temps de partager', 'bbq-run' ); ?></span></li>
-			</ol>
+			<div class="histoire-bbq-run__gallery" role="group" aria-label="<?php esc_attr_e( 'Le braai en situation', 'bbq-run' ); ?>">
+				<figure class="histoire-bbq-run__photo histoire-bbq-run__photo--main">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-jardin.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Braai autoportant allumé dans un jardin, avec une réserve de bois en dessous', 'bbq-run' ); ?>" width="2000" height="1500" loading="lazy">
+				</figure>
+				<div class="histoire-bbq-run__gallery-side">
+					<figure class="histoire-bbq-run__photo">
+						<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-terrasse.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable allumé sur une terrasse, près d’une table dressée', 'bbq-run' ); ?>" width="2000" height="1324" loading="lazy">
+					</figure>
+					<figure class="histoire-bbq-run__photo">
+						<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-piscine.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable allumé près d’une piscine éclairée au crépuscule', 'bbq-run' ); ?>" width="2000" height="1330" loading="lazy">
+					</figure>
+				</div>
+			</div>
 		</div>
 	</section>
 
