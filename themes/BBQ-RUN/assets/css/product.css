@@ -229,7 +229,7 @@ body.bbq-single-product #content #primary {
 	margin: 0;
 	padding: .8rem 1.5rem;
 	border: 0;
-	border-radius: 4px;
+	border-radius: 10px;
 	background: #0e0e0f;
 	color: #eb9932;
 	font-family: var(--font-family-texte, Roboto, sans-serif);
@@ -391,7 +391,7 @@ body.bbq-single-product #content #primary {
 	align-items: center;
 	justify-content: center;
 	border: 1px solid transparent;
-	border-radius: 4px;
+	border-radius: 10px;
 	padding: 8px 24px;
 	background: #0e0e0f;
 	color: #eb9932;

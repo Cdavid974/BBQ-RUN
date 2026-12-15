@@ -174,7 +174,7 @@ body.bbq-cart-page-body #content #primary {
 	justify-content: center;
 	padding: .5rem 1rem;
 	border: 1px solid #0e0e0f;
-	border-radius: 4px;
+	border-radius: 10px;
 	background: #0e0e0f;
 	color: #eb9932;
 	font-family: inherit;
@@ -330,7 +330,7 @@ body.bbq-cart-page-body #content #primary {
 .bbq-cart-page-body #content .bbq-cart-page :is(.bbq-cart__cta, .checkout-button, .return-to-shop a) {
 	max-width: 100%;
 	border: 1px solid transparent;
-	border-radius: 4px;
+	border-radius: 10px;
 	background: #0e0e0f;
 	color: #eb9932;
 	font-weight: 400;

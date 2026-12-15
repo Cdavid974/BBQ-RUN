@@ -70,7 +70,7 @@
 	margin: 0;
 }
 
-.presentation-braai__copy p + p {
+.presentation-braai__copy p+p {
 	margin-top: 1.75rem;
 }
 
@@ -79,6 +79,7 @@
 	min-width: 0;
 	margin: 0;
 	overflow: hidden;
+	border-radius: 24px;
 }
 
 .presentation-braai__image img {
@@ -106,6 +107,7 @@
 	min-height: 0;
 	align-self: stretch;
 	aspect-ratio: auto;
+	border-radius: 24px;
 }
 
 .presentation-braai__image--exterieur img {
@@ -433,7 +435,7 @@
 	margin-top: 3.875rem;
 }
 
-.gammes-braai__row + .gammes-braai__row {
+.gammes-braai__row+.gammes-braai__row {
 	margin-top: 0;
 	min-height: 34.125rem;
 }
@@ -454,6 +456,7 @@
 	min-height: 0;
 	margin: 0;
 	overflow: hidden;
+	border-radius: 24px;
 }
 
 .gammes-braai__image img {
@@ -508,7 +511,7 @@
 	align-items: center;
 	justify-content: center;
 	border: 0;
-	border-radius: 0.25rem;
+	border-radius: 10px;
 	background: #0e0e0f;
 	color: #eb9932;
 	font-family: var(--font-family-texte, Roboto, sans-serif);
@@ -562,7 +565,7 @@
 		margin-top: 1.5rem;
 	}
 
-	.gammes-braai__row + .gammes-braai__row {
+	.gammes-braai__row+.gammes-braai__row {
 		min-height: 26.3125rem;
 		margin-top: 0;
 	}
@@ -662,7 +665,7 @@
 	justify-content: center;
 	gap: 0.625rem;
 	border: 0;
-	border-radius: 0.625rem;
+	border-radius: 10px;
 	background: #0e0e0f;
 	color: #fff;
 	font-family: var(--font-family-texte, Roboto, sans-serif);
@@ -720,6 +723,7 @@
 	grid-template-columns: minmax(0, 1.23fr) minmax(0, 1fr);
 	gap: 3.375rem;
 	margin-top: 2rem;
+	border-radius: 24px;
 }
 
 .histoire-bbq-run__photo {
@@ -727,8 +731,10 @@
 	min-width: 0;
 	margin: 0;
 	aspect-ratio: 717 / 458;
-	border-radius: 1.5rem;
+	border-radius: 0;
 	overflow: hidden;
+	border-radius: 24px
+	
 }
 
 .histoire-bbq-run__photo img {
@@ -736,16 +742,20 @@
 	inset: 0;
 	display: block;
 	width: 100%;
+	border-radius: 24px;
 	height: 100%;
 	object-fit: cover;
+	border-radius: 24px;
 }
 
 .histoire-bbq-run__photo--main {
 	aspect-ratio: 880 / 926;
+	
 }
 
 .histoire-bbq-run__photo--main img {
 	object-position: 40% center;
+	
 }
 
 .histoire-bbq-run__gallery-side {
@@ -753,6 +763,7 @@
 	min-width: 0;
 	grid-template-rows: repeat(2, minmax(0, 1fr));
 	gap: 0.625rem;
+	border-radius: 24px;
 }
 
 @media (min-width: 768px) and (max-width: 1100px) {
@@ -883,7 +894,7 @@
 	align-items: center;
 	justify-content: center;
 	border: 1px solid transparent;
-	border-radius: 0.25rem;
+	border-radius: 10px;
 	background: #0e0e0f;
 	color: #eb9932;
 	font-family: var(--font-family-texte, Roboto, sans-serif);
@@ -906,7 +917,7 @@
 	justify-content: center;
 	gap: 0.625rem;
 	border: 1px solid transparent;
-	border-radius: 0.25rem;
+	border-radius: 10px;
 	background: #0e0e0f;
 	color: #eb9932;
 	font-family: var(--font-family-texte, Roboto, sans-serif);
@@ -1230,7 +1241,7 @@
 	align-items: center;
 	justify-content: center;
 	border: 1px solid transparent;
-	border-radius: 0.25rem;
+	border-radius: 10px;
 	background: #0e0e0f;
 	color: #eb9932;
 	font-family: var(--font-family-texte, Roboto, sans-serif);
@@ -1329,7 +1340,7 @@
 }
 
 @media (max-width: 767px) {
-	.bbq-home-suite > .galerie-braai {
+	.bbq-home-suite>.galerie-braai {
 		order: -1;
 	}
 }

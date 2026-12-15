@@ -93,7 +93,7 @@ $bbq_run_social_profiles = array(
                     <div class="bbq-footer__newsletter-fields">
                         <label class="screen-reader-text" for="footer-newsletter-email">Votre adresse e-mail</label>
                         <input id="footer-newsletter-email" type="email" placeholder="Votre adresse e-mail" autocomplete="email" disabled aria-describedby="footer-newsletter-status">
-                        <button type="button" disabled aria-describedby="footer-newsletter-status">Je m’inscris <span aria-hidden="true">→</span></button>
+                        <button class="bbq-cta" type="button" disabled aria-describedby="footer-newsletter-status">Je m’inscris <span aria-hidden="true">→</span></button>
                     </div>
                     <label class="bbq-footer__newsletter-consent" for="footer-newsletter-consent">
                         <input id="footer-newsletter-consent" type="checkbox" name="newsletter_consent" value="1" required aria-describedby="footer-newsletter-privacy">

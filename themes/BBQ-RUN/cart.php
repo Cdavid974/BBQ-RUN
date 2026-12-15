@@ -25,7 +25,7 @@ get_header();
 				<article><h3>Préparez votre installation</h3><p>Consultez les dimensions et les consignes de chaque braai.</p></article>
 				<article><h3>Une question ?</h3><p>Contactez-nous pour préciser un modèle ou votre projet.</p></article>
 			</div>
-			<a class="bbq-cart__cta" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">Nous contacter</a>
+			<a class="bbq-cta bbq-cart__cta" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">Nous contacter</a>
 		</div>
 	</section>
 </main>

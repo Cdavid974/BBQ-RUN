@@ -46,7 +46,7 @@ get_header();
 							<div class="bbq-product__help">
 								<h2>Une question avant de choisir ?</h2>
 								<p>Contactez-nous pour vérifier les dimensions, les équipements et la compatibilité avec votre installation.</p>
-								<a class="bbq-product__cta" href="<?php echo esc_url( $contact_url ); ?>">Demander un conseil</a>
+								<a class="bbq-cta bbq-product__cta" href="<?php echo esc_url( $contact_url ); ?>">Demander un conseil</a>
 							</div>
 						</div>
 					</div>

@@ -96,7 +96,7 @@
 	align-items: center;
 	justify-content: center;
 	gap: 0.625rem;
-	border-radius: 0.25rem;
+	border-radius: 10px;
 	background-color: var(--color-noir);
 	color: #eb9932;
 	font-family: var(--font-family-texte);

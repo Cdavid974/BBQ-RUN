@@ -143,6 +143,33 @@ small,
 	align-items: center;
 }
 
+/* Socle commun de tous les appels à l'action du site. */
+.bbq-cta {
+	border-radius: 10px;
+	text-decoration: none;
+	cursor: pointer;
+	transition: background-color .18s ease, border-color .18s ease, color .18s ease;
+}
+
+/* Rayon commun des images : le hero et la galerie restent sans arrondi. */
+main img:not([src$=".svg"]) { border-radius: 24px; }
+.bbq-hero__slide img,
+.galerie-braai img,
+.galerie-braai__photo img,
+.histoire-bbq-run__photo,
+.bbq-shop__intro-image,
+.bbq-cart__intro-image { border-radius: 0; }
+
+/* Les sections galerie ne doivent jamais reprendre l'arrondi global des images. */
+main :is(
+	.galerie-braai,
+	.galerie-braai__grid,
+	.galerie-braai__photo,
+	.galerie-braai__photo img,
+	.histoire-bbq-run__gallery,
+	.histoire-bbq-run__photo
+) { border-radius: 0 !important; }
+
 @media (max-width: 767px) {
 	.bbq-shop__intro,
 	.bbq-cart__intro { min-height: 400px; }

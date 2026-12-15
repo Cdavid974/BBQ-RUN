@@ -101,7 +101,7 @@ get_header();
 								</select>
 							</fieldset>
 						<?php endif; ?>
-						<button class="bbq-shop__apply" type="submit">Appliquer les filtres</button>
+						<button class="bbq-cta bbq-shop__apply" type="submit">Appliquer les filtres</button>
 					</form>
 				</aside>
 
@@ -111,7 +111,7 @@ get_header();
 						<div class="bbq-shop__search" role="search" aria-label="Rechercher dans le catalogue">
 							<label for="shop-search">Rechercher un produit</label>
 							<input form="bbq-shop-filters" id="shop-search" type="search" name="s" value="<?php echo esc_attr( get_search_query( false ) ); ?>" placeholder="Rechercher un produit…">
-							<button form="bbq-shop-filters" type="submit" aria-label="Lancer la recherche">Rechercher</button>
+							<button class="bbq-cta" form="bbq-shop-filters" type="submit" aria-label="Lancer la recherche">Rechercher</button>
 						</div>
 						<div class="bbq-shop__sort">
 							<label for="shop-orderby">Trier les produits</label>
@@ -120,7 +120,7 @@ get_header();
 									<option value="<?php echo esc_attr( $value ); ?>" <?php selected( $orderby, $value ); ?>><?php echo esc_html( $label ); ?></option>
 								<?php endforeach; ?>
 							</select>
-							<button form="bbq-shop-filters" type="submit">Trier</button>
+							<button class="bbq-cta" form="bbq-shop-filters" type="submit">Trier</button>
 						</div>
 					</div>
 					<?php if ( woocommerce_product_loop() ) : ?>
@@ -131,7 +131,7 @@ get_header();
 						</div>
 						<div class="bbq-shop__pagination"><?php woocommerce_pagination(); ?></div>
 					<?php else : ?>
-						<div class="bbq-shop__empty"><p>Aucun produit ne correspond à votre recherche.</p><a href="<?php echo esc_url( $shop_url ); ?>">Voir tous les produits</a></div>
+						<div class="bbq-shop__empty"><p>Aucun produit ne correspond à votre recherche.</p><a class="bbq-cta" href="<?php echo esc_url( $shop_url ); ?>">Voir tous les produits</a></div>
 					<?php endif; ?>
 				</div>
 			</div>
@@ -147,7 +147,7 @@ get_header();
 				<article class="bbq-shop__guide-card"><span aria-hidden="true">02</span><h3>Votre usage</h3><p>Repas au jardin, sorties en camping ou cuisine extérieure : partez de vos habitudes.</p></article>
 				<article class="bbq-shop__guide-card"><span aria-hidden="true">03</span><h3>Vos équipements</h3><p>Comparez les dimensions, le combustible prévu et les accessoires compatibles sur chaque fiche.</p></article>
 			</div>
-			<a class="bbq-shop__contact" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">Nous contacter</a>
+			<a class="bbq-cta bbq-shop__contact" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">Nous contacter</a>
 		</div>
 	</section>
 </main>

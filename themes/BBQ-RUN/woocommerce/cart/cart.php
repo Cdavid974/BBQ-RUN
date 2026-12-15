@@ -60,8 +60,8 @@ do_action( 'woocommerce_before_cart' );
 			<?php do_action( 'woocommerce_after_cart_contents' ); ?>
 		</div>
 		<div class="bbq-cart__actions">
-			<button class="bbq-cart__cta button" type="submit" name="update_cart" value="1">Mettre à jour le panier</button>
-			<a class="bbq-cart__cta" href="<?php echo esc_url( wc_get_page_permalink( 'shop' ) ); ?>">Continuer mes achats</a>
+			<button class="bbq-cta bbq-cart__cta button" type="submit" name="update_cart" value="1">Mettre à jour le panier</button>
+			<a class="bbq-cta bbq-cart__cta" href="<?php echo esc_url( wc_get_page_permalink( 'shop' ) ); ?>">Continuer mes achats</a>
 			<?php do_action( 'woocommerce_cart_actions' ); ?>
 		</div>
 		<?php wp_nonce_field( 'woocommerce-cart', 'woocommerce-cart-nonce' ); ?>

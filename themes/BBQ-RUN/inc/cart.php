@@ -62,7 +62,7 @@ add_action( 'woocommerce_proceed_to_checkout', function () {
 			<label for="coupon_code">Code promo (facultatif)</label>
 			<div class="bbq-cart__coupon-fields">
 				<input id="coupon_code" class="input-text" type="text" name="coupon_code" placeholder="Votre code" autocomplete="off">
-				<button class="bbq-cart__cta" type="submit" name="apply_coupon" value="1">Appliquer</button>
+			<button class="bbq-cta bbq-cart__cta" type="submit" name="apply_coupon" value="1">Appliquer</button>
 			</div>
 			<?php wp_nonce_field( 'woocommerce-cart', '_wpnonce' ); ?>
 			<?php do_action( 'woocommerce_cart_coupon' ); ?>

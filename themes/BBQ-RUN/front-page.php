@@ -67,7 +67,7 @@ get_header();
 				<?php esc_html_e( 'Découvrez le braai sud-africain au feu de bois et réunissez vos proches autour de moments gourmands et conviviaux, ici à La Réunion.', 'bbq-run' ); ?>
 			</p>
 
-			<a class="bbq-hero__cta" href="<?php echo esc_url( $bbq_catalogue_url ); ?>">
+			<a class="bbq-cta bbq-hero__cta" href="<?php echo esc_url( $bbq_catalogue_url ); ?>">
 				<span><?php esc_html_e( 'Découvrir nos braais', 'bbq-run' ); ?></span>
 				<span class="bbq-hero__cta-icon" aria-hidden="true">
 					<img class="bbq-hero__cta-icon-default" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/cta/cta-arrow-01.svg' ) ); ?>" alt="">
@@ -167,7 +167,7 @@ get_header();
 					<div class="gammes-braai__content">
 						<h3 id="<?php echo esc_attr( $gamme_id ); ?>" class="gammes-braai__heading"><?php echo esc_html( $gamme['title'] ); ?></h3>
 						<p class="gammes-braai__description"><?php echo esc_html( $gamme['description'] ); ?></p>
-						<a class="gammes-braai__cta" href="<?php echo esc_url( $gamme_url ); ?>"><?php esc_html_e( 'Découvrir la gamme', 'bbq-run' ); ?></a>
+						<a class="bbq-cta gammes-braai__cta" href="<?php echo esc_url( $gamme_url ); ?>"><?php esc_html_e( 'Découvrir la gamme', 'bbq-run' ); ?></a>
 					</div>
 				</article>
 			<?php endforeach; ?>
@@ -183,7 +183,7 @@ get_header();
 				</h2>
 				<div class="histoire-bbq-run__invitation">
 					<p class="histoire-bbq-run__copy"><?php esc_html_e( 'Découvrez la culture du braai, inspirée de la tradition sud-africaine de cuisson au feu de bois, et les valeurs de partage que nous souhaitons faire vivre à La Réunion.', 'bbq-run' ); ?></p>
-					<a class="histoire-bbq-run__cta" href="<?php echo esc_url( home_url( '/notre-histoire/' ) ); ?>">
+					<a class="bbq-cta histoire-bbq-run__cta" href="<?php echo esc_url( home_url( '/notre-histoire/' ) ); ?>">
 						<span><?php esc_html_e( 'Notre histoire', 'bbq-run' ); ?></span>
 						<span class="histoire-bbq-run__cta-icon" aria-hidden="true">
 							<img class="histoire-bbq-run__cta-icon-default" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/notre-histoire/cta-arrow.svg' ) ); ?>" alt="">
@@ -288,12 +288,12 @@ get_header();
 							<h3 class="selection-produits__name"><?php echo esc_html( $produit['name'] . ' · ' . $produit['type'] ); ?></h3>
 							<p class="selection-produits__availability"><?php esc_html_e( 'Prix et délai à renseigner', 'bbq-run' ); ?></p>
 						</div>
-						<a class="selection-produits__card-cta" href="<?php echo esc_url( $produit_url ); ?>"><?php esc_html_e( 'Voir le modèle', 'bbq-run' ); ?></a>
+						<a class="bbq-cta selection-produits__card-cta" href="<?php echo esc_url( $produit_url ); ?>"><?php esc_html_e( 'Voir le modèle', 'bbq-run' ); ?></a>
 					</article>
 				<?php endforeach; ?>
 			</div>
 
-			<a class="selection-produits__all-cta" href="<?php echo esc_url( $selection_catalogue_url ); ?>">
+			<a class="bbq-cta selection-produits__all-cta" href="<?php echo esc_url( $selection_catalogue_url ); ?>">
 				<span><?php esc_html_e( 'Explorer tous nos modèles', 'bbq-run' ); ?></span>
 				<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/selection-produits/cta-arrow.svg' ) ); ?>" alt="" aria-hidden="true" width="16" height="16">
 			</a>
@@ -355,7 +355,7 @@ get_header();
 				<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true">
 			</h2>
 			<p class="contact-braai__description"><?php esc_html_e( 'Une question sur un modèle ou sur votre installation ? Présentez-nous vos envies.', 'bbq-run' ); ?></p>
-			<a class="contact-braai__cta" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"><?php esc_html_e( 'Contacter BBQ RUN', 'bbq-run' ); ?></a>
+			<a class="bbq-cta contact-braai__cta" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"><?php esc_html_e( 'Contacter BBQ RUN', 'bbq-run' ); ?></a>
 		</div>
 	</section>
 
