@@ -67,11 +67,10 @@ get_header();
 				<?php esc_html_e( 'Découvrez le braai sud-africain au feu de bois et réunissez vos proches autour de moments gourmands et conviviaux, ici à La Réunion.', 'bbq-run' ); ?>
 			</p>
 
-			<a class="bbq-cta bbq-hero__cta" href="<?php echo esc_url( $bbq_catalogue_url ); ?>">
+			<a class="bbq-cta bbq-cta--primary bbq-cta--with-icon" href="<?php echo esc_url( $bbq_catalogue_url ); ?>">
 				<span><?php esc_html_e( 'Découvrir nos braais', 'bbq-run' ); ?></span>
-				<span class="bbq-hero__cta-icon" aria-hidden="true">
-					<img class="bbq-hero__cta-icon-default" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/cta/cta-arrow-01.svg' ) ); ?>" alt="">
-					<img class="bbq-hero__cta-icon-hover" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/cta/cta-arrow-04.svg' ) ); ?>" alt="">
+				<span class="bbq-cta__icon" aria-hidden="true">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/cta/cta-arrow-01.svg' ) ); ?>" alt="">
 				</span>
 			</a>
 		</div>
@@ -183,11 +182,10 @@ get_header();
 				</h2>
 				<div class="histoire-bbq-run__invitation">
 					<p class="histoire-bbq-run__copy"><?php esc_html_e( 'Découvrez la culture du braai, inspirée de la tradition sud-africaine de cuisson au feu de bois, et les valeurs de partage que nous souhaitons faire vivre à La Réunion.', 'bbq-run' ); ?></p>
-					<a class="bbq-cta histoire-bbq-run__cta" href="<?php echo esc_url( home_url( '/notre-histoire/' ) ); ?>">
+					<a class="bbq-cta bbq-cta--primary bbq-cta--with-icon" href="<?php echo esc_url( home_url( '/notre-histoire/' ) ); ?>">
 						<span><?php esc_html_e( 'Notre histoire', 'bbq-run' ); ?></span>
-						<span class="histoire-bbq-run__cta-icon" aria-hidden="true">
-							<img class="histoire-bbq-run__cta-icon-default" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/notre-histoire/cta-arrow.svg' ) ); ?>" alt="">
-							<img class="histoire-bbq-run__cta-icon-hover" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/notre-histoire/cta-arrow-hover.svg' ) ); ?>" alt="">
+						<span class="bbq-cta__icon" aria-hidden="true">
+							<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/cta/cta-arrow-01.svg' ) ); ?>" alt="">
 						</span>
 					</a>
 				</div>

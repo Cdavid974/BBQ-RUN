@@ -20,6 +20,6 @@ $excerpt     = wp_trim_words( wp_strip_all_tags( strip_shortcodes( $catalogue_pr
 		<h3 class="bbq-shop__product-title"><a href="<?php echo esc_url( $product_url ); ?>"><?php echo esc_html( $catalogue_product->get_name() ); ?></a></h3>
 		<?php if ( $excerpt ) : ?><p class="bbq-shop__excerpt"><?php echo esc_html( $excerpt ); ?></p><?php endif; ?>
 		<p class="bbq-shop__price"><?php echo $catalogue_product->get_price_html() ? wp_kses_post( $catalogue_product->get_price_html() ) : esc_html__( 'Prix sur demande', 'bbq-run' ); ?></p>
-		<a class="bbq-shop__product-link" href="<?php echo esc_url( $product_url ); ?>">Voir le produit<span class="screen-reader-text"> : <?php echo esc_html( $catalogue_product->get_name() ); ?></span></a>
+		<a class="bbq-cta bbq-cta--compact bbq-shop__product-link" href="<?php echo esc_url( $product_url ); ?>">Voir le produit<span class="screen-reader-text"> : <?php echo esc_html( $catalogue_product->get_name() ); ?></span></a>
 	</div>
 </article>

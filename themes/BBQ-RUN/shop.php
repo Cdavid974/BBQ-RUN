@@ -101,7 +101,7 @@ get_header();
 								</select>
 							</fieldset>
 						<?php endif; ?>
-						<button class="bbq-cta bbq-shop__apply" type="submit">Appliquer les filtres</button>
+						<button class="bbq-cta bbq-cta--compact bbq-shop__apply" type="submit">Appliquer les filtres</button>
 					</form>
 				</aside>
 
@@ -147,7 +147,7 @@ get_header();
 				<article class="bbq-shop__guide-card"><span aria-hidden="true">02</span><h3>Votre usage</h3><p>Repas au jardin, sorties en camping ou cuisine extérieure : partez de vos habitudes.</p></article>
 				<article class="bbq-shop__guide-card"><span aria-hidden="true">03</span><h3>Vos équipements</h3><p>Comparez les dimensions, le combustible prévu et les accessoires compatibles sur chaque fiche.</p></article>
 			</div>
-			<a class="bbq-cta bbq-shop__contact" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">Nous contacter</a>
+			<a class="bbq-cta bbq-cta--compact bbq-shop__contact" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">Nous contacter</a>
 		</div>
 	</section>
 </main>

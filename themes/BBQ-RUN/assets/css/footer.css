@@ -1,9 +1,9 @@
 .bbq-footer {
-	--bbq-footer-bg: var(--color-noir, #0e0e0f);
+	--bbq-footer-bg: var(--color-noir);
 	--bbq-footer-muted: #bdbdbd;
-	--bbq-footer-gold: var(--color-or-500, #eb9932);
+	--bbq-footer-gold: var(--color-or-500);
 	background: var(--bbq-footer-bg);
-	color: #fff;
+	color: var(--color-blanc);
 	font-family: var(--font-family-texte, Roboto, sans-serif);
 }
 
@@ -53,7 +53,7 @@
 	position: relative;
 	margin: 4px 0 24px;
 	padding-bottom: 14px;
-	color: #fff;
+	color: var(--color-blanc);
 	font-family: var(--font-family-titres, Montserrat, sans-serif);
 	font-size: 18px;
 	font-weight: 600;
@@ -111,7 +111,7 @@
 	align-items: center;
 	gap: 8px;
 	margin-top: 14px;
-	color: #fff;
+	color: var(--color-blanc);
 	font-weight: 600;
 }
 
@@ -282,39 +282,15 @@
 	min-height: 54px;
 	margin: 0;
 	border: 1px solid rgb(255 255 255 / 40%);
-	border-radius: 4px;
+	border-radius: var(--radius-small);
 	padding: 14px 18px;
 	background: transparent;
-	color: #fff;
+	color: var(--color-blanc);
 	font: inherit;
 	opacity: 1;
 }
 
 .bbq-footer__newsletter input::placeholder { color: var(--bbq-footer-muted); opacity: 1; }
-
-.bbq-footer__newsletter button,
-.bbq-footer__newsletter input[type="submit"] {
-	flex-shrink: 0;
-	min-height: 54px;
-	border: 1px solid var(--bbq-footer-gold);
-	border-radius: 4px;
-	padding: 14px 22px;
-	background: var(--bbq-footer-gold);
-	color: var(--bbq-footer-bg);
-	font: inherit;
-	font-weight: 600;
-	line-height: 1.5;
-	white-space: nowrap;
-	opacity: 1;
-}
-
-.bbq-footer__newsletter button span { margin-left: 12px; }
-.bbq-footer__newsletter :disabled { cursor: default; }
-
-.bbq-footer__newsletter :is(input, button):focus-visible {
-	outline: 2px solid var(--bbq-footer-gold);
-	outline-offset: 4px;
-}
 
 .bbq-footer__newsletter .bbq-footer__newsletter-note {
 	margin: 12px 0 0;
@@ -330,7 +306,6 @@
 @media (max-width: 600px) {
 	.bbq-footer__newsletter { margin-bottom: 36px; padding-block: 54px; }
 	.bbq-footer__newsletter-fields { flex-direction: column; }
-	.bbq-footer__newsletter button { width: 100%; }
 }
 
 /* Consentement explicite à la newsletter, décoché par défaut. */

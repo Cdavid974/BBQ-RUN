@@ -44,7 +44,7 @@ function bbq_run_enqueue_styles() {
 		'bbq-run-hero-style',
 		get_stylesheet_directory_uri() . '/assets/css/hero.css',
 		array( 'bbq-run-global-style' ),
-		wp_get_theme()->get( 'Version' )
+		filemtime( get_stylesheet_directory() . '/assets/css/hero.css' )
 	);
 
 	wp_enqueue_script(
@@ -68,7 +68,7 @@ function bbq_run_enqueue_styles() {
 
 	wp_add_inline_style(
 		'bbq-run-global-style',
-		':root { --font-family-titres: "' . esc_attr( $font_titres ) . '", sans-serif; --font-family-texte: "' . esc_attr( $font_texte ) . '", sans-serif; --color-or-500: var(--ast-global-color-0, #efad5c); --color-principale: var(--ast-global-color-0, #efad5c); --color-noir: var(--ast-global-color-2, #0e0e0f); --color-texte: var(--ast-global-color-2, #0e0e0f); --color-blanc: var(--ast-global-color-4, #ffffff); --color-fond: #fefaf5; }'
+		':root { --font-family-titres: "' . esc_attr( $font_titres ) . '", sans-serif; --font-family-texte: "' . esc_attr( $font_texte ) . '", sans-serif; }'
 	);
 }
 add_action( 'wp_enqueue_scripts', 'bbq_run_enqueue_styles', 20 );
@@ -161,8 +161,8 @@ function bbq_run_register_global_palette( $palettes ) {
 	if ( ! get_option( 'astra-color-palettes', false ) && isset( $palettes['palettes'] ) ) {
 		$palettes['currentPalette']        = 'palette_1';
 		$palettes['palettes']['palette_1'] = array(
-			'#efad5c',
-			'#bc7a28',
+			'#eb9933',
+			'#8c6633',
 			'#0e0e0f',
 			'#404040',
 			'#ffffff',

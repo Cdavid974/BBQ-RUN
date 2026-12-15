@@ -23,7 +23,8 @@ add_action( 'wp_enqueue_scripts', function () {
 		return;
 	}
 	wp_enqueue_style( 'bbq-run-cart', get_theme_file_uri( 'assets/css/cart.css' ), array( 'bbq-run-global-style' ), filemtime( get_theme_file_path( 'assets/css/cart.css' ) ) );
-	wp_enqueue_script( 'bbq-run-cart', get_theme_file_uri( 'assets/js/cart.js' ), array( 'wc-cart' ), filemtime( get_theme_file_path( 'assets/js/cart.js' ) ), true );
+	wp_enqueue_script( 'bbq-run-quantity', get_theme_file_uri( 'assets/js/quantity.js' ), array(), filemtime( get_theme_file_path( 'assets/js/quantity.js' ) ), true );
+	wp_enqueue_script( 'bbq-run-cart', get_theme_file_uri( 'assets/js/cart.js' ), array( 'wc-cart', 'bbq-run-quantity' ), filemtime( get_theme_file_path( 'assets/js/cart.js' ) ), true );
 }, 30 );
 
 add_action( 'wp', function () {

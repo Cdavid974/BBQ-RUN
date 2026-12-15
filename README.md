@@ -18,7 +18,7 @@ Ce projet se concentre sur la réalisation technique du site dans le cadre du **
 
 Les axes de travail sont :
 
-- Développer une interface avec React et des composants réutilisables.
+- Développer une interface avec WordPress et des composants réutilisables.
 - Adapter les pages aux écrans mobiles, tablettes et ordinateurs.
 - Mettre en place une navigation claire et des interactions compréhensibles.
 - Prendre en compte l’accessibilité, les performances et le référencement.

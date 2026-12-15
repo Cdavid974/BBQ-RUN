@@ -30,7 +30,10 @@ add_action( 'wp_enqueue_scripts', function () {
 	// Réutiliser les cartes compactes du catalogue pour les produits associés.
 	wp_enqueue_style( 'bbq-run-shop', get_theme_file_uri( 'assets/css/shop.css' ), array( 'bbq-run-global-style' ), filemtime( get_theme_file_path( 'assets/css/shop.css' ) ) );
 	wp_enqueue_style( 'bbq-run-product', get_theme_file_uri( 'assets/css/product.css' ), array( 'bbq-run-shop' ), filemtime( get_theme_file_path( 'assets/css/product.css' ) ) );
-	wp_enqueue_script( 'bbq-run-product', get_theme_file_uri( 'assets/js/product.js' ), array( 'wc-single-product', 'wc-add-to-cart-variation' ), filemtime( get_theme_file_path( 'assets/js/product.js' ) ), true );
+	wp_enqueue_script( 'bbq-run-quantity', get_theme_file_uri( 'assets/js/quantity.js' ), array(), filemtime( get_theme_file_path( 'assets/js/quantity.js' ) ), true );
+	// Conserver le handle public sans charger une seconde implémentation.
+	wp_register_script( 'bbq-run-product', false, array( 'wc-single-product', 'wc-add-to-cart-variation', 'bbq-run-quantity' ), null, true );
+	wp_enqueue_script( 'bbq-run-product' );
 }, 30 );
 
 add_action( 'woocommerce_before_quantity_input_field', function () {
