@@ -52,6 +52,7 @@
 
 body {
 	margin: 0;
+	overflow-x: clip;
 	font-family: var(--font-family-texte);
 	font-size: var(--font-size-texte);
 	line-height: var(--line-height-texte);
@@ -103,7 +104,7 @@ small,
 	margin: 0;
 	color: var(--color-noir, #0e0e0f);
 	font-family: var(--font-family-titres, Montserrat, sans-serif);
-	font-size: 3.25rem;
+	font-size: 3rem;
 	font-weight: 600;
 	line-height: 1.2;
 	text-align: left;
@@ -131,4 +132,18 @@ small,
 		transform: scale(0.461538);
 		transform-origin: left top;
 	}
+}
+
+/* Hauteur commune aux en-têtes de la boutique et du panier. */
+.bbq-shop__intro,
+.bbq-cart__intro {
+	box-sizing: border-box;
+	display: flex;
+	min-height: 520px;
+	align-items: center;
+}
+
+@media (max-width: 767px) {
+	.bbq-shop__intro,
+	.bbq-cart__intro { min-height: 400px; }
 }

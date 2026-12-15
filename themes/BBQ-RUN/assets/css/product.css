@@ -1,0 +1,487 @@
+/* Présentation des fiches produit WooCommerce. */
+body.bbq-single-product #content { background: #fefaf5; }
+
+body.bbq-single-product #content .ast-container {
+	width: 100%;
+	max-width: none;
+	padding: 0;
+}
+
+body.bbq-single-product #content #primary {
+	width: 100%;
+	margin: 0;
+	padding: 0;
+}
+
+.bbq-product-page,
+.bbq-product-page *,
+.bbq-product-page *::before,
+.bbq-product-page *::after {
+	box-sizing: border-box;
+}
+
+.bbq-product-page {
+	width: 100%;
+	margin: 0;
+	background: #fefaf5;
+	color: #0e0e0f;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	overflow-wrap: anywhere;
+}
+
+.bbq-product-page img { max-width: 100%; }
+
+.bbq-product__presentation,
+.bbq-product__description,
+.bbq-product__specifications,
+.bbq-product__practical,
+.bbq-product__related {
+	padding: 5rem 0;
+}
+
+.bbq-product__presentation,
+.bbq-product__specifications,
+.bbq-product__practical,
+.bbq-product__related { background: #fefaf5; }
+
+.bbq-product__inner {
+	width: min(calc(100% - 6.75rem), 101rem);
+	margin-inline: auto;
+}
+
+.bbq-product__breadcrumb {
+	margin: 0 0 2rem;
+	color: #777;
+	font-size: .875rem;
+}
+
+.bbq-product__breadcrumb a { color: inherit; text-decoration: none; }
+.bbq-product__breadcrumb a:hover { color: #8c6732; }
+
+.bbq-product__overview {
+	display: grid;
+	grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr);
+	align-items: start;
+	gap: 4rem;
+}
+
+.bbq-product__gallery,
+.bbq-product__summary { min-width: 0; }
+
+.bbq-single-product #content .bbq-product__gallery .woocommerce-product-gallery.images {
+	float: none;
+	width: 100%;
+	max-width: 100%;
+}
+
+.bbq-product__gallery .woocommerce-product-gallery__wrapper { margin: 0; }
+.bbq-product__gallery .woocommerce-product-gallery__image { height: 610px; }
+.bbq-product__gallery .woocommerce-product-gallery__image a {
+	display: flex;
+	width: 100%;
+	height: 100%;
+	align-items: center;
+	justify-content: center;
+}
+
+.bbq-product__gallery .woocommerce-product-gallery__image img {
+	width: 100%;
+	height: 100%;
+	max-height: 560px;
+	object-fit: contain;
+}
+
+.bbq-single-product #content .bbq-product__gallery .flex-control-thumbs {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 1rem;
+	width: 100%;
+	margin: 20px 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.bbq-single-product #content .bbq-product__gallery .flex-control-thumbs li {
+	float: none;
+	width: 100%;
+	margin: 0;
+	padding: 0;
+}
+
+.bbq-single-product #content .bbq-product__gallery .flex-control-thumbs img {
+	width: 100%;
+	height: 140px;
+	padding: 8px;
+	object-fit: contain;
+	opacity: .7;
+}
+
+.bbq-single-product #content .bbq-product__gallery .flex-control-thumbs img.flex-active,
+.bbq-single-product #content .bbq-product__gallery .flex-control-thumbs img:hover { opacity: 1; }
+
+.bbq-product__category {
+	margin: 0 0 .75rem;
+	color: #8c6732;
+	font-size: .875rem;
+}
+
+.bbq-product__summary h1.product_title {
+	margin: 0 0 1.25rem;
+	font-family: var(--font-family-titres, Montserrat, sans-serif);
+	font-size: clamp(2.5rem, 3.2vw, 3.375rem);
+	font-weight: 700;
+	line-height: 1.2;
+}
+
+.bbq-product__summary .woocommerce-product-details__short-description {
+	margin: 0 0 1.5rem;
+	font-size: 1.125rem;
+	line-height: 1.55;
+}
+
+.bbq-product__summary p { font-family: var(--font-family-texte, Roboto, sans-serif); }
+.bbq-product__summary p.price,
+.bbq-product__summary span.price {
+	margin: 0 0 1rem;
+	font-size: 2rem;
+	font-weight: 600;
+}
+
+.bbq-product__summary .product_meta {
+	margin: 0 0 1.5rem;
+	color: #777;
+	font-size: 1.125rem;
+}
+
+.bbq-product__purchase {
+	padding-top: 1.5rem;
+	border-top: 1px solid #d8d2c9;
+}
+
+.bbq-product__purchase form.cart { margin: 0; }
+.bbq-product__purchase table.variations { width: 100%; margin: 0 0 1rem; }
+.bbq-product__purchase table.variations th,
+.bbq-product__purchase table.variations td {
+	display: block;
+	width: 100%;
+	padding: .4rem 0;
+	text-align: left;
+}
+
+.bbq-product__purchase table.variations label {
+	display: block;
+	margin-bottom: .35rem;
+	font-weight: 600;
+}
+
+.bbq-product__purchase table.variations select {
+	width: 100%;
+	min-height: 3.375rem;
+	padding: .65rem .8rem;
+}
+
+.bbq-product__purchase .reset_variations {
+	display: inline-block;
+	margin: .5rem 0;
+}
+
+.bbq-product__purchase .woocommerce-variation-price { margin: .5rem 0 1rem; }
+.bbq-product__purchase .woocommerce-variation-price .price { font-size: 1.5rem; }
+
+.bbq-product__purchase form.cart .woocommerce-variation-add-to-cart,
+.bbq-product__purchase form.cart:not(.variations_form) {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: .75rem;
+}
+
+.bbq-product__purchase .quantity,
+.bbq-product__purchase .bbq-quantity {
+	display: inline-flex;
+	min-height: 3.375rem;
+	align-items: stretch;
+	margin: 0;
+	border: 1px solid #c9c3ba;
+}
+
+.bbq-product__purchase .quantity input.qty {
+	width: 3.5rem;
+	min-height: 3.25rem;
+	padding: .4rem;
+	border: 0;
+	text-align: center;
+}
+
+.bbq-product__purchase .bbq-quantity__minus,
+.bbq-product__purchase .bbq-quantity__plus {
+	width: 2.75rem;
+	min-height: 3.25rem;
+	padding: 0;
+	border: 0;
+	background: #f4eee6;
+	color: #0e0e0f;
+	cursor: pointer;
+}
+
+.bbq-product__purchase button.single_add_to_cart_button {
+	min-height: 3.375rem;
+	margin: 0;
+	padding: .8rem 1.5rem;
+	border: 0;
+	border-radius: 4px;
+	background: #0e0e0f;
+	color: #eb9932;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 1.125rem;
+	font-weight: 400;
+	line-height: 1.25;
+	transition: background-color .18s ease;
+}
+
+.bbq-product__purchase button.single_add_to_cart_button:hover {
+	background: #8c6732;
+	color: #fff;
+}
+
+.bbq-product__purchase button.single_add_to_cart_button:focus-visible,
+.bbq-product__purchase .quantity input:focus-visible,
+.bbq-product__purchase select:focus-visible {
+	outline: 2px solid #8c6732;
+	outline-offset: 3px;
+}
+
+.bbq-product__description {
+	background: #8c6732;
+	color: #fff;
+}
+
+.bbq-product__description h2,
+.bbq-product__description .titre-h2-section { color: #fff; }
+
+.bbq-product__description-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	align-items: start;
+	gap: 4rem;
+}
+
+.bbq-product__content { font-size: 1.125rem; line-height: 1.65; }
+.bbq-product__advice {
+	padding: 2rem;
+	border-radius: 4px;
+	background: #fff;
+	color: #0e0e0f;
+}
+
+.bbq-product__advice h3 {
+	margin: 0 0 .65rem;
+	font-family: var(--font-family-titres, Montserrat, sans-serif);
+	font-size: 1.5rem;
+}
+
+.bbq-product__advice > :last-child { margin-bottom: 0; }
+.bbq-product__advice-item + .bbq-product__advice-item { margin-top: 1.5rem; }
+
+.bbq-product__spec-table { width: 100%; overflow-x: auto; }
+.bbq-product__spec-table table.woocommerce-product-attributes {
+	width: 100%;
+	margin: 0;
+	border: 0;
+	border-collapse: collapse;
+}
+
+.bbq-product__spec-table table th,
+.bbq-product__spec-table table td {
+	width: auto;
+	padding: 1.1rem 1.4rem;
+	border: 0;
+	text-align: left;
+	vertical-align: top;
+}
+
+.bbq-product__spec-table table th { width: 40%; font-weight: 600; }
+.bbq-product__spec-table table tr:nth-child(odd) { background: #fff; }
+.bbq-product__spec-table table tr:nth-child(even) { background: #f4eee6; }
+.bbq-product__spec-table table p { margin: 0; }
+
+.bbq-product__practical-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 2rem;
+}
+
+.bbq-product__practical-card {
+	padding: 1.75rem;
+	border-radius: 4px;
+	background: #fff;
+}
+
+.bbq-product__practical-card h3 {
+	margin: 0 0 .75rem;
+	font-family: var(--font-family-titres, Montserrat, sans-serif);
+	font-size: 1.25rem;
+}
+
+.bbq-product__practical-card > :last-child { margin-bottom: 0; }
+
+@media (max-width: 1024px) {
+	.bbq-product__presentation,
+	.bbq-product__description,
+	.bbq-product__specifications,
+	.bbq-product__practical,
+	.bbq-product__related { padding-block: 3.5rem; }
+	.bbq-product__overview { gap: 2rem; }
+	.bbq-product__gallery .woocommerce-product-gallery__image { height: 500px; }
+	.bbq-single-product #content .bbq-product__gallery .flex-control-thumbs img { height: 120px; }
+}
+
+@media (max-width: 767px) {
+	.bbq-product__presentation,
+	.bbq-product__description,
+	.bbq-product__specifications,
+	.bbq-product__practical,
+	.bbq-product__related { padding-block: 2.5rem; }
+
+	.bbq-product__inner { width: calc(100% - 3rem); }
+	.bbq-product__breadcrumb { margin-bottom: 1.5rem; }
+	.bbq-product__overview { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+	.bbq-product__gallery .woocommerce-product-gallery__image { height: 280px; }
+	.bbq-product__gallery .woocommerce-product-gallery__image img { max-height: 280px; }
+	.bbq-single-product #content .bbq-product__gallery .flex-control-thumbs { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 16px; }
+	.bbq-single-product #content .bbq-product__gallery .flex-control-thumbs img { height: 80px; }
+	.bbq-product__summary h1.product_title { font-size: 2rem; }
+	.bbq-product__summary p.price,
+	.bbq-product__summary span.price { font-size: 1.5rem; }
+	.bbq-product__description-grid,
+	.bbq-product__practical-grid { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+	.bbq-product__advice,
+	.bbq-product__practical-card { padding: 1.25rem; }
+	.bbq-product__spec-table table th,
+	.bbq-product__spec-table table td { padding: .85rem .75rem; overflow-wrap: anywhere; }
+	.bbq-product__spec-table table th { width: 40%; }
+	.bbq-product__purchase form.cart .woocommerce-variation-add-to-cart,
+	.bbq-product__purchase form.cart:not(.variations_form) { align-items: stretch; }
+	.bbq-product__purchase button.single_add_to_cart_button {
+		width: 100%;
+		min-height: 2.75rem;
+	}
+}
+
+/* Neutraliser les colonnes natives uniquement dans cette présentation. */
+.bbq-single-product #content .bbq-product__overview .bbq-product__summary.summary {
+	float: none;
+	width: 100%;
+	margin: 0;
+}
+
+.bbq-product .titre-h2-section { margin-bottom: 32px; }
+.bbq-product__content :is(h2, h3, h4) { color: #fff; }
+.bbq-product__advice p { font-size: 18px; line-height: 1.55; }
+.bbq-product__advice p + h3 { margin-top: 24px; }
+.bbq-product__category { text-transform: uppercase; }
+.bbq-product__help { margin-top: 32px; }
+.bbq-product__help h2 { font-size: 24px; line-height: 1.3; }
+.bbq-product__help p { font-size: 18px; line-height: 1.55; }
+
+.bbq-product__cta {
+	display: inline-flex;
+	max-width: 100%;
+	min-height: 54px;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid transparent;
+	border-radius: 4px;
+	padding: 8px 24px;
+	background: #0e0e0f;
+	color: #eb9932;
+	font-size: 18px;
+	line-height: 1.3;
+	text-align: center;
+	text-decoration: none;
+}
+
+.bbq-product__cta:hover { background: #8c6732; color: #fff; }
+.bbq-product :is(button, .bbq-product__cta):hover { box-shadow: none; }
+.bbq-product :is(button, .bbq-product__cta):hover:not(:focus-visible) { outline: none; }
+.bbq-product :is(button, a, input, select):focus-visible { outline: 2px solid #8c6732; outline-offset: 3px; }
+.bbq-product__purchase .quantity:has(input[type="hidden"]) { display: none; }
+.bbq-product__purchase input.qty { appearance: textfield; -moz-appearance: textfield; }
+.bbq-product__purchase input.qty::-webkit-inner-spin-button,
+.bbq-product__purchase input.qty::-webkit-outer-spin-button { margin: 0; -webkit-appearance: none; }
+
+.bbq-product__practical-grid > article {
+	min-width: 0;
+	border-radius: 4px;
+	padding: 28px;
+	background: #fff;
+}
+.bbq-product__practical-grid h3 { font-size: 24px; line-height: 1.3; }
+.bbq-product__practical-grid p { margin-bottom: 0; font-size: 18px; line-height: 1.55; }
+.bbq-single-product #content .bbq-product__gallery .flex-control-thumbs img { object-fit: contain; border: 1px solid #e5e5e5; }
+.bbq-single-product #content .bbq-product__gallery .flex-control-thumbs img.flex-active { border-color: #eb9932; }
+.bbq-product__gallery .woocommerce-product-gallery__image--placeholder { min-height: 280px; }
+.bbq-product__gallery .woocommerce-product-gallery__image--placeholder img { display: block; width: 100%; height: 100%; max-height: 560px; object-fit: contain; }
+@media (max-width: 767px) {
+	.bbq-product .titre-h2-section { margin-bottom: 24px; }
+	.bbq-product__cta { width: 100%; font-size: 16px; }
+	.bbq-product__practical-grid > article { padding: 20px; }
+	.bbq-product__gallery .woocommerce-product-gallery__image--placeholder img { max-height: 280px; }
+}
+
+/* Garder la galerie et les textes dans les colonnes du wireframe. */
+.bbq-single-product #content .bbq-product__summary .product_title {
+	width: 100%;
+	max-width: none;
+	word-break: normal;
+	overflow-wrap: break-word;
+}
+
+.bbq-single-product #content .bbq-product {
+	width: 100%;
+	margin: 0;
+	border: 0;
+	padding: 0;
+	background: #fefaf5;
+}
+.bbq-product__gallery .woocommerce-product-gallery__wrapper { box-shadow: none; }
+.bbq-product__gallery .woocommerce-product-gallery__image { border: 1px solid #e5e5e5; background: #fefaf5; }
+
+/* Aligner les grandes vignettes sous le visuel, comme dans la maquette. */
+.bbq-single-product #content .bbq-product__gallery .flex-viewport,
+.bbq-single-product #content .bbq-product__gallery .woocommerce-product-gallery__wrapper {
+	margin: 0;
+}
+
+/* Trois cases identiques pour le sélecteur de quantité. */
+.bbq-single-product #content .bbq-product__purchase .quantity {
+	display: inline-flex;
+	width: max-content;
+	height: 48px;
+	min-height: 48px;
+	align-items: center;
+	gap: 0;
+	margin: 0;
+	border: 0;
+	padding: 0;
+}
+.bbq-single-product #content .bbq-product__purchase .quantity > :is(input.qty, .bbq-quantity__minus, .bbq-quantity__plus) {
+	box-sizing: border-box;
+	flex: 0 0 48px;
+	width: 48px;
+	min-width: 48px;
+	max-width: 48px;
+	height: 48px;
+	min-height: 48px;
+	max-height: 48px;
+	margin: 0;
+	border: 1px solid #d8d2c9;
+	border-radius: 0;
+	padding: 0;
+	background: #fff;
+	color: #0e0e0f;
+	font-family: var(--font-family-texte, Roboto, sans-serif);
+	font-size: 18px;
+	line-height: normal;
+	text-align: center;
+}

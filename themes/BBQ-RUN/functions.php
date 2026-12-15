@@ -10,6 +10,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 require_once get_stylesheet_directory() . '/inc/shop.php';
+require_once get_stylesheet_directory() . '/inc/product.php';
+require_once get_stylesheet_directory() . '/inc/cart.php';
 
 /**
  * Charge la feuille de style globale du site après Astra.
@@ -28,7 +30,7 @@ function bbq_run_enqueue_styles() {
 		'bbq-run-header-style',
 		get_stylesheet_directory_uri() . '/assets/css/header.css',
 		array( 'bbq-run-global-style' ),
-		wp_get_theme()->get( 'Version' )
+		filemtime( get_stylesheet_directory() . '/assets/css/header.css' )
 	);
 
 	wp_enqueue_style(
@@ -49,7 +51,7 @@ function bbq_run_enqueue_styles() {
 		'bbq-run-header',
 		get_stylesheet_directory_uri() . '/assets/js/bbqrun-header.js',
 		array(),
-		wp_get_theme()->get( 'Version' ),
+		filemtime( get_stylesheet_directory() . '/assets/js/bbqrun-header.js' ),
 		true
 	);
 

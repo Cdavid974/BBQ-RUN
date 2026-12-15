@@ -2,22 +2,64 @@
 
 .bbq-header {
 	position: sticky;
-	width: 100%;
+	top: 0;
+	width: 100vw;
 	z-index: 20;
 	background-color: var(--color-noir);
+	transition: background-color 220ms ease, transform 220ms ease;
+}
+
+/* Masquer à la descente et afficher dès que le visiteur remonte. */
+.bbq-header.is-scroll-hidden {
+	transform: translateY(-100%);
+}
+
+.admin-bar .bbq-header {
+	top: 32px;
+}
+
+body.home .bbq-header,
+body.front-page .bbq-header {
+	position: absolute;
+	background-color: transparent;
+}
+
+body.home .bbq-header.is-hero-passed,
+body.front-page .bbq-header.is-hero-passed {
+	position: fixed;
+	background-color: var(--color-noir);
+	transform: translateY(-100%);
+}
+
+body.home .bbq-header.is-hero-passed.is-hero-visible,
+body.front-page .bbq-header.is-hero-passed.is-hero-visible {
+	transform: translateY(0);
+}
+
+@media (max-width: 782px) {
+	.admin-bar .bbq-header { top: 46px; }
+}
+
+@media (max-width: 600px) {
+	.admin-bar .bbq-header { top: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.bbq-header { transition: none; }
 }
 
 .bbq-header__inner {
 	display: flex;
 	width: min(108rem, 100%);
 	box-sizing: border-box;
-	padding: 1.875rem var(--Global-layaout-global-margin, 3.5rem);
+	padding: 0 var(--Global-layaout-global-margin, 3.5rem);
 	align-items: center;
 	justify-content: space-between;
 	align-content: center;
 	row-gap: 7rem;
 	flex-wrap: wrap;
 	max-width: none;
+	height: 5rem;
 	min-height: 5rem;
 	gap: var(--space-24);
 	margin: 0 auto;
@@ -195,7 +237,7 @@
 		grid-template-areas: "logo toggle icons";
 		grid-template-columns: auto 1fr auto;
 		column-gap: 0.75rem;
-		padding: 1.25rem var(--space-24);
+		padding: 1rem var(--space-24);
 	}
 
 	.bbq-header__logo {

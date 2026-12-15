@@ -394,10 +394,9 @@
 /* Section « Deux façons de vivre le braai ». */
 .gammes-braai {
 	width: 100vw;
-	min-height: 89rem;
 	margin-left: calc(50% - 50vw);
 	box-sizing: border-box;
-	padding: 5rem 3.375rem;
+	padding: 4.5rem clamp(1.5rem, 5vw, 5rem);
 	background: #fefaf5;
 	color: #0e0e0f;
 }
@@ -408,16 +407,24 @@
 }
 
 .gammes-braai__intro {
-	min-height: 7.0625rem;
+	display: grid;
+	width: 100%;
+	max-width: 76rem;
+	grid-template-columns: minmax(0, 1.25fr) minmax(16rem, 0.75fr);
+	align-items: end;
+	gap: 2rem;
 }
 
 .gammes-braai__title {
 	position: relative;
 	width: fit-content;
+	max-width: 13em;
 }
 
 .gammes-braai__subtitle {
-	margin: 1rem 0 0;
+	max-width: 25rem;
+	margin: 0;
+	justify-self: end;
 	font-family: var(--font-family-texte, Roboto, sans-serif);
 	font-size: 1.125rem;
 	font-weight: 400;
@@ -426,21 +433,24 @@
 
 .gammes-braai__row {
 	display: grid;
-	min-height: 33.9375rem;
-	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-	align-items: stretch;
-	gap: 1.25rem;
-	margin-top: 3.875rem;
+	grid-template-columns: minmax(0, 1.2fr) minmax(17rem, 0.8fr);
+	align-items: center;
+	gap: clamp(2rem, 5vw, 5rem);
+	margin-top: 2.5rem;
 }
 
 .gammes-braai__row + .gammes-braai__row {
-	margin-top: 0;
-	min-height: 34.125rem;
+	grid-template-columns: minmax(17rem, 0.8fr) minmax(0, 1.2fr);
+	margin-top: 2.75rem;
 }
 
 .gammes-braai__row--reverse .gammes-braai__image {
 	grid-column: 2;
 	grid-row: 1;
+	width: 100%;
+	max-width: 40rem;
+	justify-self: end;
+	margin-top: -1rem;
 }
 
 .gammes-braai__row--reverse .gammes-braai__content {
@@ -451,8 +461,8 @@
 .gammes-braai__image {
 	position: relative;
 	min-width: 0;
-	min-height: 0;
 	margin: 0;
+	aspect-ratio: 1.72;
 	overflow: hidden;
 }
 
@@ -465,33 +475,35 @@
 	object-fit: cover;
 }
 
+.gammes-braai__row--reverse .gammes-braai__image {
+	aspect-ratio: 0.98;
+}
+
 .gammes-braai__row--reverse .gammes-braai__image img {
-	width: 128.64%;
-	height: 125.46%;
-	max-width: none;
+	object-position: 40% center;
 }
 
 .gammes-braai__content {
 	display: flex;
 	min-width: 0;
 	flex-direction: column;
-	align-items: center;
+	align-items: flex-start;
 	justify-content: center;
-	text-align: center;
+	text-align: left;
 }
 
 .gammes-braai__heading {
 	max-width: 29.5rem;
 	margin: 0;
 	font-family: var(--font-family-titres, Montserrat, sans-serif);
-	font-size: 3.25rem;
+	font-size: 2rem;
 	font-weight: 600;
 	line-height: 1.2;
 }
 
 .gammes-braai__description {
 	max-width: 24.75rem;
-	margin: 2rem 0;
+	margin: 1.25rem 0 1.5rem;
 	font-family: var(--font-family-texte, Roboto, sans-serif);
 	font-size: 1.25rem;
 	font-weight: 400;
@@ -534,8 +546,7 @@
 
 @media (max-width: 767px) {
 	.gammes-braai {
-		min-height: 73.125rem;
-		padding: 2.5rem 1.5rem;
+		padding: 3rem 1.25rem;
 		background: #fff;
 	}
 
@@ -544,7 +555,7 @@
 	}
 
 	.gammes-braai__intro {
-		min-height: 10.125rem;
+		display: block;
 	}
 
 	.gammes-braai__subtitle {
@@ -556,32 +567,29 @@
 	.gammes-braai__row,
 	.gammes-braai__row--reverse {
 		display: flex;
-		min-height: 30.1875rem;
 		flex-direction: column;
-		gap: 0.625rem;
-		margin-top: 1.5rem;
+		gap: 1rem;
+		margin-top: 2rem;
 	}
 
 	.gammes-braai__row + .gammes-braai__row {
-		min-height: 26.3125rem;
-		margin-top: 0;
+		margin-top: 2rem;
 	}
 
 	.gammes-braai__image {
 		width: 100%;
-		min-height: 14.375rem;
-		flex: 0 0 14.375rem;
+		max-width: none;
+		aspect-ratio: 1.45;
+		flex: none;
+		margin: 0;
+	}
+
+	.gammes-braai__row--reverse .gammes-braai__image {
+		aspect-ratio: 1.45;
+		margin: 0;
 	}
 
 	.gammes-braai__image img {
-		object-fit: contain;
-	}
-
-	.gammes-braai__row--reverse .gammes-braai__image img {
-		top: 0.19%;
-		left: -0.04%;
-		width: 100%;
-		height: 112.15%;
 		object-fit: cover;
 	}
 
@@ -592,14 +600,13 @@
 
 	.gammes-braai__heading {
 		max-width: 100%;
-		min-height: 2.6875rem;
 		font-size: 1.5rem;
 		line-height: 1.3;
 	}
 
 	.gammes-braai__description {
 		max-width: 100%;
-		margin: 1.5rem 0 1.5rem;
+		margin: 0.75rem 0 1.25rem;
 		font-size: 1.125rem;
 		line-height: 1.3;
 	}
