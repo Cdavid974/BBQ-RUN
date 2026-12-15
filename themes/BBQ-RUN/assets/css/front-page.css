@@ -673,20 +673,19 @@
 }
 
 /* Section « Trouver votre prochain braai ». */
+
 .selection-produits {
 	width: 100vw;
-	min-height: 0;
 	margin-left: calc(50% - 50vw);
 	box-sizing: border-box;
 	padding: 5rem 3.375rem;
-	background: #fefaf5;
+	background: var(--color-fond);
 	color: var(--color-noir);
 }
 
 .selection-produits__inner {
 	display: flex;
-	width: min(100%, 101rem);
-	min-height: 0;
+	width: min(100%, var(--content-max-width));
 	margin-inline: auto;
 	flex-direction: column;
 	align-items: stretch;
@@ -694,7 +693,6 @@
 
 .selection-produits__intro {
 	width: 100%;
-	min-height: 7.25rem;
 	text-align: left;
 }
 
@@ -704,79 +702,19 @@
 }
 
 .selection-produits__subtitle {
+	max-width: 42rem;
 	margin: 1rem 0 0;
-	font-family: var(--font-family-texte, Roboto, sans-serif);
 	font-size: 1.125rem;
-	font-weight: 400;
-	line-height: 1.45;
+	line-height: 1.5;
 }
 
 .selection-produits__grid {
 	display: grid;
 	width: 100%;
 	grid-template-columns: repeat(4, minmax(0, 1fr));
-	gap: 1.5rem;
+	align-items: stretch;
+	gap: 1.25rem;
 	margin-top: 2rem;
-}
-
-.selection-produits__card {
-	display: flex;
-	min-width: 0;
-	min-height: 29.375rem;
-	box-sizing: border-box;
-	padding: 1rem;
-	flex-direction: column;
-	align-items: flex-start;
-	border: 1px solid var(--color-or-700);
-	background: var(--color-blanc);
-	box-shadow: 0 4px 2px rgb(0 0 0 / 25%);
-}
-
-.selection-produits__image {
-	display: flex;
-	width: 100%;
-	height: 16.25rem;
-	margin: 0;
-	align-items: center;
-	justify-content: center;
-}
-
-.selection-produits__image img {
-	display: block;
-	width: 100%;
-	height: 100%;
-	max-width: 100%;
-	object-fit: contain;
-}
-
-.selection-produits__image picture {
-	display: block;
-	width: 100%;
-	height: 100%;
-}
-
-.selection-produits__details {
-	display: flex;
-	margin-top: 1rem;
-	flex-direction: column;
-	align-items: flex-start;
-	text-align: left;
-}
-
-.selection-produits__name {
-	margin: 0;
-	font-family: var(--font-family-titres, Montserrat, sans-serif);
-	font-size: 1.25rem;
-	font-weight: 600;
-	line-height: 1.2;
-}
-
-.selection-produits__availability {
-	margin: 0.625rem 0 0;
-	font-family: var(--font-family-texte, Roboto, sans-serif);
-	font-size: 1rem;
-	font-weight: 400;
-	line-height: 1.45;
 }
 
 @media (min-width: 48rem) and (max-width: 74.999rem) {
@@ -787,69 +725,19 @@
 
 @media (max-width: 767px) {
 	.selection-produits {
-		min-height: 0;
 		padding: 2.5rem 0;
-		background: var(--color-blanc);
 	}
 
 	.selection-produits__inner {
 		width: calc(100% - 3rem);
-		min-height: 0;
-	}
-
-	.selection-produits__intro {
-		min-height: 11.5625rem;
-		text-align: left;
-	}
-
-	.selection-produits__subtitle {
-		margin-top: 1rem;
-		font-size: 1.125rem;
 	}
 
 	.selection-produits__grid {
-		width: 100%;
 		grid-template-columns: minmax(0, 1fr);
-		gap: 2.5rem;
+		gap: 1rem;
 		margin-top: 1.5rem;
 	}
 
-	.selection-produits__card {
-		min-height: 26.25rem;
-		padding: 1rem;
-		align-items: center;
-		border-radius: 0.25rem;
-	}
-
-	.selection-produits__card--hexagon-800 {
-		order: 1;
-	}
-
-	.selection-produits__card--super-de-luxe {
-		order: 2;
-	}
-
-	.selection-produits__card--hexagon-1000 {
-		order: 3;
-	}
-
-	.selection-produits__card--800-super-deluxe {
-		order: 4;
-	}
-
-	.selection-produits__image {
-		height: 15rem;
-	}
-
-	.selection-produits__details {
-		margin-top: 1rem;
-		align-items: center;
-		text-align: center;
-	}
-
-	.selection-produits__name {
-		font-size: 1.25rem;
-	}
 }
 
 @media (max-width: 767px) {

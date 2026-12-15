@@ -37,7 +37,7 @@ Conserver un lien pour naviguer, un bouton pour une action et un focus clavier v
 
 ## Autres composants partagés
 
-Les trois vues WooCommerce partagent leurs conteneurs Astra, largeurs de contenu et ajustement mobile dans `bbqrun.css`. Leurs particularités restent dans leur feuille de page. Les titres `.titre-h2-section` et les cartes `template-parts/shop/product-card.php` étaient déjà réutilisés ; ils sont conservés sans créer une seconde implémentation.
+Les trois vues WooCommerce partagent leurs conteneurs Astra, largeurs de contenu et ajustement mobile dans `bbqrun.css`. Leurs particularités restent dans leur feuille de page. La carte produit unique se trouve dans `template-parts/product-card.php`. L’accueil lui transmet ses quatre produits éditoriaux ; `template-parts/shop/product-card.php` adapte les produits WooCommerce pour la boutique et les suggestions de la fiche produit. Sa structure et ses styles résident dans un seul composant CSS global ; les grilles déterminent uniquement le nombre de colonnes.
 
 `assets/js/quantity.js` partage les contrôles de quantité produit/panier : minimum, maximum, pas, champs désactivés et événements `input`/`change`. Le minimum par défaut reste 0 pour le panier et 1 pour un produit. `assets/js/cart.js` ne contient que la synchronisation propre au formulaire de code promo. L’ancien fichier `product.js` a été remplacé ; son handle WordPress `bbq-run-product` reste un alias de dépendances, sans téléchargement supplémentaire.
 
@@ -64,3 +64,5 @@ git diff -- themes/BBQ-RUN
 Contrôles exécutés : syntaxe de tous les PHP et JavaScript du thème, structure des blocs CSS, absence de CTA dans les autres CSS, variantes effectivement utilisées, définition unique des nouveaux tokens et absence de doublons des conteneurs regroupés. Des contrôles isolés ont aussi vérifié 11 cas de quantité et les dépendances/URL de chargement des styles et scripts pour les vues boutique, produit et panier. Ces contrôles isolés ne remplacent pas une exécution WordPress réelle.
 
 Le serveur local n’a répondu ni à `bbq-run.local` ni à l’URL `localhost:10102` enregistrée dans l’export SQL. Restent à vérifier sur une instance active : rendu ordinateur/mobile, ordre final des styles tiers, survol/focus/actif/désactivation, formulaires, navigation et contenus enregistrés en base. Les alias de compatibilité sont conservés en attendant cette vérification.
+
+Les ajustements des détourages Hexagon et 800 Super Deluxe sont définis dans le composant commun et appliqués par nom de modèle sur toutes les pages. Les anciens sélecteurs de cartes sont conservés comme alias dans la feuille globale en attendant la vérification des éventuels contenus enregistrés en base. Les descriptions courtes et prix ne sont plus affichés sur ces cartes afin de reprendre la présentation de l’accueil ; les informations de vente restent sur les fiches produit.

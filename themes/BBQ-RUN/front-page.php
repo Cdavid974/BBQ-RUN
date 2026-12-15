@@ -213,7 +213,7 @@ get_header();
 					<?php esc_html_e( 'Trouver votre prochain braai', 'bbq-run' ); ?>
 					<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true">
 				</h2>
-				<p class="selection-produits__subtitle"><?php esc_html_e( 'Une première sélection pour découvrir nos deux gammes.', 'bbq-run' ); ?></p>
+				<p class="selection-produits__subtitle"><?php esc_html_e( 'Autoportants ou encastrables, découvrez les braais adaptés à votre espace.', 'bbq-run' ); ?></p>
 			</header>
 
 			<?php
@@ -225,7 +225,6 @@ get_header();
 					'type' => __( 'Autoportant', 'bbq-run' ),
 					'image' => 'hexagon-1000.png',
 					'alt' => __( 'Braai autoportant Hexagon 1000 avec son conduit et son chapeau de cheminée', 'bbq-run' ),
-					'class' => 'selection-produits__card--hexagon-1000',
 				),
 				array(
 					'slug' => 'encastrable',
@@ -233,7 +232,6 @@ get_header();
 					'type' => __( 'Encastrable', 'bbq-run' ),
 					'image' => 'super-de-luxe-desktop.png',
 					'alt' => __( 'Braai encastrable Super De Luxe, grille et foyer ouverts', 'bbq-run' ),
-					'class' => 'selection-produits__card--super-de-luxe',
 				),
 				array(
 					'slug' => 'autoportant',
@@ -241,7 +239,6 @@ get_header();
 					'type' => __( 'Autoportant', 'bbq-run' ),
 					'image' => 'hexagon-800.png',
 					'alt' => __( 'Braai autoportant Hexagon 800 avec son conduit et son chapeau de cheminée', 'bbq-run' ),
-					'class' => 'selection-produits__card--hexagon-800',
 				),
 				array(
 					'slug' => 'autoportant',
@@ -251,7 +248,6 @@ get_header();
 					'attachment_id' => 120,
 					'product_id' => 119,
 					'alt' => __( 'Braai autoportant 800 Super Deluxe avec son conduit et son chapeau de cheminée', 'bbq-run' ),
-					'class' => 'selection-produits__card--800-super-deluxe',
 				),
 			);
 			?>
@@ -268,32 +264,32 @@ get_header();
 					if ( ! empty( $produit['product_id'] ) && 'product' === get_post_type( $produit['product_id'] ) && 'publish' === get_post_status( $produit['product_id'] ) ) {
 						$produit_url = get_permalink( $produit['product_id'] );
 					}
-				?>
-					<article class="selection-produits__card <?php echo esc_attr( $produit['class'] ); ?>">
-						<figure class="selection-produits__image">
-							<?php if ( ! empty( $produit['attachment_id'] ) ) : ?>
-								<?php echo wp_get_attachment_image( $produit['attachment_id'], 'large', false, array( 'alt' => $produit['alt'], 'loading' => 'lazy' ) ); ?>
-							<?php elseif ( 'super-de-luxe-desktop.png' === $produit['image'] ) : ?>
-								<picture>
-									<source media="(max-width: 767px)" srcset="<?php echo esc_url( get_theme_file_uri( 'assets/images/selection-produits/super-de-luxe-mobile.png' ) ); ?>">
-									<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/selection-produits/' . $produit['image'] ) ); ?>" alt="<?php echo esc_attr( $produit['alt'] ); ?>" width="1008" height="886" loading="lazy">
-								</picture>
-							<?php else : ?>
-								<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/selection-produits/' . $produit['image'] ) ); ?>" alt="<?php echo esc_attr( $produit['alt'] ); ?>" width="<?php echo 'hexagon-1000.png' === $produit['image'] ? '2634' : '2170'; ?>" height="<?php echo 'hexagon-1000.png' === $produit['image'] ? '2057' : '2162'; ?>" loading="lazy">
-							<?php endif; ?>
-						</figure>
-						<div class="selection-produits__details">
-							<h3 class="selection-produits__name"><?php echo esc_html( $produit['name'] . ' · ' . $produit['type'] ); ?></h3>
-							<p class="selection-produits__availability"><?php esc_html_e( 'Prix et délai à renseigner', 'bbq-run' ); ?></p>
-						</div>
-						<a class="bbq-cta selection-produits__card-cta" href="<?php echo esc_url( $produit_url ); ?>"><?php esc_html_e( 'Voir le modèle', 'bbq-run' ); ?></a>
-					</article>
+					$image_url = ! empty( $produit['attachment_id'] )
+						? wp_get_attachment_image_url( $produit['attachment_id'], 'large' )
+						: get_theme_file_uri( 'assets/images/selection-produits/' . $produit['image'] );
+					$mobile_image = 'super-de-luxe-desktop.png' === $produit['image']
+						? get_theme_file_uri( 'assets/images/selection-produits/super-de-luxe-mobile.png' )
+						: '';
+					get_template_part(
+						'template-parts/product-card',
+						null,
+						array(
+							'url'          => $produit_url,
+							'name'         => $produit['name'],
+							'type'         => $produit['type'],
+							'image_url'    => $image_url,
+							'image_html'   => ! empty( $produit['attachment_id'] ) ? wp_get_attachment_image( $produit['attachment_id'], 'large', false, array( 'alt' => $produit['alt'], 'loading' => 'lazy' ) ) : '',
+							'image_alt'    => $produit['alt'],
+							'mobile_image' => $mobile_image,
+						)
+					);
+					?>
 				<?php endforeach; ?>
 			</div>
 
-			<a class="bbq-cta selection-produits__all-cta" href="<?php echo esc_url( $selection_catalogue_url ); ?>">
+			<a class="bbq-cta bbq-cta--primary bbq-cta--with-icon selection-produits__all-cta" href="<?php echo esc_url( $selection_catalogue_url ); ?>">
 				<span><?php esc_html_e( 'Explorer tous nos modèles', 'bbq-run' ); ?></span>
-				<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/selection-produits/cta-arrow.svg' ) ); ?>" alt="" aria-hidden="true" width="16" height="16">
+				<span class="bbq-cta__icon" aria-hidden="true"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/cta/cta-arrow-01.svg' ) ); ?>" alt="" width="16" height="16"></span>
 			</a>
 		</div>
 	</section>

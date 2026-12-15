@@ -209,6 +209,86 @@ main :is(
 	.bbq-cart__intro { min-height: 400px; 	}
 }
 
+/* Carte produit partagée ; anciens sélecteurs conservés comme alias de compatibilité. */
+.bbq-product-card,
+.selection-produits__card,
+.bbq-shop__card {
+	display: flex;
+	min-width: 0;
+	box-sizing: border-box;
+	padding: 1.25rem;
+	flex-direction: column;
+	align-items: stretch;
+	border: 1px solid #e8dfd3;
+	border-radius: var(--radius-card);
+	background: var(--color-blanc);
+	box-shadow: 0 2px 8px rgb(14 14 15 / 5%);
+}
+
+.bbq-product-card__image,
+.selection-produits__image,
+.bbq-shop__image {
+	display: flex;
+	width: 100%;
+	height: 15rem;
+	flex: 0 0 15rem;
+	margin: 0;
+	align-items: flex-end;
+	justify-content: center;
+	box-sizing: border-box;
+	padding: var(--space-16);
+	border-radius: var(--radius-small);
+	background: #fbf8f3;
+}
+
+.bbq-product-card__image img,
+.bbq-product-card__image picture,
+.selection-produits__image img,
+.selection-produits__image picture,
+.bbq-shop__image img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	max-width: 100%;
+}
+
+.bbq-product-card__image img,
+.selection-produits__image img,
+.bbq-shop__image img { object-fit: contain; object-position: center bottom; }
+
+/* Détourages identiques à la sélection d’accueil, quel que soit leur emplacement. */
+.bbq-product-card--hexagon-1000 .bbq-product-card__image img,
+.bbq-product-card--hexagon-800 .bbq-product-card__image img {
+	width: 88%;
+	height: 88%;
+}
+
+.bbq-product-card--800-super-deluxe .bbq-product-card__image img {
+	width: 92%;
+	height: 92%;
+}
+
+.bbq-product-card__details,
+.selection-produits__details,
+.bbq-shop__card-body { margin: 1.25rem 0 1.5rem; text-align: left; }
+.bbq-product-card__type,
+.selection-produits__type,
+.bbq-shop__category { margin: 0 0 .375rem; color: #777; font-size: .875rem; line-height: 1.3; }
+.bbq-product-card__name,
+.selection-produits__name,
+.bbq-shop__product-title { margin: 0; font-family: var(--font-family-titres, Montserrat, sans-serif); font-size: 1.1875rem; font-weight: 600; line-height: 1.3; }
+.bbq-product-card__name a,
+.bbq-shop__product-title a { color: inherit; text-decoration: none; }
+.bbq-product-card__action { align-self: flex-start; margin-top: auto; }
+.bbq-product-card__image:focus-visible,
+.bbq-product-card__name a:focus-visible { outline: 3px solid var(--color-or-700); outline-offset: 3px; }
+
+@media (max-width: 767px) {
+	.bbq-product-card { padding: 1rem; }
+	.bbq-product-card__image { height: 15rem; flex-basis: 15rem; }
+	.bbq-product-card__details { margin: 1rem 0 1.25rem; }
+}
+
 /* ==========================================================================
    Appels à l’action (CTA) — source unique : socle, composants et responsive.
    Conserver ici les états interactifs et les variantes de chaque composant.
@@ -220,8 +300,6 @@ main :is(
 .bbq-hero__cta,
 .gammes-braai__cta,
 .histoire-bbq-run__cta,
-.selection-produits__card-cta,
-.selection-produits__all-cta,
 .contact-braai__cta,
 .bbq-shop__apply,
 .bbq-shop__product-link,
@@ -260,6 +338,7 @@ main :is(
 /* Variante de taille : action compacte. */
 
 .bbq-cta--compact,
+.bbq-product-card__action,
 .bbq-shop__apply,
 .bbq-shop__product-link,
 .bbq-shop__contact {
@@ -375,75 +454,6 @@ main :is(
 		min-width: min(13.1875rem, 100%);
 		min-height: 2.75rem;
 		font-size: 1.125rem;
-	}
-}
-
-.selection-produits__card-cta {
-	display: flex;
-	width: fit-content;
-	max-width: 100%;
-	min-height: 2.875rem;
-	margin-top: auto;
-	box-sizing: border-box;
-	padding: 0.5rem 0.75rem;
-	border: 1px solid transparent;
-	font-size: 1.125rem;
-	line-height: 1.3;
-	white-space: nowrap;
-}
-
-.selection-produits__all-cta {
-	align-self: flex-start;
-	min-height: 3.375rem;
-	margin-top: 2rem;
-	box-sizing: border-box;
-	padding: 0.5rem 1.5rem;
-	gap: 0.625rem;
-	border: 1px solid transparent;
-	font-size: 1.375rem;
-	line-height: 1.3;
-}
-
-.selection-produits__card-cta:hover,
-.selection-produits__card-cta:focus-visible,
-.selection-produits__all-cta:hover,
-.selection-produits__all-cta:focus-visible {
-	border-color: var(--color-or-700);
-	background: var(--color-or-700);
-	color: var(--color-blanc);
-	font-weight: 500;
-}
-
-.selection-produits__card-cta:focus-visible,
-.selection-produits__all-cta:focus-visible {
-	outline: 3px solid var(--color-or-700);
-	outline-offset: 3px;
-}
-
-.selection-produits__all-cta img {
-	display: block;
-	width: 1rem;
-	height: 1rem;
-	flex: 0 0 1rem;
-}
-
-@media (max-width: 767px) {
-	.selection-produits__card-cta {
-		width: min(16.1875rem, 100%);
-		min-height: 2.9375rem;
-		margin-top: 1rem;
-		font-size: 1.125rem;
-	}
-
-	.selection-produits__all-cta {
-		align-self: center;
-		max-width: 100%;
-		min-height: 3.375rem;
-		margin-top: 1.5rem;
-		padding-inline: 0.75rem;
-		gap: 0.5rem;
-		font-size: clamp(1rem, 4.1vw, 1.125rem);
-		white-space: nowrap;
 	}
 }
 
