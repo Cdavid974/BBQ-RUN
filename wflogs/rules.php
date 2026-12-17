@@ -7331,7 +7331,7 @@ $this->rules[956] = wfWAFRule::create($this, 956, NULL, 'xss', '100', 'WAF-RULE-
 )),
 wfWAFRuleComparisonSubject::create($this, array('request.queryString', 'action'), array (
 )))), new wfWAFRuleLogicalOperator('AND'), new wfWAFRuleComparison($this, 'lengthGreaterThan', '0', array(wfWAFRuleComparisonSubject::create($this, array('request.body', 'data', 'ip'), array (
-)))), new wfWAFRuleLogicalOperator('AND'), new wfWAFRuleComparison($this, 'notMatch', '^(?:(?:\\d{1,3}\\.){3}\\d{1,3}|[0-9A-Fa-f:]{2,39})$', array(wfWAFRuleComparisonSubject::create($this, array('request.body', 'data', 'ip'), array (
+)))), new wfWAFRuleLogicalOperator('AND'), new wfWAFRuleComparison($this, 'notMatch', '/^(?:(?:\\d{1,3}\\.){3}\\d{1,3}|[0-9A-Fa-f:]{2,39})$/D', array(wfWAFRuleComparisonSubject::create($this, array('request.body', 'data', 'ip'), array (
 ))))));
 $this->rules[957] = wfWAFRule::create($this, 957, NULL, 'priv-esc', '100', 'WAF-RULE-957', 0, 'block', new wfWAFRuleComparisonGroup(new wfWAFRuleComparison($this, 'versionLessThanEqualTo', '7.2.1', array(wfWAFRuleComparisonSubject::create($this, array('wordpress.plugins', 'theme-my-login'), array (
 )))), new wfWAFRuleLogicalOperator('AND'), new wfWAFRuleComparison($this, 'match', '/\\/wp\\-login\\.php/i', array(wfWAFRuleComparisonSubject::create($this, 'server.script_filename', array (
