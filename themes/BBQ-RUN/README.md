@@ -17,12 +17,12 @@ Le point de rupture commun mobile est 767px. Les limites propres aux composants 
 
 ## CTA et variantes
 
-Le socle `.bbq-cta` définit les propriétés communes, dont le libellé blanc et le fond noir. La newsletter garde son fond doré propre au pied de page. Les variantes réutilisées sont :
+Le socle `.bbq-cta` définit les propriétés communes, dont le libellé blanc et le fond noir. La newsletter réutilise le même CTA primaire : fond noir, texte blanc et flèche orange. Les variantes réutilisées sont :
 
 | Classe | Usage |
 | --- | --- |
 | `bbq-cta` | Socle d’un lien ou bouton d’action |
-| `bbq-cta--primary` | Gabarit commun du hero et de « Notre histoire » |
+| `bbq-cta--primary` | Gabarit commun du hero, de « Notre histoire » et de la newsletter |
 | `bbq-cta--with-icon` | Icône orange commune aux CTA avec flèche |
 | `bbq-cta--compact` | Action compacte, utilisée pour les filtres, cartes produit et contact boutique |
 

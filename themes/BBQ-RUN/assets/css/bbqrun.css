@@ -349,34 +349,44 @@ main :is(
 }
 
 .bbq-cta:is(:hover, :focus-visible):where(:not(:disabled):not([aria-disabled="true"])),
-.bbq-product__purchase button.single_add_to_cart_button:is(:hover, :focus-visible):where(:not(:disabled)) {
+.bbq-product__purchase button.single_add_to_cart_button:is(:hover, :focus-visible):where(:not(:disabled)),
+.bbq-footer__newsletter button:is(:hover, :focus-visible):where(:not(:disabled)),
+.bbq-footer__newsletter input[type="submit"]:is(:hover, :focus-visible):where(:not(:disabled)) {
 	border-color: var(--color-or-700);
 	background-color: var(--color-or-700);
 	color: var(--color-blanc);
 }
 
 .bbq-cta:focus-visible,
-.bbq-product__purchase button.single_add_to_cart_button:focus-visible {
+.bbq-product__purchase button.single_add_to_cart_button:focus-visible,
+.bbq-footer__newsletter button:focus-visible,
+.bbq-footer__newsletter input[type="submit"]:focus-visible {
 	outline: 3px solid var(--color-or-700);
 	outline-offset: 3px;
 }
 
 .bbq-cta:is(:disabled, [aria-disabled="true"]),
-.bbq-product__purchase button.single_add_to_cart_button:disabled {
+.bbq-product__purchase button.single_add_to_cart_button:disabled,
+.bbq-footer__newsletter button:disabled,
+.bbq-footer__newsletter input[type="submit"]:disabled {
 	opacity: .55;
 	cursor: not-allowed;
 }
 
 .bbq-cta:active:where(:not(:disabled):not([aria-disabled="true"])),
-.bbq-product__purchase button.single_add_to_cart_button:active:where(:not(:disabled)) {
+.bbq-product__purchase button.single_add_to_cart_button:active:where(:not(:disabled)),
+.bbq-footer__newsletter button:active:where(:not(:disabled)),
+.bbq-footer__newsletter input[type="submit"]:active:where(:not(:disabled)) {
 	background-color: var(--color-or-700);
 	color: var(--color-blanc);
 }
 
-/* CTA primaire réutilisé dans le hero et la section Histoire. */
+/* CTA primaire partagé entre les sections et la newsletter. */
 .bbq-cta--primary,
 .bbq-hero__cta,
-.histoire-bbq-run__cta {
+.histoire-bbq-run__cta,
+.bbq-footer__newsletter button,
+.bbq-footer__newsletter input[type="submit"] {
 	width: min(16.875rem, 100%);
 	min-height: 3.375rem;
 	box-sizing: border-box;
@@ -418,13 +428,22 @@ main :is(
 @media (max-width: 48rem) {
 	.bbq-cta--primary,
 	.bbq-hero__cta,
-	.histoire-bbq-run__cta {
+	.histoire-bbq-run__cta,
+	.bbq-footer__newsletter button,
+	.bbq-footer__newsletter input[type="submit"] {
 		padding-inline: 1rem;
 		font-size: 1.125rem;
 	}
 }
 
 /* CTA — Accueil */
+
+.selection-produits__all-cta {
+	align-self: flex-start;
+	width: fit-content;
+	max-width: 100%;
+	white-space: normal;
+}
 
 .gammes-braai__cta {
 	min-width: min(13.0625rem, 100%);
@@ -734,39 +753,22 @@ main :is(
 	outline: none;
 }
 
-/* CTA — Newsletter du pied de page */
-
+/* CTA — Newsletter : seul le placement complète le composant primaire. */
 .bbq-footer__newsletter button,
 .bbq-footer__newsletter input[type="submit"] {
 	flex-shrink: 0;
-	min-height: 54px;
-	border: 1px solid var(--bbq-footer-gold);
-	border-radius: var(--radius-small);
-	padding: 14px 22px;
-	background: var(--bbq-footer-gold);
-	color: var(--bbq-footer-bg);
-	font: inherit;
-	font-weight: 600;
-	line-height: 1.5;
-	white-space: nowrap;
-	opacity: 1;
+	width: fit-content;
+	max-width: 100%;
 }
 
-.bbq-footer__newsletter button span {
-	margin-left: 12px;
-}
-
-.bbq-footer__newsletter :disabled {
-	cursor: default;
-}
-
-.bbq-footer__newsletter :is(input, button):focus-visible {
+.bbq-footer__newsletter input[type="email"]:focus-visible {
 	outline: 2px solid var(--bbq-footer-gold);
 	outline-offset: 4px;
 }
 
 @media (max-width: 600px) {
-	.bbq-footer__newsletter button {
+	.bbq-footer__newsletter button,
+	.bbq-footer__newsletter input[type="submit"] {
 		width: 100%;
 	}
 }

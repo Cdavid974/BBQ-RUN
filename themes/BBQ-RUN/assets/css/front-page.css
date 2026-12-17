@@ -689,6 +689,7 @@
 	margin-inline: auto;
 	flex-direction: column;
 	align-items: stretch;
+	row-gap: var(--space-32);
 }
 
 .selection-produits__intro {
@@ -713,8 +714,7 @@
 	width: 100%;
 	grid-template-columns: repeat(4, minmax(0, 1fr));
 	align-items: stretch;
-	gap: 1.25rem;
-	margin-top: 2rem;
+	gap: var(--space-32);
 }
 
 @media (min-width: 48rem) and (max-width: 74.999rem) {
@@ -734,8 +734,6 @@
 
 	.selection-produits__grid {
 		grid-template-columns: minmax(0, 1fr);
-		gap: 1rem;
-		margin-top: 1.5rem;
 	}
 
 }
