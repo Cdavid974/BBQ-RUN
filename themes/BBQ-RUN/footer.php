@@ -78,7 +78,7 @@ $bbq_run_social_profiles = array(
         <section class="bbq-footer__newsletter" aria-labelledby="footer-newsletter-title">
             <div class="bbq-footer__newsletter-copy">
                 <h2 id="footer-newsletter-title" class="titre-h2-section titre-h2-section--clair">Gardons le feu allumé
-                    <img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true">
+                    <img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true" width="76" height="6">
                 </h2>
                 <p>Inscrivez-vous à notre newsletter pour recevoir nos nouveautés, conseils et inspirations autour du braai.</p>
             </div>

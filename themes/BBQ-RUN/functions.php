@@ -12,6 +12,26 @@ if ( ! defined( 'ABSPATH' ) ) {
 require_once get_stylesheet_directory() . '/inc/shop.php';
 require_once get_stylesheet_directory() . '/inc/product.php';
 require_once get_stylesheet_directory() . '/inc/cart.php';
+require_once get_stylesheet_directory() . '/inc/media.php';
+
+/** Charge la même bannière dans les pages et dans l'éditeur de blocs. */
+function bbq_run_enqueue_page_hero() {
+	wp_enqueue_style(
+		'bbq-run-page-hero',
+		get_stylesheet_directory_uri() . '/assets/css/page-hero.css',
+		array(),
+		filemtime( get_stylesheet_directory() . '/assets/css/page-hero.css' )
+	);
+}
+add_action( 'enqueue_block_assets', 'bbq_run_enqueue_page_hero' );
+
+/** Enregistre aussi les styles dans le canevas de l'éditeur classique/Astra. */
+function bbq_run_register_editor_styles() {
+	add_theme_support( 'editor-styles' );
+	add_editor_style( 'assets/css/bbqrun.css' );
+	add_editor_style( 'assets/css/page-hero.css' );
+}
+add_action( 'after_setup_theme', 'bbq_run_register_editor_styles', 20 );
 
 /**
  * Charge la feuille de style globale du site après Astra.

@@ -39,7 +39,7 @@ get_header();
 ?>
 <main id="primary" class="bbq-shop">
 	<section class="bbq-shop__intro" aria-labelledby="shop-title">
-		<img class="bbq-shop__intro-image" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-piscine.jpg' ) ); ?>" alt="Braai encastrable allumé sur une terrasse au bord d’une piscine au crépuscule" width="2000" height="1330" fetchpriority="high">
+		<img class="bbq-shop__intro-image" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-piscine.webp' ) ); ?>" alt="Braai encastrable allumé sur une terrasse au bord d’une piscine au crépuscule" width="2000" height="1330" fetchpriority="high">
 		<div class="bbq-shop__inner">
 			<p class="bbq-shop__eyebrow">LE FEU DE LA TRADITION</p>
 			<h1 id="shop-title">Trouvez le braai<br>qui vous ressemble.</h1>
@@ -49,7 +49,7 @@ get_header();
 
 	<section class="bbq-shop__categories" aria-labelledby="shop-categories-title">
 		<div class="bbq-shop__inner">
-			<h2 id="shop-categories-title" class="titre-h2-section">Explorez nos gammes<img class="titre-h2-section__trait" src="<?php echo esc_url( $underline ); ?>" alt="" aria-hidden="true"></h2>
+			<h2 id="shop-categories-title" class="titre-h2-section">Explorez nos gammes<img class="titre-h2-section__trait" src="<?php echo esc_url( $underline ); ?>" alt="" aria-hidden="true" width="76" height="6"></h2>
 			<nav class="bbq-shop__category-nav" aria-label="Catégories de produits">
 				<a class="bbq-shop__category-link" href="<?php echo esc_url( $shop_url ); ?>" <?php if ( ! $term && ! $types && ! is_search() ) : ?>aria-current="page"<?php endif; ?>>Tous les produits</a>
 				<?php foreach ( $categories as $category ) : ?>
@@ -140,7 +140,7 @@ get_header();
 
 	<section class="bbq-shop__guide" aria-labelledby="shop-guide-title">
 		<div class="bbq-shop__inner">
-			<h2 id="shop-guide-title" class="titre-h2-section">Besoin d’aide pour choisir ?<img class="titre-h2-section__trait" src="<?php echo esc_url( $underline ); ?>" alt="" aria-hidden="true"></h2>
+			<h2 id="shop-guide-title" class="titre-h2-section">Besoin d’aide pour choisir ?<img class="titre-h2-section__trait" src="<?php echo esc_url( $underline ); ?>" alt="" aria-hidden="true" width="76" height="6"></h2>
 			<p>Avant de comparer les modèles, pensez à votre espace, à votre installation et à vos habitudes de cuisson.</p>
 			<div class="bbq-shop__guide-grid">
 				<article class="bbq-shop__guide-card"><span aria-hidden="true">01</span><h3>Votre espace</h3><p>Mesurez l’emplacement disponible et consultez les consignes d’installation de chaque modèle.</p></article>

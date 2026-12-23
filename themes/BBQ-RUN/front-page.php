@@ -44,13 +44,16 @@ get_header();
 				__( 'Braai allumé dans une cuisine ouverte de restaurant', 'bbq-run' ),
 			);
 
+			$hero_slide_sizes = array( array( 2000, 1125 ), array( 2000, 1330 ), array( 2000, 1324 ), array( 2000, 1500 ), array( 2000, 1333 ) );
 			foreach ( $hero_slide_descriptions as $slide_index => $slide_description ) :
 				$slide_number = $slide_index + 1;
 			?>
 				<figure class="bbq-hero__slide<?php echo 1 === $slide_number ? ' is-active' : ''; ?>" data-bbq-hero-slide>
 					<img
-						src="<?php echo esc_url( get_theme_file_uri( 'assets/images/slider-hero/desktop/slide-0' . $slide_number . '.jpeg' ) ); ?>"
+						src="<?php echo esc_url( get_theme_file_uri( 'assets/images/slider-hero/desktop/slide-0' . $slide_number . '.webp' ) ); ?>"
 						alt="<?php echo esc_attr( $slide_description ); ?>"
+						width="<?php echo esc_attr( $hero_slide_sizes[ $slide_index ][0] ); ?>"
+						height="<?php echo esc_attr( $hero_slide_sizes[ $slide_index ][1] ); ?>"
 						loading="<?php echo 1 === $slide_number ? 'eager' : 'lazy'; ?>"
 						<?php echo 1 === $slide_number ? 'fetchpriority="high"' : ''; ?>
 					>
@@ -70,7 +73,7 @@ get_header();
 			<a class="bbq-cta bbq-cta--primary bbq-cta--with-icon" href="<?php echo esc_url( $bbq_catalogue_url ); ?>">
 				<span><?php esc_html_e( 'Découvrir nos braais', 'bbq-run' ); ?></span>
 				<span class="bbq-cta__icon" aria-hidden="true">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/cta/cta-arrow-01.svg' ) ); ?>" alt="">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/cta/cta-arrow-01.svg' ) ); ?>" alt="" width="13" height="13">
 				</span>
 			</a>
 		</div>
@@ -82,7 +85,7 @@ get_header();
 				<p class="presentation-braai__eyebrow"><?php esc_html_e( 'L’ESPRIT BRAAI', 'bbq-run' ); ?></p>
 				<h2 id="presentation-braai-title" class="titre-h2-section presentation-braai__title">
 					<?php esc_html_e( 'Le feu nous rassemble.', 'bbq-run' ); ?>
-					<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true">
+					<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true" width="76" height="6">
 				</h2>
 			</header>
 
@@ -93,12 +96,12 @@ get_header();
 						<p><?php esc_html_e( 'Avec BBQ RUN, cet esprit prend place à La Réunion. Autoportant ou encastrable, le braai au feu de bois invite à se retrouver dehors et à faire du repas un moment à vivre ensemble.', 'bbq-run' ); ?></p>
 					</div>
 					<figure class="presentation-braai__image presentation-braai__image--encastrable">
-						<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/braai-encastrable.png' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable au feu de bois dans une cuisine extérieure', 'bbq-run' ); ?>" loading="lazy">
+						<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/braai-encastrable.webp' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable au feu de bois dans une cuisine extérieure', 'bbq-run' ); ?>" loading="lazy" width="992" height="960">
 					</figure>
 				</div>
 
 				<figure class="presentation-braai__image presentation-braai__image--exterieur">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/braai-exterieur.png' ) ); ?>" alt="<?php esc_attr_e( 'Braai autoportant au bord d’un lac au coucher du soleil', 'bbq-run' ); ?>" loading="lazy">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/braai-exterieur.webp' ) ); ?>" alt="<?php esc_attr_e( 'Braai autoportant au bord d’un lac au coucher du soleil', 'bbq-run' ); ?>" loading="lazy" width="937" height="1185">
 				</figure>
 			</div>
 		</div>
@@ -109,12 +112,12 @@ get_header();
 			<div class="autour-du-feu__content">
 				<h2 id="autour-du-feu-title" class="titre-h2-section titre-h2-section--clair">
 					<?php esc_html_e( 'Autour du feu, tout se partage.', 'bbq-run' ); ?>
-					<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true">
+					<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true" width="76" height="6">
 				</h2>
 				<p class="autour-du-feu__description"><?php esc_html_e( 'La chaleur du braai. Le plaisir de cuisiner. Le bonheur d’être ensemble.', 'bbq-run' ); ?></p>
 			</div>
 			<div class="autour-du-feu__video-placeholder">
-				<img class="autour-du-feu__video-preview" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/autour-du-feu/video-preview.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Aperçu de la vidéo : cuisson au feu de bois sur un braai Home Fires', 'bbq-run' ); ?>" width="1280" height="720" loading="lazy">
+				<img class="autour-du-feu__video-preview" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/autour-du-feu/video-preview.webp' ) ); ?>" alt="<?php esc_attr_e( 'Aperçu de la vidéo : cuisson au feu de bois sur un braai Home Fires', 'bbq-run' ); ?>" width="1280" height="720" loading="lazy">
 				<button class="autour-du-feu__video-trigger" type="button" data-bbq-video-trigger data-bbq-video-url="<?php echo esc_url( $bbq_video_url ); ?>" aria-label="<?php esc_attr_e( 'Lire la vidéo YouTube', 'bbq-run' ); ?>" aria-haspopup="dialog" aria-controls="bbq-video-dialog"></button>
 			</div>
 		</div>
@@ -125,7 +128,7 @@ get_header();
 			<header class="gammes-braai__intro">
 				<h2 id="gammes-braai-title" class="titre-h2-section gammes-braai__title">
 					<?php esc_html_e( 'Deux façons de vivre le braai', 'bbq-run' ); ?>
-					<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true">
+					<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true" width="76" height="6">
 				</h2>
 				<p class="gammes-braai__subtitle"><?php esc_html_e( 'Autoportant ou encastrable, trouvez le braai adapté à votre espace.', 'bbq-run' ); ?></p>
 			</header>
@@ -136,14 +139,14 @@ get_header();
 					'slug'        => 'autoportant',
 					'title'       => __( 'Braais autoportants', 'bbq-run' ),
 					'description' => __( 'Installé sur une terrasse ou dans un jardin, le braai autoportant crée un espace de cuisson dédié. Il trouve sa place dans un coin repas pensé pour profiter du plein air. On prépare les braises, on cuisine sur la grille et on partage le repas dehors, autour du feu.', 'bbq-run' ),
-					'image'       => 'braai-autoportant.jpg',
+					'image'       => 'braai-autoportant.webp',
 					'alt'         => __( 'Braai autoportant allumé sur une terrasse, avec une réserve de bois', 'bbq-run' ),
 				),
 				array(
 					'slug'        => 'encastrable',
 					'title'       => __( 'Braais encastrables', 'bbq-run' ),
 					'description' => __( 'Intégré à une cuisine extérieure, le braai encastrable s’inscrit au cœur de votre aménagement. Il devient le point de cuisson autour duquel organiser le plan de travail et l’espace repas. Préparez le feu, cuisinez sur la grille et prolongez le moment avec vos proches.', 'bbq-run' ),
-					'image'       => 'braai-encastrable.jpg',
+					'image'       => 'braai-encastrable.webp',
 					'alt'         => __( 'Braai encastrable intégré à une cuisine extérieure en pierre, près d’un évier', 'bbq-run' ),
 				),
 			);
@@ -178,28 +181,28 @@ get_header();
 			<div class="histoire-bbq-run__intro">
 				<h2 id="histoire-bbq-run-title" class="titre-h2-section histoire-bbq-run__title">
 					<?php esc_html_e( 'En savoir plus sur BBQ RUN', 'bbq-run' ); ?>
-					<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true">
+					<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true" width="76" height="6">
 				</h2>
 				<div class="histoire-bbq-run__invitation">
 					<p class="histoire-bbq-run__copy"><?php esc_html_e( 'Découvrez la culture du braai, inspirée de la tradition sud-africaine de cuisson au feu de bois, et les valeurs de partage que nous souhaitons faire vivre à La Réunion.', 'bbq-run' ); ?></p>
 					<a class="bbq-cta bbq-cta--primary bbq-cta--with-icon" href="<?php echo esc_url( home_url( '/notre-histoire/' ) ); ?>">
 						<span><?php esc_html_e( 'Notre histoire', 'bbq-run' ); ?></span>
 						<span class="bbq-cta__icon" aria-hidden="true">
-							<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/cta/cta-arrow-01.svg' ) ); ?>" alt="">
+							<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/cta/cta-arrow-01.svg' ) ); ?>" alt="" width="13" height="13">
 						</span>
 					</a>
 				</div>
 			</div>
 			<div class="histoire-bbq-run__gallery" role="group" aria-label="<?php esc_attr_e( 'Le braai en situation', 'bbq-run' ); ?>">
 				<figure class="histoire-bbq-run__photo histoire-bbq-run__photo--main">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-jardin.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Braai autoportant allumé dans un jardin, avec une réserve de bois en dessous', 'bbq-run' ); ?>" width="2000" height="1500" loading="lazy">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-jardin.webp' ) ); ?>" alt="<?php esc_attr_e( 'Braai autoportant allumé dans un jardin, avec une réserve de bois en dessous', 'bbq-run' ); ?>" width="2000" height="1500" loading="lazy">
 				</figure>
 				<div class="histoire-bbq-run__gallery-side">
 					<figure class="histoire-bbq-run__photo">
-						<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-terrasse.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable allumé sur une terrasse, près d’une table dressée', 'bbq-run' ); ?>" width="2000" height="1324" loading="lazy">
+						<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-terrasse.webp' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable allumé sur une terrasse, près d’une table dressée', 'bbq-run' ); ?>" width="2000" height="1324" loading="lazy">
 					</figure>
 					<figure class="histoire-bbq-run__photo">
-						<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-piscine.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable allumé près d’une piscine éclairée au crépuscule', 'bbq-run' ); ?>" width="2000" height="1330" loading="lazy">
+						<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-piscine.webp' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable allumé près d’une piscine éclairée au crépuscule', 'bbq-run' ); ?>" width="2000" height="1330" loading="lazy">
 					</figure>
 				</div>
 			</div>
@@ -211,7 +214,7 @@ get_header();
 			<header class="selection-produits__intro">
 				<h2 id="selection-produits-title" class="titre-h2-section selection-produits__title">
 					<?php esc_html_e( 'Trouver votre prochain braai', 'bbq-run' ); ?>
-					<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true">
+					<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true" width="76" height="6">
 				</h2>
 				<p class="selection-produits__subtitle"><?php esc_html_e( 'Autoportants ou encastrables, découvrez les braais adaptés à votre espace.', 'bbq-run' ); ?></p>
 			</header>
@@ -223,21 +226,21 @@ get_header();
 					'slug' => 'autoportant',
 					'name' => __( 'Hexagon 1000', 'bbq-run' ),
 					'type' => __( 'Autoportant', 'bbq-run' ),
-					'image' => 'hexagon-1000.png',
+					'image' => 'hexagon-1000.webp',
 					'alt' => __( 'Braai autoportant Hexagon 1000 avec son conduit et son chapeau de cheminée', 'bbq-run' ),
 				),
 				array(
 					'slug' => 'encastrable',
 					'name' => __( 'Super De Luxe', 'bbq-run' ),
 					'type' => __( 'Encastrable', 'bbq-run' ),
-					'image' => 'super-de-luxe-desktop.png',
+					'image' => 'super-de-luxe-desktop.webp',
 					'alt' => __( 'Braai encastrable Super De Luxe, grille et foyer ouverts', 'bbq-run' ),
 				),
 				array(
 					'slug' => 'autoportant',
 					'name' => __( 'Hexagon 800', 'bbq-run' ),
 					'type' => __( 'Autoportant', 'bbq-run' ),
-					'image' => 'hexagon-800.png',
+					'image' => 'hexagon-800.webp',
 					'alt' => __( 'Braai autoportant Hexagon 800 avec son conduit et son chapeau de cheminée', 'bbq-run' ),
 				),
 				array(
@@ -267,9 +270,10 @@ get_header();
 					$image_url = ! empty( $produit['attachment_id'] )
 						? wp_get_attachment_image_url( $produit['attachment_id'], 'large' )
 						: get_theme_file_uri( 'assets/images/selection-produits/' . $produit['image'] );
-					$mobile_image = 'super-de-luxe-desktop.png' === $produit['image']
-						? get_theme_file_uri( 'assets/images/selection-produits/super-de-luxe-mobile.png' )
+					$mobile_image = 'super-de-luxe-desktop.webp' === $produit['image']
+						? get_theme_file_uri( 'assets/images/selection-produits/super-de-luxe-mobile.webp' )
 						: '';
+					$image_size = ! empty( $produit['image'] ) ? wp_getimagesize( get_theme_file_path( 'assets/images/selection-produits/' . $produit['image'] ) ) : false;
 					get_template_part(
 						'template-parts/product-card',
 						null,
@@ -278,6 +282,8 @@ get_header();
 							'name'         => $produit['name'],
 							'type'         => $produit['type'],
 							'image_url'    => $image_url,
+							'image_width'  => $image_size ? $image_size[0] : 0,
+							'image_height' => $image_size ? $image_size[1] : 0,
 							'image_html'   => ! empty( $produit['attachment_id'] ) ? wp_get_attachment_image( $produit['attachment_id'], 'large', false, array( 'alt' => $produit['alt'], 'loading' => 'lazy' ) ) : '',
 							'image_alt'    => $produit['alt'],
 							'mobile_image' => $mobile_image,
@@ -296,11 +302,11 @@ get_header();
 
 	<div class="bbq-home-suite">
 	<section id="section-accompagnement-braai" class="accompagnement-braai" aria-labelledby="accompagnement-braai-title">
-		<img class="accompagnement-braai__background" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-interieur.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable allumé dans un espace repas aux murs de pierre', 'bbq-run' ); ?>" width="2000" height="1125" loading="lazy">
+		<img class="accompagnement-braai__background" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-interieur.webp' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable allumé dans un espace repas aux murs de pierre', 'bbq-run' ); ?>" width="2000" height="1125" loading="lazy">
 		<div class="accompagnement-braai__inner">
 			<h2 id="accompagnement-braai-title" class="titre-h2-section titre-h2-section--clair accompagnement-braai__title">
 				<?php esc_html_e( 'Un accompagnement pour votre commande', 'bbq-run' ); ?>
-				<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true">
+				<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true" width="76" height="6">
 			</h2>
 			<div class="accompagnement-braai__steps">
 				<?php
@@ -332,7 +338,7 @@ get_header();
 					<article class="accompagnement-braai__step <?php echo esc_attr( $etape['class'] ); ?>">
 						<picture class="accompagnement-braai__icon">
 							<source media="(max-width: 767px)" srcset="<?php echo esc_url( get_theme_file_uri( 'assets/images/accompagnement/' . $etape['mobile_icon'] ) ); ?>">
-							<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/accompagnement/' . $etape['icon'] ) ); ?>" alt="" aria-hidden="true" loading="lazy">
+							<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/accompagnement/' . $etape['icon'] ) ); ?>" alt="" aria-hidden="true" loading="lazy" width="<?php echo 'choisir.svg' === $etape['icon'] ? '61' : '64'; ?>" height="<?php echo 'choisir.svg' === $etape['icon'] ? '56' : '64'; ?>">
 						</picture>
 						<h3 class="accompagnement-braai__step-title"><?php echo esc_html( $etape['title'] ); ?></h3>
 						<p class="accompagnement-braai__step-description"><?php echo esc_html( $etape['description'] ); ?></p>
@@ -346,7 +352,7 @@ get_header();
 		<div class="contact-braai__inner">
 			<h2 id="contact-braai-title" class="titre-h2-section contact-braai__title">
 				<?php esc_html_e( 'Parlons de votre projet.', 'bbq-run' ); ?>
-				<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true">
+				<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true" width="76" height="6">
 			</h2>
 			<p class="contact-braai__description"><?php esc_html_e( 'Une question sur un modèle ou sur votre installation ? Présentez-nous vos envies.', 'bbq-run' ); ?></p>
 			<a class="bbq-cta contact-braai__cta" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"><?php esc_html_e( 'Contacter BBQ RUN', 'bbq-run' ); ?></a>
@@ -359,7 +365,7 @@ get_header();
 				<h2 id="galerie-braai-title" class="titre-h2-section galerie-braai__title">
 					<span class="galerie-braai__title-desktop"><?php esc_html_e( 'Le braai en images', 'bbq-run' ); ?></span>
 					<span class="galerie-braai__title-mobile"><?php esc_html_e( 'Notre univers en images', 'bbq-run' ); ?></span>
-					<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true">
+					<img class="titre-h2-section__trait" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/presentation-braai/title-underline.svg' ) ); ?>" alt="" aria-hidden="true" width="76" height="6">
 				</h2>
 				<p class="galerie-braai__subtitle galerie-braai__subtitle--desktop"><?php esc_html_e( 'Des braises, des repas et des moments à partager.', 'bbq-run' ); ?></p>
 				<p class="galerie-braai__subtitle galerie-braai__subtitle--mobile"><?php esc_html_e( 'Des braais Home Fires en situation, entre cuisine extérieure, feu de bois et moments à partager.', 'bbq-run' ); ?></p>
@@ -367,37 +373,37 @@ get_header();
 
 			<div class="galerie-braai__grid galerie-braai__grid--desktop" aria-label="<?php esc_attr_e( 'Galerie photo du braai', 'bbq-run' ); ?>">
 				<figure class="galerie-braai__photo galerie-braai__photo--jardin">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-jardin.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Braai autoportant au feu de bois dans un jardin', 'bbq-run' ); ?>" width="2000" height="1500" loading="lazy">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-jardin.webp' ) ); ?>" alt="<?php esc_attr_e( 'Braai autoportant au feu de bois dans un jardin', 'bbq-run' ); ?>" width="2000" height="1500" loading="lazy">
 				</figure>
 				<figure class="galerie-braai__photo galerie-braai__photo--terrasse">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-terrasse.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable et table dressée sur une terrasse', 'bbq-run' ); ?>" width="2000" height="1324" loading="lazy">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-terrasse.webp' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable et table dressée sur une terrasse', 'bbq-run' ); ?>" width="2000" height="1324" loading="lazy">
 				</figure>
 				<figure class="galerie-braai__photo galerie-braai__photo--potjie">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/potjie.png' ) ); ?>" alt="<?php esc_attr_e( 'Marmite potjie qui mijote près du feu de bois', 'bbq-run' ); ?>" width="252" height="268" loading="lazy">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/potjie.webp' ) ); ?>" alt="<?php esc_attr_e( 'Marmite potjie qui mijote près du feu de bois', 'bbq-run' ); ?>" width="252" height="268" loading="lazy">
 				</figure>
 				<figure class="galerie-braai__photo galerie-braai__photo--interieur">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-interieur.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable dans une pièce aux murs de pierre', 'bbq-run' ); ?>" width="2000" height="1125" loading="lazy">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-interieur.webp' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable dans une pièce aux murs de pierre', 'bbq-run' ); ?>" width="2000" height="1125" loading="lazy">
 				</figure>
 				<figure class="galerie-braai__photo galerie-braai__photo--cuisine">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/cuisine-plein-air.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Un homme prépare un repas sur un braai en plein air', 'bbq-run' ); ?>" width="2000" height="1500" loading="lazy">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/cuisine-plein-air.webp' ) ); ?>" alt="<?php esc_attr_e( 'Un homme prépare un repas sur un braai en plein air', 'bbq-run' ); ?>" width="2000" height="1500" loading="lazy">
 				</figure>
 				<figure class="galerie-braai__photo galerie-braai__photo--piscine">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-piscine.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Braai allumé sur une terrasse près d’une piscine', 'bbq-run' ); ?>" width="2000" height="1330" loading="lazy">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-piscine.webp' ) ); ?>" alt="<?php esc_attr_e( 'Braai allumé sur une terrasse près d’une piscine', 'bbq-run' ); ?>" width="2000" height="1330" loading="lazy">
 				</figure>
 			</div>
 
 			<div class="galerie-braai__grid galerie-braai__grid--mobile" aria-label="<?php esc_attr_e( 'Galerie photo du braai', 'bbq-run' ); ?>">
 				<figure class="galerie-braai__photo">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/gammes/braai-autoportant.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Braai autoportant allumé sur une terrasse, avec une réserve de bois', 'bbq-run' ); ?>" width="1194" height="799" loading="lazy">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/gammes/braai-autoportant.webp' ) ); ?>" alt="<?php esc_attr_e( 'Braai autoportant allumé sur une terrasse, avec une réserve de bois', 'bbq-run' ); ?>" width="1194" height="799" loading="lazy">
 				</figure>
 				<figure class="galerie-braai__photo">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/gammes/braai-encastrable.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable dans une cuisine extérieure en pierre, près d’un évier', 'bbq-run' ); ?>" width="1065" height="799" loading="lazy">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/gammes/braai-encastrable.webp' ) ); ?>" alt="<?php esc_attr_e( 'Braai encastrable dans une cuisine extérieure en pierre, près d’un évier', 'bbq-run' ); ?>" width="1065" height="799" loading="lazy">
 				</figure>
 				<figure class="galerie-braai__photo">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/cuisson-mobile.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Saucisses grillées au-dessus des braises sur le braai', 'bbq-run' ); ?>" width="2000" height="1125" loading="lazy">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/cuisson-mobile.webp' ) ); ?>" alt="<?php esc_attr_e( 'Saucisses grillées au-dessus des braises sur le braai', 'bbq-run' ); ?>" width="2000" height="1125" loading="lazy">
 				</figure>
 				<figure class="galerie-braai__photo">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-mobile.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Braai autoportant dans un jardin sur une terrasse en pierre', 'bbq-run' ); ?>" width="600" height="360" loading="lazy">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/galerie/braai-mobile.webp' ) ); ?>" alt="<?php esc_attr_e( 'Braai autoportant dans un jardin sur une terrasse en pierre', 'bbq-run' ); ?>" width="600" height="360" loading="lazy">
 				</figure>
 			</div>
 		</div>

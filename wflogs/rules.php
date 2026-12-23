@@ -7499,6 +7499,46 @@ $this->rules[976] = wfWAFRule::create($this, 976, NULL, 'priv-esc', '100', 'Grou
 wfWAFRuleComparisonSubject::create($this, array('request.queryString', 'action'), array (
 )))), new wfWAFRuleLogicalOperator('AND'), new wfWAFRuleComparison($this, 'match', '/^groundhogg$/i', array(wfWAFRuleComparisonSubject::create($this, array('request.body', 'user_login'), array (
 ))))));
+$this->rules[978] = wfWAFRule::create($this, 978, NULL, 'lfi', '100', 'Soledad - Multi-Concept Blog/Magazine WordPress Theme <= 8.7.7 - Unauthenticated Remote Code Execution via penci_more_post_ajax Shortcode-Allowlist Bypass and Featured-Sliders Local File Inclusion', 0, 'block', new wfWAFRuleComparisonGroup(new wfWAFRuleComparison($this, 'match', '/\\/wp\\-admin[\\/]+admin\\-ajax\\.php/i', array(wfWAFRuleComparisonSubject::create($this, 'server.script_filename', array (
+)))), new wfWAFRuleLogicalOperator('AND'), new wfWAFRuleComparison($this, 'equals', 'penci_more_post_ajax', array(wfWAFRuleComparisonSubject::create($this, array('request.body', 'action'), array (
+)),
+wfWAFRuleComparisonSubject::create($this, array('request.queryString', 'action'), array (
+)))), new wfWAFRuleLogicalOperator('AND'), new wfWAFRuleComparison($this, 'equals', 'vc-elementor', array(wfWAFRuleComparisonSubject::create($this, array('request.body', 'comefrom'), array (
+)))), new wfWAFRuleLogicalOperator('AND'), new wfWAFRuleComparison($this, 'match', '/(?:%5b|\\[)(?:e|%65)(?:l|%6c)(?:e|%65)(?:m|%6d)(?:e|%65)(?:n|%6e)(?:t|%74)(?:o|%6f)(?:r|%72)(?:\\-|%2d)(?:e|%65)(?:l|%6c)(?:e|%65)(?:m|%6d)(?:e|%65)(?:n|%6e)(?:t|%74)\\b/i', array(wfWAFRuleComparisonSubject::create($this, array('request.body', 'infeedads', 'ads_code'), array (
+  0 => 
+  array (
+    0 => 'base64decode',
+  ),
+)),
+wfWAFRuleComparisonSubject::create($this, array('request.body', 'infeedads', 'ads_code'), array (
+  0 => 
+  array (
+    0 => 'base64decode',
+  ),
+  1 => 
+  array (
+    0 => 'base64decode',
+  ),
+))))));
+$this->rules[979] = wfWAFRule::create($this, 979, NULL, 'xss', '100', 'WordPress Core 2.5.0 - 7.1.4 - Unauthenticated Stored Cross-Site Scripting via Escaped Shortcode Attributes in Comments', 0, 'block', new wfWAFRuleComparisonGroup(new wfWAFRuleComparisonGroup(new wfWAFRuleComparison($this, 'match', '/\\/wp-comments-post\\.php$/i', array(wfWAFRuleComparisonSubject::create($this, 'server.script_filename', array (
+)))), new wfWAFRuleLogicalOperator('OR'), new wfWAFRuleComparison($this, 'match', '/[\\/]wp-json[\\/]+wp[\\/]+v2[\\/]+comments[\\/]*(?:\\?|$)/i', array(wfWAFRuleComparisonSubject::create($this, 'request.path', array (
+)))), new wfWAFRuleLogicalOperator('OR'), new wfWAFRuleComparison($this, 'match', '/[\\/]wp[\\/]+v2[\\/]+comments[\\/]*$/i', array(wfWAFRuleComparisonSubject::create($this, array('request.body', 'rest_route'), array (
+)),
+wfWAFRuleComparisonSubject::create($this, array('request.queryString', 'rest_route'), array (
+))))), new wfWAFRuleLogicalOperator('AND'), new wfWAFRuleComparison($this, 'match', '/\\[(?:wp_)?caption(?![\\w-])(?=[^\\]]*\\\\(?:x3[cC]|074|74(?![0-7])))(?=[^\\]]*\\\\(?:x3[eE]|076|76(?![0-7])))[^\\]]*\\]/', array(wfWAFRuleComparisonSubject::create($this, array('request.body', 'comment'), array (
+)),
+wfWAFRuleComparisonSubject::create($this, array('request.body', 'content'), array (
+)),
+wfWAFRuleComparisonSubject::create($this, array('request.body', 'content', 'raw'), array (
+)),
+wfWAFRuleComparisonSubject::create($this, array('request.jsonBody', 'content'), array (
+)),
+wfWAFRuleComparisonSubject::create($this, array('request.jsonBody', 'content', 'raw'), array (
+)),
+wfWAFRuleComparisonSubject::create($this, array('request.queryString', 'content'), array (
+)),
+wfWAFRuleComparisonSubject::create($this, array('request.queryString', 'content', 'raw'), array (
+))))));
 $this->rules[307] = wfWAFRule::create($this, 307, NULL, 'brute-force', '100', 'Known malicious User-Agents', 0, 'block', new wfWAFRuleComparisonGroup(new wfWAFRuleComparison($this, 'equals', 'Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.0)', array(wfWAFRuleComparisonSubject::create($this, array('request.headers', 'User-Agent'), array (
 )))), new wfWAFRuleLogicalOperator('OR'), new wfWAFRuleComparison($this, 'match', '#mozlila#i', array(wfWAFRuleComparisonSubject::create($this, array('request.headers', 'User-Agent'), array (
 )))), new wfWAFRuleLogicalOperator('OR'), new wfWAFRuleComparison($this, 'equals', 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:62.0) Gecko/20100101 Firefox/62.0', array(wfWAFRuleComparisonSubject::create($this, array('request.headers', 'User-Agent'), array (

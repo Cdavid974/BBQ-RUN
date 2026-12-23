@@ -1,0 +1,115 @@
+@font-face {
+	font-family: 'Montserrat';
+	src: url('../fonts/montserrat-variable.ttf') format('truetype');
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Roboto';
+	src: url('../fonts/roboto-variable.ttf') format('truetype');
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+}
+
+/* Bannière réutilisable dans un conteneur Spectra en pleine largeur. */
+.bbq-page-hero.bbq-page-hero {
+	--color-noir: #0e0e0f;
+	--color-blanc: #ffffff;
+	--color-or-500: #eb9933;
+	--content-max-width: 101rem;
+	--content-gutter: 6.75rem;
+	--space-24: 1.5rem;
+	--font-family-titres: Montserrat, sans-serif;
+	display: flex !important;
+	min-height: 520px !important;
+	position: relative;
+	box-sizing: border-box;
+	width: 100%;
+	max-width: none;
+	flex-direction: column;
+	justify-content: center;
+	align-items: stretch;
+	gap: 0;
+	padding: 5rem 0 !important;
+	background-color: var(--color-noir);
+	background-image: linear-gradient(90deg, rgb(0 0 0 / 78%), rgb(0 0 0 / 55%)), url('../images/galerie/braai-piscine.webp') !important;
+	background-size: cover !important;
+	background-position: left 65% !important;
+	background-repeat: no-repeat;
+	color: var(--color-blanc);
+	text-align: left;
+}
+
+.bbq-page-hero > :is(.uagb-container-inner-blocks-wrap, .bbq-page-hero__inner) {
+	box-sizing: border-box;
+	width: min(calc(100% - var(--content-gutter)), var(--content-max-width)) !important;
+	max-width: var(--content-max-width) !important;
+	margin-inline: auto;
+	padding: 0 !important;
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+	justify-content: center;
+	gap: 0 !important;
+}
+
+/* Spectra récent peut placer les textes directement dans le conteneur. */
+.bbq-page-hero.bbq-page-hero > :is(.bbq-page-hero__title, .bbq-page-hero__eyebrow, .bbq-page-hero__description) {
+	box-sizing: border-box;
+	width: min(calc(100% - var(--content-gutter)), var(--content-max-width)) !important;
+	max-width: var(--content-max-width);
+	margin-inline: auto !important;
+}
+
+.bbq-page-hero .bbq-page-hero__title,
+.bbq-page-hero .bbq-page-hero__title .uagb-heading-text {
+	max-width: 1380px;
+	margin: 0 0 1.5rem !important;
+	color: var(--color-blanc) !important;
+	font-family: var(--font-family-titres, Montserrat, sans-serif) !important;
+	font-size: clamp(2.5rem, 3.7vw, 4rem) !important;
+	font-weight: 700 !important;
+	line-height: 1.2 !important;
+	text-align: left;
+}
+
+/* Le bloc Spectra enveloppe le titre : une seule marge sous le bloc. */
+.bbq-page-hero .bbq-page-hero__title .uagb-heading-text { margin: 0 !important; }
+
+.bbq-page-hero .bbq-page-hero__eyebrow,
+.bbq-page-hero .bbq-page-hero__eyebrow :is(p, .uagb-heading-text) {
+	margin: 0 0 1rem !important;
+	color: var(--color-or-500) !important;
+	font-size: .9375rem !important;
+	font-weight: 700 !important;
+	line-height: 1.4 !important;
+}
+
+.bbq-page-hero .bbq-page-hero__description,
+.bbq-page-hero .bbq-page-hero__description :is(p, .uagb-heading-text, .uagb-desc-text) {
+	max-width: 70rem;
+	margin: 0 !important;
+	color: var(--color-blanc) !important;
+	font-size: clamp(1.125rem, 1.4vw, 1.5rem) !important;
+	line-height: 1.5 !important;
+}
+
+@media (max-width: 767px) {
+	.bbq-page-hero.bbq-page-hero { min-height: 400px !important; padding-block: 2.5rem !important; }
+	.bbq-page-hero > :is(.uagb-container-inner-blocks-wrap, .bbq-page-hero__inner) { width: calc(100% - var(--space-24) * 2) !important; }
+	.bbq-page-hero.bbq-page-hero > :is(.bbq-page-hero__title, .bbq-page-hero__eyebrow, .bbq-page-hero__description) { width: calc(100% - var(--space-24) * 2) !important; }
+	.bbq-page-hero .bbq-page-hero__title,
+	.bbq-page-hero .bbq-page-hero__title .uagb-heading-text { font-size: 2.125rem !important; }
+	.bbq-page-hero .bbq-page-hero__title { margin-bottom: 1rem !important; }
+	.bbq-page-hero .bbq-page-hero__description,
+	.bbq-page-hero .bbq-page-hero__description :is(p, .uagb-heading-text, .uagb-desc-text) { font-size: 1.25rem !important; }
+}
+
+@media (max-width: 350px) {
+	.bbq-page-hero .bbq-page-hero__title,
+	.bbq-page-hero .bbq-page-hero__title .uagb-heading-text { font-size: 28px !important; }
+}
+

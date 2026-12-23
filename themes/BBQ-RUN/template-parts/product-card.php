@@ -10,6 +10,8 @@ $product_card = wp_parse_args(
 		'type'         => '',
 		'image_url'    => '',
 		'image_alt'    => '',
+		'image_width'  => 0,
+		'image_height' => 0,
 		'mobile_image' => '',
 		'image_html'   => '',
 		'class'        => '',
@@ -30,11 +32,11 @@ if ( preg_match( '/\bhexagon[\s-]+(800|1000)\b/i', $product_card['name'], $model
 			<?php echo wp_kses_post( $product_card['image_html'] ); ?>
 		<?php elseif ( $product_card['mobile_image'] ) : ?>
 			<picture>
-				<source media="(max-width: 767px)" srcset="<?php echo esc_url( $product_card['mobile_image'] ); ?>">
-				<img src="<?php echo esc_url( $product_card['image_url'] ); ?>" alt="<?php echo esc_attr( $product_card['image_alt'] ); ?>" loading="lazy">
+				<source media="(max-width: 767px)" srcset="<?php echo esc_url( $product_card['mobile_image'] ); ?>" width="1020" height="954">
+				<img src="<?php echo esc_url( $product_card['image_url'] ); ?>" alt="<?php echo esc_attr( $product_card['image_alt'] ); ?>" loading="lazy" width="<?php echo esc_attr( $product_card['image_width'] ); ?>" height="<?php echo esc_attr( $product_card['image_height'] ); ?>">
 			</picture>
 		<?php elseif ( $product_card['image_url'] ) : ?>
-			<img src="<?php echo esc_url( $product_card['image_url'] ); ?>" alt="<?php echo esc_attr( $product_card['image_alt'] ); ?>" loading="lazy">
+			<img src="<?php echo esc_url( $product_card['image_url'] ); ?>" alt="<?php echo esc_attr( $product_card['image_alt'] ); ?>" loading="lazy" width="<?php echo esc_attr( $product_card['image_width'] ); ?>" height="<?php echo esc_attr( $product_card['image_height'] ); ?>">
 		<?php endif; ?>
 	</a>
 	<div class="bbq-product-card__details">

@@ -56,7 +56,7 @@ get_header();
 
 			<section class="bbq-product__specifications" aria-labelledby="product-specifications-title">
 				<div class="bbq-product__inner">
-					<h2 id="product-specifications-title" class="titre-h2-section">Caractéristiques techniques<img class="titre-h2-section__trait" src="<?php echo esc_url( $underline ); ?>" alt="" aria-hidden="true"></h2>
+					<h2 id="product-specifications-title" class="titre-h2-section">Caractéristiques techniques<img class="titre-h2-section__trait" src="<?php echo esc_url( $underline ); ?>" alt="" aria-hidden="true" width="76" height="6"></h2>
 					<div class="bbq-product__spec-table">
 						<?php if ( $category || $product->get_sku() || $product->has_attributes() || $product->has_weight() || $product->has_dimensions() ) : ?>
 							<?php wc_display_product_attributes( $product ); ?>
@@ -67,7 +67,7 @@ get_header();
 
 			<section class="bbq-product__practical" aria-labelledby="product-practical-title">
 				<div class="bbq-product__inner">
-					<h2 id="product-practical-title" class="titre-h2-section">Avant de passer commande<img class="titre-h2-section__trait" src="<?php echo esc_url( $underline ); ?>" alt="" aria-hidden="true"></h2>
+					<h2 id="product-practical-title" class="titre-h2-section">Avant de passer commande<img class="titre-h2-section__trait" src="<?php echo esc_url( $underline ); ?>" alt="" aria-hidden="true" width="76" height="6"></h2>
 					<div class="bbq-product__practical-grid">
 						<article><h3>Livraison &amp; installation</h3><p>Contactez-nous pour connaître les frais, zones desservies, délais et conditions d’installation.</p></article>
 						<article><h3>Entretien &amp; sécurité</h3><p>Consultez la notice fabricant pour les distances de sécurité, le nettoyage et les précautions d’utilisation.</p></article>
@@ -79,7 +79,7 @@ get_header();
 			<?php if ( $related_ids ) : ?>
 				<section class="bbq-product__related" aria-labelledby="product-related-title">
 					<div class="bbq-product__inner">
-						<h2 id="product-related-title" class="titre-h2-section">À découvrir aussi<img class="titre-h2-section__trait" src="<?php echo esc_url( $underline ); ?>" alt="" aria-hidden="true"></h2>
+						<h2 id="product-related-title" class="titre-h2-section">À découvrir aussi<img class="titre-h2-section__trait" src="<?php echo esc_url( $underline ); ?>" alt="" aria-hidden="true" width="76" height="6"></h2>
 						<div class="bbq-shop__products">
 							<?php
 							$related_query = new WP_Query( array( 'post_type' => 'product', 'post_status' => 'publish', 'post__in' => $related_ids, 'orderby' => 'post__in', 'posts_per_page' => 3 ) );

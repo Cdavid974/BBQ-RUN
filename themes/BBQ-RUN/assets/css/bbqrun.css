@@ -105,9 +105,26 @@ small,
 }
 
 /* Titres communs des sections et de la newsletter. */
+.titre-h3.titre-h3,
+.titre-h3.titre-h3 .uagb-heading-text {
+	color: var(--color-noir, #0e0e0f);
+	font-family: var(--font-family-titres, Montserrat, sans-serif) !important;
+	font-size: var(--font-size-h3, 1.75rem) !important;
+	font-weight: 700 !important;
+	line-height: var(--line-height-h3, 1.875rem) !important;
+}
+
+.texte-paragraphe.texte-paragraphe,
+.texte-paragraphe.texte-paragraphe p {
+	color: var(--color-texte, #0e0e0f);
+	font-family: var(--font-family-texte, Roboto, sans-serif) !important;
+	font-size: var(--font-size-texte, 1.125rem) !important;
+	font-weight: 400 !important;
+	line-height: var(--line-height-texte, 1.75rem) !important;
+}
+
 .titre-h2-section {
 	position: relative;
-	max-width: min(100%, 11.81em);
 	margin: 0;
 	color: var(--color-noir);
 	font-family: var(--font-family-titres, Montserrat, sans-serif);
@@ -128,13 +145,26 @@ small,
 	left: -0.1875rem;
 }
 
+/* Les titres créés dans Spectra n'ont pas l'image décorative des templates. */
+.titre-h2-section:not(:has(.titre-h2-section__trait))::after {
+	position: absolute;
+	top: calc(1.2em - 0.375rem);
+	left: -0.1875rem;
+	width: 76px;
+	height: 6px;
+	background: url('../images/presentation-braai/title-underline.svg') center / contain no-repeat;
+	content: '';
+	pointer-events: none;
+}
+
 @media (max-width: 767px) {
 	.titre-h2-section {
 		font-size: 1.5rem;
 		line-height: 1.3;
 	}
 
-	.titre-h2-section__trait {
+	.titre-h2-section__trait,
+	.titre-h2-section:not(:has(.titre-h2-section__trait))::after {
 		top: calc(1.3em - 0.25rem);
 		transform: scale(0.461538);
 		transform-origin: left top;
@@ -416,9 +446,17 @@ main :is(
 	position: absolute;
 	width: auto;
 	height: auto;
+	filter: none;
+	transition: filter .18s ease;
 }
 
-/* Compatibilité des anciens contenus à deux images : conserver la flèche orange. */
+/* Le SVG externe garde son orange au repos et devient blanc à l’interaction. */
+:is(.bbq-cta--with-icon, .bbq-hero__cta, .histoire-bbq-run__cta):is(:hover, :focus-visible, :active):where(:not(:disabled):not([aria-disabled="true"]))
+:is(.bbq-cta__icon, .bbq-hero__cta-icon, .histoire-bbq-run__cta-icon) img {
+	filter: brightness(0) invert(1);
+}
+
+/* Compatibilité des anciens contenus : une seule image, recolorée par le composant. */
 .bbq-hero__cta-icon-hover,
 .histoire-bbq-run__cta-icon-hover { display: none; }
 

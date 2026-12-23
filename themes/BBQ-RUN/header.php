@@ -26,7 +26,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<header class="bbq-header" data-bbq-header>
 		<div class="bbq-header__inner ast-container">
 			<a class="bbq-header__logo" href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
-				<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/logos/Logo.svg' ) ); ?>" alt="<?php echo esc_attr( sprintf( __( '%s — Accueil', 'bbq-run' ), get_bloginfo( 'name' ) ) ); ?>">
+				<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/logos/Logo.svg' ) ); ?>" alt="<?php echo esc_attr( sprintf( __( '%s — Accueil', 'bbq-run' ), get_bloginfo( 'name' ) ) ); ?>" width="320" height="68">
 			</a>
 
 			<button class="bbq-header__toggle" type="button" aria-controls="bbq-primary-menu" aria-expanded="false" data-bbq-menu-toggle>
@@ -53,7 +53,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<form class="bbq-header__search" role="search" method="get" action="<?php echo esc_url( home_url( '/' ) ); ?>" data-bbq-search>
 					<button class="bbq-header__search-toggle" type="button" aria-controls="bbq-header-search" aria-expanded="false" data-bbq-search-toggle>
 						<span class="screen-reader-text"><?php esc_html_e( 'Afficher la recherche', 'bbq-run' ); ?></span>
-						<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/icones/icons.svg' ) ); ?>" alt="" aria-hidden="true">
+						<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/icones/icons.svg' ) ); ?>" alt="" aria-hidden="true" width="24" height="24">
 					</button>
 					<div class="bbq-header__search-field">
 						<label class="screen-reader-text" for="bbq-header-search">
@@ -64,11 +64,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 				</form>
 
 				<a href="<?php echo esc_url( function_exists( 'wc_get_cart_url' ) ? wc_get_cart_url() : home_url( '/panier/' ) ); ?>" aria-label="<?php esc_attr_e( 'Voir le panier', 'bbq-run' ); ?>">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/icones/icons-3.svg' ) ); ?>" alt="" aria-hidden="true">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/icones/icons-3.svg' ) ); ?>" alt="" aria-hidden="true" width="24" height="24">
 				</a>
 
 				<a href="<?php echo esc_url( function_exists( 'wc_get_page_permalink' ) ? wc_get_page_permalink( 'myaccount' ) : wp_login_url() ); ?>" aria-label="<?php esc_attr_e( 'Accéder à mon compte', 'bbq-run' ); ?>">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/icones/icons-1.svg' ) ); ?>" alt="" aria-hidden="true">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/icones/icons-1.svg' ) ); ?>" alt="" aria-hidden="true" width="24" height="24">
 				</a>
 			</div>
 		</div>
