@@ -810,3 +810,118 @@ main :is(
 		width: 100%;
 	}
 }
+
+/* FAQ de Notre histoire : largeur et alignement de l’accordéon. */
+.wp-block-spectra-accordion[data-spectra-id="bbq-faq-accordion"] {
+	width: 80%;
+	max-width: 80%;
+	margin-left: 0;
+	margin-right: auto;
+	align-self: flex-start;
+	box-sizing: border-box;
+}
+
+.wp-block-spectra-accordion[data-spectra-id="bbq-faq-accordion"] .wp-block-spectra-accordion-child-header:is(:hover, :focus-visible, :active, .is-active) .wp-block-spectra-accordion-child-header-icon {
+	color: var(--color-blanc);
+}
+
+/* Notre histoire : garder la typographie du site et corriger les blocs Spectra. */
+body.page-id-26 #content :is(h1, h2, h3, .titre-h2-section, .titre-h3) {
+	font-family: var(--font-family-titres) !important;
+}
+
+body.page-id-26 #content h1 {
+	font-size: var(--font-size-h1) !important;
+	line-height: var(--line-height-h1) !important;
+}
+
+body.page-id-26 #content .bbq-page-hero .bbq-page-hero__title,
+body.page-id-26 #content .bbq-page-hero .bbq-page-hero__title .uagb-heading-text {
+	font-family: var(--font-family-titres) !important;
+	font-size: var(--font-size-h1) !important;
+	line-height: var(--line-height-h1) !important;
+}
+
+body.page-id-26 #content .bbq-page-hero .bbq-page-hero__eyebrow,
+body.page-id-26 #content .bbq-page-hero .bbq-page-hero__eyebrow :is(p, .uagb-heading-text) {
+	font-family: var(--font-family-titres) !important;
+	font-size: var(--font-size-legende) !important;
+	line-height: var(--line-height-legende) !important;
+}
+
+body.page-id-26 #content .bbq-page-hero .bbq-page-hero__description,
+body.page-id-26 #content .bbq-page-hero .bbq-page-hero__description :is(p, .uagb-heading-text, .uagb-desc-text) {
+	font-family: var(--font-family-texte) !important;
+	font-size: var(--font-size-texte) !important;
+	line-height: var(--line-height-texte) !important;
+}
+
+body.page-id-26 #content :is(h2, .titre-h2-section) {
+	font-size: var(--font-size-h2) !important;
+	line-height: var(--line-height-h2) !important;
+}
+
+body.page-id-26 #content :is(h3, .titre-h3) {
+	font-size: var(--font-size-h3) !important;
+	line-height: var(--line-height-h3) !important;
+}
+
+body.page-id-26 #content :is(p, .wp-block-spectra-accordion-child-header-content, .wp-block-spectra-button) {
+	font-family: var(--font-family-texte) !important;
+	font-size: var(--font-size-texte) !important;
+	line-height: var(--line-height-texte) !important;
+}
+
+body.page-id-26 #content .wp-block-spectra-accordion-child-header-content[data-spectra-id^="bbq-faq-question-"],
+.wp-block-spectra-accordion-child-header-content[data-spectra-id^="bbq-faq-question-"] {
+	font-family: var(--font-family-titres) !important;
+	font-size: var(--font-size-h3) !important;
+	line-height: var(--line-height-h3) !important;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.wp-block-spectra-accordion-child-details [data-spectra-id^="bbq-faq-answer-"] {
+	font-family: var(--font-family-texte) !important;
+	font-size: var(--font-size-texte) !important;
+	line-height: var(--line-height-texte) !important;
+}
+
+/* La section 05 garde deux colonnes confortables puis s’empile sur écran étroit. */
+:is(#content, .editor-styles-wrapper) .wp-block-spectra-container[data-spectra-id="spectra-my18soqs-sxwphp"] {
+	width: 100% !important;
+	gap: var(--space-24) !important;
+	align-items: center !important;
+}
+
+:is(#content, .editor-styles-wrapper) .wp-block-spectra-container[data-spectra-id="spectra-my18soqs-sxwphp"] > .wp-block-spectra-container {
+	flex: 1 1 0 !important;
+	min-width: 0 !important;
+}
+
+.wp-block-spectra-accordion-child-header[data-spectra-id^="bbq-faq-header-"] .wp-block-spectra-accordion-child-header-icon {
+	flex-shrink: 0;
+}
+
+:is(#content, .editor-styles-wrapper) .wp-block-spectra-container[data-spectra-id="spectra-96cdd2ba-f947-417b-ab57-ffeec0c66bfa"] .wp-block-image,
+:is(#content, .editor-styles-wrapper) .wp-block-spectra-container[data-spectra-id="spectra-96cdd2ba-f947-417b-ab57-ffeec0c66bfa"] img {
+	width: 100%;
+	height: auto;
+}
+
+@media (max-width: 1023px) {
+	.wp-block-spectra-accordion[data-spectra-id="bbq-faq-accordion"] {
+		width: 100%;
+		max-width: 100%;
+	}
+
+	:is(#content, .editor-styles-wrapper) .wp-block-spectra-container[data-spectra-id="spectra-my18soqs-sxwphp"] {
+		flex-direction: column !important;
+		align-items: stretch !important;
+	}
+
+	:is(#content, .editor-styles-wrapper) .wp-block-spectra-container[data-spectra-id="spectra-my18soqs-sxwphp"] > .wp-block-spectra-container {
+		width: 100% !important;
+		flex-basis: auto !important;
+	}
+}
