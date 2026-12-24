@@ -10,6 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 require_once get_stylesheet_directory() . '/inc/shop.php';
+require_once get_stylesheet_directory() . '/inc/pricing.php';
 require_once get_stylesheet_directory() . '/inc/product.php';
 require_once get_stylesheet_directory() . '/inc/cart.php';
 require_once get_stylesheet_directory() . '/inc/media.php';

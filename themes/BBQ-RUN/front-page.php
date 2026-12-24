@@ -70,7 +70,7 @@ get_header();
 				<?php esc_html_e( 'Découvrez le braai sud-africain au feu de bois et réunissez vos proches autour de moments gourmands et conviviaux, ici à La Réunion.', 'bbq-run' ); ?>
 			</p>
 
-			<a class="bbq-cta bbq-cta--primary bbq-cta--with-icon" href="<?php echo esc_url( $bbq_catalogue_url ); ?>">
+			<a class="bbq-cta bbq-cta--primary bbq-cta--with-icon bbq-cta--hero" href="<?php echo esc_url( $bbq_catalogue_url ); ?>">
 				<span><?php esc_html_e( 'Découvrir nos braais', 'bbq-run' ); ?></span>
 				<span class="bbq-cta__icon" aria-hidden="true">
 					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/cta/cta-arrow-01.svg' ) ); ?>" alt="" width="13" height="13">
@@ -267,6 +267,9 @@ get_header();
 					if ( ! empty( $produit['product_id'] ) && 'product' === get_post_type( $produit['product_id'] ) && 'publish' === get_post_status( $produit['product_id'] ) ) {
 						$produit_url = get_permalink( $produit['product_id'] );
 					}
+					$produit_wc = ! empty( $produit['product_id'] ) && 'product' === get_post_type( $produit['product_id'] ) && 'publish' === get_post_status( $produit['product_id'] ) && function_exists( 'wc_get_product' )
+						? wc_get_product( $produit['product_id'] )
+						: false;
 					$image_url = ! empty( $produit['attachment_id'] )
 						? wp_get_attachment_image_url( $produit['attachment_id'], 'large' )
 						: get_theme_file_uri( 'assets/images/selection-produits/' . $produit['image'] );
@@ -285,6 +288,7 @@ get_header();
 							'image_width'  => $image_size ? $image_size[0] : 0,
 							'image_height' => $image_size ? $image_size[1] : 0,
 							'image_html'   => ! empty( $produit['attachment_id'] ) ? wp_get_attachment_image( $produit['attachment_id'], 'large', false, array( 'alt' => $produit['alt'], 'loading' => 'lazy' ) ) : '',
+							'price_html'   => $produit_wc ? bbq_run_product_card_price_html( $produit_wc ) : '',
 							'image_alt'    => $produit['alt'],
 							'mobile_image' => $mobile_image,
 						)

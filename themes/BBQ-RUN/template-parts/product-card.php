@@ -14,6 +14,7 @@ $product_card = wp_parse_args(
 		'image_height' => 0,
 		'mobile_image' => '',
 		'image_html'   => '',
+		'price_html'   => '',
 		'class'        => '',
 	)
 );
@@ -42,6 +43,7 @@ if ( preg_match( '/\bhexagon[\s-]+(800|1000)\b/i', $product_card['name'], $model
 	<div class="bbq-product-card__details">
 		<?php if ( $product_card['type'] ) : ?><p class="bbq-product-card__type"><?php echo esc_html( $product_card['type'] ); ?></p><?php endif; ?>
 		<h3 class="bbq-product-card__name"><a href="<?php echo esc_url( $product_card['url'] ); ?>"><?php echo esc_html( $product_card['name'] ); ?></a></h3>
+		<?php if ( '' !== $product_card['price_html'] ) : ?><p class="bbq-product-card__price"><?php echo wp_kses_post( $product_card['price_html'] ); ?></p><?php endif; ?>
 	</div>
 	<a class="bbq-cta bbq-cta--compact bbq-product-card__action" href="<?php echo esc_url( $product_card['url'] ); ?>"><?php esc_html_e( 'Voir le modèle', 'bbq-run' ); ?><span class="screen-reader-text"> : <?php echo esc_html( $product_card['name'] ); ?></span></a>
 </article>

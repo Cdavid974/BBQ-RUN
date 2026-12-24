@@ -34,8 +34,8 @@ get_header();
 							<?php if ( $category ) : ?><p class="bbq-product__category"><?php echo esc_html( $category ); ?></p><?php endif; ?>
 							<h1 class="product_title entry-title" id="product-title"><?php the_title(); ?></h1>
 							<?php woocommerce_template_single_rating(); ?>
-							<?php woocommerce_template_single_excerpt(); ?>
 							<p class="price bbq-product__price"><?php echo $product->get_price_html() ? wp_kses_post( $product->get_price_html() ) : esc_html__( 'Prix sur demande', 'bbq-run' ); ?></p>
+							<?php woocommerce_template_single_excerpt(); ?>
 							<div class="bbq-product__meta product_meta">
 								<?php if ( $product->get_sku() ) : ?><p>Référence : <span class="sku"><?php echo esc_html( $product->get_sku() ); ?></span></p><?php endif; ?>
 							</div>
@@ -69,9 +69,9 @@ get_header();
 				<div class="bbq-product__inner">
 					<h2 id="product-practical-title" class="titre-h2-section">Avant de passer commande<img class="titre-h2-section__trait" src="<?php echo esc_url( $underline ); ?>" alt="" aria-hidden="true" width="76" height="6"></h2>
 					<div class="bbq-product__practical-grid">
-						<article><h3>Livraison &amp; installation</h3><p>Contactez-nous pour connaître les frais, zones desservies, délais et conditions d’installation.</p></article>
-						<article><h3>Entretien &amp; sécurité</h3><p>Consultez la notice fabricant pour les distances de sécurité, le nettoyage et les précautions d’utilisation.</p></article>
-						<article><h3>Retours &amp; garantie</h3><p>Vérifiez les conditions de retour et les garanties applicables avant de commander. Notre équipe répond à vos questions.</p></article>
+						<article class="bbq-product__practical-card"><h3>Livraison &amp; installation</h3><p>Contactez-nous pour connaître les frais, zones desservies, délais et conditions d’installation.</p></article>
+						<article class="bbq-product__practical-card"><h3>Entretien &amp; sécurité</h3><p>Consultez la notice fabricant pour les distances de sécurité, le nettoyage et les précautions d’utilisation.</p></article>
+						<article class="bbq-product__practical-card"><h3>Retours &amp; garantie</h3><p>Vérifiez les conditions de retour et les garanties applicables avant de commander. Notre équipe répond à vos questions.</p></article>
 					</div>
 				</div>
 			</section>

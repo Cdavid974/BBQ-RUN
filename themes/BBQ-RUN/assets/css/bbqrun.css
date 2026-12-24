@@ -309,6 +309,8 @@ main :is(
 .bbq-shop__product-title { margin: 0; font-family: var(--font-family-titres, Montserrat, sans-serif); font-size: 1.1875rem; font-weight: 600; line-height: 1.3; }
 .bbq-product-card__name a,
 .bbq-shop__product-title a { color: inherit; text-decoration: none; }
+.bbq-product-card__price { margin: var(--space-8) 0 0; color: var(--color-noir); font-family: var(--font-family-texte); font-size: var(--font-size-texte); font-weight: 600; line-height: var(--line-height-texte); }
+.bbq-product-card__price-from { font-weight: 400; }
 .bbq-product-card__action { align-self: flex-start; margin-top: auto; }
 .bbq-product-card__image:focus-visible,
 .bbq-product-card__name a:focus-visible { outline: 3px solid var(--color-or-700); outline-offset: 3px; }
@@ -393,6 +395,22 @@ main :is(
 .bbq-footer__newsletter input[type="submit"]:focus-visible {
 	outline: 3px solid var(--color-or-700);
 	outline-offset: 3px;
+}
+
+/* Le CTA du hero garde un focus lisible sur la photo. */
+.bbq-cta--hero {
+	--cta-background: var(--color-or-500);
+	--cta-color: var(--color-noir);
+}
+
+.bbq-cta.bbq-cta--hero .bbq-cta__icon img {
+	filter: brightness(0);
+}
+
+.bbq-cta--hero:focus-visible:where(:not(:disabled):not([aria-disabled="true"])) {
+	outline: 3px solid var(--color-blanc);
+	outline-offset: 3px;
+	box-shadow: 0 0 0 6px var(--color-noir);
 }
 
 .bbq-cta:is(:disabled, [aria-disabled="true"]),

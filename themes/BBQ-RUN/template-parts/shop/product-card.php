@@ -17,5 +17,6 @@ get_template_part(
 		'name'       => $catalogue_product->get_name(),
 		'type'       => $product_type,
 		'image_html' => $catalogue_product->get_image( 'large', array( 'alt' => $image_alt ? $image_alt : $catalogue_product->get_name(), 'loading' => 'lazy' ) ),
+		'price_html' => bbq_run_product_card_price_html( $catalogue_product ),
 	)
 );
